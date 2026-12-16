@@ -47,3 +47,12 @@ Edit an entry, commit and push to `main`; GitHub Pages republishes the site with
 ## Contact
 
 yamenmohamad@tabrizu.ac.ir
+
+## Featured research software
+
+- [annstat](https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches) — statistical analysis of neural networks.
+- [fuzzysample](https://github.com/yamenetoo/fuzzysample) — fuzzy numbers, simulation and statistical inference.
+- [xgamma](https://github.com/yamenetoo/xgamma) — probability distributions in Python and R.
+- [supgrow](https://github.com/yamenetoo/sup-score-growth) and [SeqGrow](https://github.com/yamenetoo/seqgrow) — statistical neural network growth.
+
+Browse the [live research portfolio](https://yamenetoo.github.io/) or the [GitHub profile](https://github.com/yamenetoo) to find further research code.
