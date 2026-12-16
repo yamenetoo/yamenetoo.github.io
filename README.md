@@ -19,6 +19,16 @@ The site is a single static page with no build step:
 | `index.html` | The whole site: markup, styles and script (light and dark themes) |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
+## Preview locally
+
+```bash
+git clone https://github.com/yamenetoo/yamenetoo.github.io.git
+cd yamenetoo.github.io
+python -m http.server 8000
+```
+
+Open http://localhost:8000. Check mobile layout, keyboard navigation, theme switching and repository links before publishing. The repository star counts are stored manually and may become stale.
+
 ## Updating the repository list
 
 The repository cards are generated from the `REPOS` array inside the `<script>` block of `index.html`. Each entry has:
