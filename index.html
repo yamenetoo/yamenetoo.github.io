@@ -131,7 +131,19 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
 .hero>div{background:linear-gradient(90deg,#010704df,#01070466)}
 #work .areas>div{background:#10231cdb}
 @media(max-width:900px),(prefers-reduced-motion:reduce){#work,#workflow,#publications{background-attachment:scroll}.hero:before{animation:none}}
-</style><style>.branch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.branch-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:230px;padding:24px;color:#fff;text-decoration:none;border:1px solid #39594d;background:linear-gradient(0deg,#010704f5,#01070435),var(--cover),url('/assets/images/fallback.svg');background-size:cover;background-position:center;transition:transform .2s}.branch-card:hover{transform:translateY(-4px);color:#fff;border-color:#08df9c}.branch-card small{color:#08df9c}.branch-card h3{font-size:25px;margin:12px 0}.branch-card p{margin:0;color:#d4e5dc}.branch-nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.branch-nav a{padding:8px 12px;border:1px solid var(--line);text-decoration:none}.branch-nav a[aria-current]{border-color:var(--accent);color:var(--accent)}.branch-hero{min-height:360px;padding:48px 30px;background:linear-gradient(90deg,#010704d9,#01070422),var(--cover),url('/assets/images/fallback.svg');background-size:cover;background-position:center;color:#fff;display:flex;flex-direction:column;justify-content:center}.branch-hero h1{font-size:clamp(38px,6vw,72px);font-family:var(--f-display)}@media(prefers-reduced-motion:reduce){.branch-card{transition:none}}</style></head>
+</style><style>.branch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.branch-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:230px;padding:24px;color:#fff;text-decoration:none;border:1px solid #39594d;background:linear-gradient(0deg,#010704f5,#01070435),var(--cover),url('/assets/images/fallback.svg');background-size:cover;background-position:center;transition:transform .2s}.branch-card:hover{transform:translateY(-4px);color:#fff;border-color:#08df9c}.branch-card small{color:#08df9c}.branch-card h3{font-size:25px;margin:12px 0}.branch-card p{margin:0;color:#d4e5dc}.branch-nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.branch-nav a{padding:8px 12px;border:1px solid var(--line);text-decoration:none}.branch-nav a[aria-current]{border-color:var(--accent);color:var(--accent)}.branch-hero{min-height:360px;padding:48px 30px;background:linear-gradient(90deg,#010704d9,#01070422),var(--cover),url('/assets/images/fallback.svg');background-size:cover;background-position:center;color:#fff;display:flex;flex-direction:column;justify-content:center}.branch-hero h1{font-size:clamp(38px,6vw,72px);font-family:var(--f-display)}@media(prefers-reduced-motion:reduce){.branch-card{transition:none}}</style><style id="contact-design">
+.contact-section{margin:54px 0 0;padding:clamp(28px,5vw,58px);background:linear-gradient(115deg,#06150fef,#0c2b21d9),url('/assets/images/technology.webp') center/cover;border:1px solid #315d4a;border-radius:12px;color:#eef8f3}
+.contact-section .contact-kicker{color:#18e8a5;font:600 12px var(--f-mono);letter-spacing:.18em;text-transform:uppercase}
+.contact-section h2{color:#fff;font-size:clamp(30px,5vw,52px);margin:10px 0}
+.contact-section .contact-intro{max-width:64ch;color:#c2d9cf}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px;margin:26px 0}
+.contact-tile{background:#071911d9;border:1px solid #3b7059;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0;text-decoration:none;color:#f4fff9}
+.contact-tile:hover,.contact-tile:focus-visible{border-color:#18e8a5;color:#fff;transform:translateY(-2px)}
+.contact-tile strong{font-size:17px}.contact-tile small{font-size:12px;color:#9ebbad;letter-spacing:.05em;text-transform:uppercase}.contact-tile span{overflow-wrap:anywhere;color:#b9e8d0}
+.contact-socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.contact-socials a{border:1px solid #4e8d71;padding:9px 14px;text-decoration:none;color:#eafff3;border-radius:6px}.contact-socials a:hover{background:#18e8a5;color:#05130d}
+.contact-bottom{margin-top:20px;font-size:13px;color:#9ebbad}
+@media(prefers-reduced-motion:reduce){.contact-tile{transition:none}}
+</style></head>
 <body>
 <div class="wrap">
   <header class="top">
@@ -200,11 +212,24 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
     <ul class="repos" id="list"></ul>
   </section>
 
-  <footer id="contact">
-    <span>Department of Statistics, University of Tabriz, Iran</span>
-    <span>Email <a href="mailto:yamenmohamad@tabrizu.ac.ir">yamenmohamad@tabrizu.ac.ir</a></span>
-    <span><a href="https://github.com/yamenetoo" rel="noopener">github.com/yamenetoo</a></span>
-  </footer>
+  <section id="contact" class="contact-section" aria-labelledby="contact-title">
+ <p class="contact-kicker">Let's connect / Research &amp; collaboration</p>
+ <h2 id="contact-title">Contact &amp; connections</h2>
+ <p class="contact-intro">Open to research collaborations in statistics, deep learning, scientific computing, and interdisciplinary applications. Reach out through the channels below.</p>
+ <div class="contact-grid">
+   <a class="contact-tile" href="mailto:yamenmohamad@tabrizu.ac.ir"><small>Academic email</small><strong>University of Tabriz</strong><span>yamenmohamad@tabrizu.ac.ir</span></a>
+   <a class="contact-tile" href="mailto:yamenmohamad@gmail.com"><small>Personal email</small><strong>Gmail</strong><span>yamenmohamad@gmail.com</span></a>
+   <a class="contact-tile" href="https://github.com/yamenetoo" rel="noopener noreferrer"><small>Open-source code</small><strong>GitHub</strong><span>@yamenetoo</span></a>
+   <div class="contact-tile"><small>Affiliation</small><strong>Department of Statistics</strong><span>University of Tabriz, Iran</span></div>
+ </div>
+ <div class="contact-socials" aria-label="Research profiles">
+   <a href="https://scholar.google.com/citations?user=un_6SQwAAAAJ" rel="noopener noreferrer">Google Scholar ↗</a>
+   <a href="https://orcid.org/0009-0009-1665-7203" rel="noopener noreferrer">ORCID ↗</a>
+   <a href="https://github.com/yamenetoo" rel="noopener noreferrer">GitHub ↗</a>
+ </div>
+ <p class="contact-bottom">Phone and additional social profiles can be added after a public contact number and profile URLs are confirmed.</p>
+</section>
+<footer aria-label="Site footer"><span>© <span id="footer-year">2026</span> Dr. Mohamad Yamen Al-Mohamad</span><span>Statistics · Deep Learning · Research Software</span><span><a href="#about">Back to top ↑</a></span></footer>
 </div>
 
 <script>
@@ -305,5 +330,5 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
 })();
 </script>
 
-<script>document.querySelectorAll('.workflow button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.workflow button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});document.querySelector('.workflow-detail').textContent=b.dataset.detail})});</script></body>
+<script>document.querySelectorAll('.workflow button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.workflow button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});document.querySelector('.workflow-detail').textContent=b.dataset.detail})});</script><script>document.getElementById('footer-year').textContent=String(new Date().getFullYear());</script></body>
 </html>
