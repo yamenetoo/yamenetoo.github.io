@@ -1,0 +1,37 @@
+name: Store local background photographs
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/local-backgrounds.yml'
+permissions:
+  contents: write
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and convert photographs
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y webp
+          mkdir -p assets/images
+          curl --fail --location --retry 3 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?fm=jpg&fit=crop&w=2000&q=85' -o /tmp/mathematics.jpg
+          cwebp -q 85 /tmp/mathematics.jpg -o assets/images/mathematics.webp
+          webpinfo assets/images/mathematics.webp
+          curl --fail --location --retry 3 'https://images.unsplash.com/photo-1518770660439-4636190af475?fm=jpg&fit=crop&w=1800&q=80' -o /tmp/technology.jpg
+          cwebp -q 85 /tmp/technology.jpg -o assets/images/technology.webp
+          webpinfo assets/images/technology.webp
+          curl --fail --location --retry 3 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?fm=jpg&fit=crop&w=1800&q=80' -o /tmp/earth.jpg
+          cwebp -q 85 /tmp/earth.jpg -o assets/images/earth.webp
+          webpinfo assets/images/earth.webp
+          curl --fail --location --retry 3 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?fm=jpg&fit=crop&w=1800&q=80' -o /tmp/library.jpg
+          cwebp -q 85 /tmp/library.jpg -o assets/images/library.webp
+          webpinfo assets/images/library.webp
+      - name: Commit local images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/images
+          git diff --cached --quiet || git commit -m "Store optimized local WebP backgrounds"
+          git push
