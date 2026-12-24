@@ -280,8 +280,8 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
     count.textContent=rows.length+' of '+REPOS.length;
     if(!rows.length){list.innerHTML='<li class="empty">No repository matches. Clear the search or pick another topic.</li>';return}
     list.innerHTML=rows.map(function(r){
-      var url=r.u||('https://github.com/yamenetoo/'+r.n);
-      return '<li class="repo'+(r.f?' feat':'')+'"><h3><a href="'+url+'" rel="noopener">'+esc(r.n)+'</a></h3>'+
+      var source=r.u||('https://github.com/yamenetoo/'+r.n); var url='/projects/'+r.n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'/';
+      return '<li class="repo'+(r.f?' feat':'')+'"><h3><a href="'+url+'" rel="noopener">'+esc(r.n)+'</a></h3><a href="'+esc(source)+'">GitHub source</a>'+
         (r.p?'<p class="in">in '+esc(r.p)+'</p>':'')+'<p>'+(r.d?esc(r.d):'No description yet. Open the repository for details.')+'</p>'+
         '<div class="meta"><span><i class="dot" style="background:'+(LC[r.l]||LC[''])+'"></i>'+esc(r.l||'Other')+'</span>'+
         '<span>'+(r.s?'★ '+r.s:'')+'</span></div>'+
