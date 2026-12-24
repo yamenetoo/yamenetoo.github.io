@@ -106,26 +106,32 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
 .wrap{max-width:1320px}header.top{padding:22px 0}.hero{min-height:640px;border-radius:4px;border-color:#39594d;background:#010704}.hero:before{background:linear-gradient(90deg,#010704 5%,#010704d9 35%,#01070422 100%),url('research-field.svg') center/cover}.hero:after{background:linear-gradient(0deg,#01070466,transparent)}.hero h1{font-size:clamp(38px,6vw,82px);letter-spacing:-.055em;max-width:16ch}.hero .avatar{border-color:#08df9c;box-shadow:0 0 40px #08df9c25}.eyebrow{color:#08df9c}.hero .btn{background:#08df9c;color:#010704;border-color:#08df9c}.hero .btn.alt{background:#01070499;color:#e8f1ed;border-color:#39594d}.hero .chips li{background:#10231caa;border-color:#39594d}.btn,.areas>div,.repo{border-radius:4px}.areas>div{background:linear-gradient(145deg,var(--panel),var(--bg));padding:32px}.areas h3{font-size:16px}.areas p{font-size:18px}.areas>div:before{display:block;color:var(--accent);font-family:var(--f-mono);font-size:32px;margin-bottom:32px}.areas>div:nth-child(1):before{content:"01 / ∑"}.areas>div:nth-child(2):before{content:"02 / ◇"}.areas>div:nth-child(3):before{content:"03 / ◎"}.repo:hover{box-shadow:0 12px 35px #08df9c15}#publications{border-radius:4px;background:linear-gradient(90deg,#010704ee,#01070488),url('research-field.svg') center/cover}.workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.workflow button{color:var(--fg);background:var(--panel);border:1px solid var(--line);padding:24px;text-align:left;min-height:110px}.workflow button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -3px var(--accent)}.workflow small{display:block;color:var(--accent);margin-bottom:12px}.workflow-detail{padding:28px;border:1px solid var(--line);margin-top:12px;background:var(--panel);font-size:18px}.section-kicker{font-family:var(--f-mono);color:var(--accent);letter-spacing:.14em;font-size:12px;text-transform:uppercase}@media(max-width:700px){.hero{min-height:0}.workflow{grid-template-columns:repeat(2,1fr)}}
 </style>
 <style>
-.hero:before{background-image:linear-gradient(90deg,#010704f5 0%,#010704d9 35%,#01070455 100%),url('https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=2000&q=85'),url('research-field.svg');background-position:center;background-size:cover}
-#work{position:relative;isolation:isolate;padding:56px 28px;background:linear-gradient(90deg,#010704ee,#010704b8),url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=80') center/cover;color:#e8f1ed;border:1px solid #39594d}
+.hero:before{background-image:linear-gradient(90deg,#010704f5 0%,#010704d9 35%,#01070455 100%),url('assets/images/mathematics.webp'),url('research-field.svg');background-position:center;background-size:cover}
+#work{position:relative;isolation:isolate;padding:56px 28px;background:linear-gradient(90deg,#010704ee,#010704b8),url('assets/images/technology.webp') center/cover;color:#e8f1ed;border:1px solid #39594d}
 #work .sub,#work p{color:#c1d4cb}#work .areas>div{background:#10231ce8;color:#e8f1ed}
-#workflow{padding:56px 28px;background:linear-gradient(90deg,#010704f2,#010704bb),url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80') center/cover;color:#e8f1ed;border:1px solid #39594d}
+#workflow{padding:56px 28px;background:linear-gradient(90deg,#010704f2,#010704bb),url('assets/images/earth.webp') center/cover;color:#e8f1ed;border:1px solid #39594d}
 #workflow .sub{color:#c1d4cb}
-#publications{background:linear-gradient(90deg,#010704f2,#010704a8),url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=80'),url('research-field.svg');background-position:center;background-size:cover}
+#publications{background:linear-gradient(90deg,#010704f2,#010704a8),url('assets/images/library.webp'),url('research-field.svg');background-position:center;background-size:cover}
 @media(max-width:700px){#work,#workflow{padding:32px 16px}.hero:before{background-position:65% center}}
 </style>
 <style id="visible-backgrounds">
 .hero{background:#010704 url('research-field.svg') center/cover no-repeat;min-height:690px}
-.hero:before{z-index:0;background:linear-gradient(90deg,rgba(1,7,4,.85),rgba(1,7,4,.12) 72%,transparent),url('https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=2000&q=85') center/cover no-repeat;opacity:1}
+.hero:before{z-index:0;background:linear-gradient(90deg,rgba(1,7,4,.85),rgba(1,7,4,.12) 72%,transparent),url('assets/images/mathematics.webp') center/cover no-repeat;opacity:1}
 .hero:after{display:none}.hero>div{position:relative;z-index:1;max-width:780px;padding:24px;background:linear-gradient(90deg,#010704d9,#01070480);border-radius:8px}
 #work,#workflow,#publications{background-color:#10231c;background-image:linear-gradient(90deg,#010704b0,#01070433),var(--photo),url('research-field.svg');background-position:center;background-size:cover;background-repeat:no-repeat;min-height:360px}
-#work{--photo:url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1800&q=80')}
-#workflow{--photo:url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80')}
-#publications{--photo:url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1800&q=80')}
+#work{--photo:url('assets/images/technology.webp')}
+#workflow{--photo:url('assets/images/earth.webp')}
+#publications{--photo:url('assets/images/library.webp')}
 #work .areas>div{background:#10231cbf}#work h2,#workflow h2,#publications h2,#work .sub,#workflow .sub,#publications .sub{text-shadow:0 2px 8px #000}
 @media(max-width:700px){.hero{min-height:0;padding:24px 12px}.hero>div{padding:16px}.hero:before{background-position:65% center}}
 </style>
-</head>
+<style>
+.hero:before{background-image:linear-gradient(90deg,#010704b0,#01070415 75%),url('assets/images/mathematics.webp'),url('assets/images/fallback.svg');animation:cinema 22s ease-in-out infinite alternate}
+#work,#workflow,#publications{background-image:linear-gradient(90deg,#01070480,#01070420),var(--photo),url('assets/images/fallback.svg');background-attachment:fixed;background-position:center;background-size:cover}
+.hero>div{background:linear-gradient(90deg,#010704df,#01070466)}
+#work .areas>div{background:#10231cdb}
+@media(max-width:900px),(prefers-reduced-motion:reduce){#work,#workflow,#publications{background-attachment:scroll}.hero:before{animation:none}}
+</style></head>
 <body>
 <div class="wrap">
   <header class="top">
