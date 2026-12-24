@@ -18,8 +18,8 @@
 <style>
 /* Layout: a survey sheet. One wide hero with a land-cover raster, then a filterable index of repositories. */
 :root{
-  --bg:#eef1ee; --panel:#f7f9f6; --fg:#14201b; --muted:#56655e; --line:#cdd6cf;
-  --accent:#1f6f4a; --accent-fg:#ffffff; --built:#c4281b; --water:#419bdf;
+  --bg:#f4f6fa; --panel:#ffffff; --fg:#14243b; --muted:#52647a; --line:#d5deea;
+  --accent:#245b96; --accent-fg:#ffffff; --built:#c4281b; --water:#419bdf;
   --f-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
   --f-body:'Instrument Sans','Segoe UI',system-ui,sans-serif;
   --f-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
@@ -98,7 +98,7 @@ footer code{font-family:var(--f-mono);color:var(--fg);user-select:all}
 <div class="wrap">
   <header class="top">
     <strong>yamenetoo</strong>
-    <nav aria-label="Sections"><a href="#about">About</a><a href="#news">News</a><a href="#work">Research areas</a><a href="#repos">Repositories</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Sections"><a href="#about">About</a><a href="#news">News</a><a href="#work">Research areas</a><a href="#publications">Publications</a><a href="#repos">Repositories</a><a href="#contact">Contact</a></nav>
     <button class="theme" id="themeBtn" type="button" aria-label="Switch colour theme">Theme</button>
   </header>
 
@@ -107,11 +107,11 @@ footer code{font-family:var(--f-mono);color:var(--fg);user-select:all}
       <div class="id">
         <div class="avatar" aria-hidden="false"><span>YM</span><img src="https://avatars.githubusercontent.com/u/48772383?v=4&amp;s=240" alt="Photo of Mohamad Yamen Al-Mohamad" width="120" height="120" onerror="this.remove()"></div>
         <div>
-          <h1>Mohamad Yamen Al-Mohamad</h1>
+          <h1>Dr. Mohamad Yamen Al-Mohamad</h1>
           <p class="ar" lang="ar">محمد يامن المحمد</p>
         </div>
       </div>
-      <p class="lede">Statistician at the University of Tabriz. I work on probability distributions, neural networks and the statistics behind them, and map land-cover change from satellite data.</p>
+      <p class="lede">Research at the intersection of mathematical statistics and deep learning: probability models, statistical inference, neural network analysis and reproducible scientific software.</p>
       <ul class="chips"><li>Statistics</li><li>Deep learning</li><li>Remote sensing</li><li>Seismology</li><li>Google Earth Engine</li><li>Python · R</li></ul>
       <div class="links">
         <a class="btn" href="#repos">Browse repositories</a>
@@ -144,6 +144,11 @@ footer code{font-family:var(--f-mono);color:var(--fg);user-select:all}
     </div>
   </section>
 
+  <section id="publications">
+    <h2>Publications and research profiles</h2>
+    <p class="sub">Consult the scholarly profiles for publication records and citation information.</p>
+    <div class="links"><a class="btn" href="https://scholar.google.com/citations?user=un_6SQwAAAAJ">Google Scholar</a><a class="btn alt" href="https://orcid.org/0009-0009-1665-7203">ORCID</a></div>
+  </section>
   <section id="repos">
     <h2>Repositories</h2>
     <p class="sub">Public repositories on GitHub. Each repository is tagged by what it contains. Search, or filter by topic and language.</p>
@@ -158,7 +163,7 @@ footer code{font-family:var(--f-mono);color:var(--fg);user-select:all}
 
   <footer id="contact">
     <span>Department of Statistics, University of Tabriz, Iran</span>
-    <span>Email <code>yamenmohamad@tabrizu.ac.ir</code></span>
+    <span>Email <a href="mailto:yamenmohamad@tabrizu.ac.ir">yamenmohamad@tabrizu.ac.ir</a></span>
     <span><a href="https://github.com/yamenetoo" rel="noopener">github.com/yamenetoo</a></span>
   </footer>
 </div>
@@ -166,6 +171,18 @@ footer code{font-family:var(--f-mono);color:var(--fg);user-select:all}
 <script>
 (function(){
   var REPOS=[
+{"n":"fuzzyregkit","t":["Statistics"],"l":"","s":0,"d":"Fuzzy statistics. Open the repository for documentation and current status."},
+{"n":"fuzzysample","t":["Statistics"],"l":"","s":0,"d":"Fuzzy statistics. Open the repository for documentation and current status."},
+{"n":"xgamma","t":["Statistics"],"l":"","s":0,"d":"Distribution theory. Open the repository for documentation and current status."},
+{"n":"deepstatguard","t":["Deep learning"],"l":"","s":0,"d":"Statistical deep learning. Open the repository for documentation and current status."},
+{"n":"sbmmod","t":["Statistics"],"l":"","s":0,"d":"Statistical modeling. Open the repository for documentation and current status."},
+{"n":"cppdep","t":["Software"],"l":"","s":0,"d":"Research software. Open the repository for documentation and current status."},
+{"n":"nuclear-mass-peel-cqr","t":["Statistics"],"l":"","s":0,"d":"Research project. Open the repository for documentation and current status."},
+{"n":"fst-architecture-selection","t":["Deep learning"],"l":"","s":0,"d":"Architecture selection. Open the repository for documentation and current status."},
+{"n":"sup-score-growth","t":["Deep learning"],"l":"","s":0,"d":"Network growth. Open the repository for documentation and current status."},
+{"n":"neural-distribution-transformation","t":["Statistics"],"l":"","s":0,"d":"Distribution transformation. Open the repository for documentation and current status."},
+{"n":"GitHub-Colab-Runner","t":["Software"],"l":"","s":0,"d":"Research software. Open the repository for documentation and current status."},
+{"n":"jamsml-templates","t":["Software"],"l":"","s":0,"d":"Scientific writing. Open the repository for documentation and current status."},
     {n:'Statistical-Repository',t:['Statistics'],l:'Jupyter Notebook',s:1,d:'R and Python code behind statistics papers and packages: StressSystems (stress–strength reliability of single components and systems for any two distributions), bootqcc (bootstrap control charts for any distribution), BKwG (beta Kumaraswamy-G family), UnitTrans and unit_transform_dist (distributions on the unit interval), KwLccharts, XGamma laws, fuzzy quantile methods and more. A README maps every subfolder.',f:1},
     {n:'StressSystems',u:'https://github.com/yamenetoo/Statistical-Repository/tree/main/StressSystems',p:'Statistical-Repository',t:['Statistics'],l:'R',s:0,d:'Stress–strength reliability R = P(Y < X) for any two continuous distributions: multi-stress, P(Z < Y < X), s-out-of-k and cascade systems; MLE, MPS, LSE, WLSE, CvM, AD, jackknife, bootstrap and Bayesian estimators; delta, bootstrap and posterior intervals; Monte Carlo engine. R package v0.1.0 with a Colab notebook.'},
     {n:'bootqcc',u:'https://github.com/yamenetoo/Statistical-Repository/tree/main/bootqcc',p:'Statistical-Repository',t:['Statistics'],l:'R',s:0,d:'Parametric bootstrap control charts for any distribution: Phase I limits for a quantile or any statistic, ARL by Monte Carlo, Phase II monitoring and simulation grids. R package v0.1.0 with vignette and validation scripts.'},
@@ -184,7 +201,6 @@ footer code{font-family:var(--f-mono);color:var(--fg);user-select:all}
     {n:'RremoteSensing',t:['Remote sensing'],l:'Python',s:0,d:'Four remote-sensing projects: lulc_toolkit (Dynamic World per district and year), a Markov-CA land-cover model for Jableh, geedownload (area search, any Earth Engine dataset, maps, REST API, interface in Arabic, Persian and English) and usgs-splib07 (USGS spectral library API with preprocessing).',f:1},
     {n:'Artificial-Neural-Network-Analysis-Using-Statistical-Approaches',t:['Deep learning','Statistics'],l:'Python',s:1,d:'annstat: statistical tuning, inference and compression of trained neural networks (classification and regression, any depth), with a GPU experiment suite and Colab notebooks. Companion code of the article with Bevrani and Haydari, arXiv:2409.16426.'},
     {n:'Model-Pruning-',t:['Deep learning'],l:'',s:0,d:'Neural network model pruning. The repository is still empty apart from its title.'},
-    {n:'UQXGD',t:['Statistics'],l:'R',s:0,d:'UQXGD R package.'},
     {n:'SRF_S2',t:['Remote sensing'],l:'Python',s:0,d:'Sentinel-2 spectral response function.'},
     {n:'fractional-delayed-fault-model',t:['Seismology','Statistics'],l:'Python',s:0,d:'Stochastic model of two interacting earthquake faults: Caputo fractional memory, impulsive ruptures and delayed stress pulses. Fitted by maximum likelihood with a particle filter; outputs rupture probabilities for a future window. Includes the validation study, the article and a conference version.'},
     {n:'Sismic-V1',t:['Seismology'],l:'Python',s:0,d:'Python package for seismic data processing, earthquake monitoring, signal processing and visualization.'},
