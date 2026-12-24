@@ -100,12 +100,17 @@ footer code{font-family:var(--f-mono);color:var(--fg);user-select:all}
 :root[data-theme="light"]{--bg:#f4f6fa;--panel:#fff;--fg:#14243b;--muted:#52647a;--line:#d5deea;--accent:#245b96;--accent-fg:#fff;color-scheme:light}
 body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);flex-wrap:wrap;padding:16px 0} header.top nav{gap:16px} header.top strong{color:var(--accent);letter-spacing:.13em} .hero{position:relative;isolation:isolate;overflow:hidden;min-height: min(720px,85vh);display:flex;align-items:center;padding:clamp(28px,6vw,84px);margin:18px 0 32px;border:1px solid #344a65;border-radius:22px;color:#f4f7ff;background:#081221} .hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none} .hero:before{background:linear-gradient(90deg,rgba(5,11,24,.94),rgba(5,11,24,.36)),url('cinematic-field.svg') center/cover;animation:cinema 22s ease-in-out infinite alternate} .hero:after{background:radial-gradient(ellipse at 80% 20%,#4279b833,transparent 65%)} @keyframes cinema{to{transform:scale(1.13) translateX(-1%)}} .hero h1{font-size:clamp(38px,6vw,78px);max-width:15ch;line-height:1.02} .hero .ar{color:#c6d5e8}.hero .lede{color:#d7e3f2;max-width:62ch}.hero .avatar{width:136px;height:136px;border:2px solid #e7bd78;box-shadow:0 0 40px #d6ad6b35}.hero .chips li{background:#0d1a2cbb;border-color:#58718d;color:#e5efff}.hero .btn{background:#e7bd78;color:#101827;border-color:#e7bd78}.hero .btn.alt{background:#101d30aa;color:#fff;border-color:#60758e}.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#e7bd78;margin-bottom:24px}.hero .id{align-items:center}.hero .links{margin-top:30px} section{padding:58px 0} h2{font-size:clamp(28px,4vw,44px)} .areas{gap:16px}.areas>div{padding:30px;border:1px solid var(--line);border-radius:16px;background:var(--panel)} .repo{border-radius:14px;padding:22px;transition:transform .2s,border-color .2s;box-shadow:0 8px 25px #00000012}.repo:hover{transform:translateY(-4px);border-color:var(--accent)} .repo h3{font-size:20px}.repo.feat{border-color:var(--accent)} #publications{padding:48px 32px;border-radius:18px;background:linear-gradient(90deg,#081221ee,#08122188),url('cinematic-network.svg') center/cover;color:#fff} #publications .sub{color:#c8d8eb} #publications .btn.alt{color:#fff;border-color:#7890ab} .btn{border-radius:8px} .btn:hover{filter:brightness(1.12)} @media(max-width:600px){.hero{min-height:0;padding:40px 22px}.hero .id{align-items:flex-start}.hero .avatar{width:100px;height:100px}header.top nav{gap:10px;font-size:12px}section{padding:36px 0}} @media(prefers-reduced-motion:reduce){.hero:before{animation:none}.repo{transition:none}}
 </style>
+<style>
+:root,:root[data-theme="dark"]{--bg:#010704;--panel:#10231c;--fg:#e8f1ed;--muted:#a1b8b2;--line:#39594d;--accent:#08df9c;--accent-fg:#010704}
+:root[data-theme="light"]{--bg:#e8f1ed;--panel:#fff;--fg:#10231c;--muted:#39594d;--line:#a1b8b2;--accent:#087b58;--accent-fg:#fff}
+.wrap{max-width:1320px}header.top{padding:22px 0}.hero{min-height:640px;border-radius:4px;border-color:#39594d;background:#010704}.hero:before{background:linear-gradient(90deg,#010704 5%,#010704d9 35%,#01070422 100%),url('research-field.svg') center/cover}.hero:after{background:linear-gradient(0deg,#01070466,transparent)}.hero h1{font-size:clamp(38px,6vw,82px);letter-spacing:-.055em;max-width:16ch}.hero .avatar{border-color:#08df9c;box-shadow:0 0 40px #08df9c25}.eyebrow{color:#08df9c}.hero .btn{background:#08df9c;color:#010704;border-color:#08df9c}.hero .btn.alt{background:#01070499;color:#e8f1ed;border-color:#39594d}.hero .chips li{background:#10231caa;border-color:#39594d}.btn,.areas>div,.repo{border-radius:4px}.areas>div{background:linear-gradient(145deg,var(--panel),var(--bg));padding:32px}.areas h3{font-size:16px}.areas p{font-size:18px}.areas>div:before{display:block;color:var(--accent);font-family:var(--f-mono);font-size:32px;margin-bottom:32px}.areas>div:nth-child(1):before{content:"01 / ∑"}.areas>div:nth-child(2):before{content:"02 / ◇"}.areas>div:nth-child(3):before{content:"03 / ◎"}.repo:hover{box-shadow:0 12px 35px #08df9c15}#publications{border-radius:4px;background:linear-gradient(90deg,#010704ee,#01070488),url('research-field.svg') center/cover}.workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.workflow button{color:var(--fg);background:var(--panel);border:1px solid var(--line);padding:24px;text-align:left;min-height:110px}.workflow button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -3px var(--accent)}.workflow small{display:block;color:var(--accent);margin-bottom:12px}.workflow-detail{padding:28px;border:1px solid var(--line);margin-top:12px;background:var(--panel);font-size:18px}.section-kicker{font-family:var(--f-mono);color:var(--accent);letter-spacing:.14em;font-size:12px;text-transform:uppercase}@media(max-width:700px){.hero{min-height:0}.workflow{grid-template-columns:repeat(2,1fr)}}
+</style>
 </head>
 <body>
 <div class="wrap">
   <header class="top">
     <strong>MYA / RESEARCH</strong>
-    <nav aria-label="Sections"><a href="#about">About</a><a href="#news">News</a><a href="#work">Research areas</a><a href="#publications">Publications</a><a href="#repos">Repositories</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Sections"><a href="#about">About</a><a href="#news">News</a><a href="#work">Research areas</a><a href="#publications">Publications</a><a href="#workflow">Methodology</a><a href="#repos">Repositories</a><a href="#contact">Contact</a></nav>
     <button class="theme" id="themeBtn" type="button" aria-label="Switch colour theme">Theme</button>
   </header>
 
@@ -142,7 +147,7 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
     </ul>
   </section>
 
-  <section id="work">
+  <section id="work"><p class="section-kicker">01 / Research capabilities</p>
     <h2>Research areas</h2>
     <p class="sub">Three threads that run through the repositories below.</p>
     <div class="areas row g-3 mx-0">
@@ -157,7 +162,7 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
     <p class="sub">Consult the scholarly profiles for publication records and citation information.</p>
     <div class="links"><a class="btn" href="https://scholar.google.com/citations?user=un_6SQwAAAAJ">Google Scholar</a><a class="btn alt" href="https://orcid.org/0009-0009-1665-7203">ORCID</a></div>
   </section>
-  <section id="repos">
+  <section id="workflow"><p class="section-kicker">02 / Research methodology</p><h2>From mathematical theory to reproducible software</h2><p class="sub">Explore the stages of a typical research workflow.</p><div class="workflow" role="group" aria-label="Research stages"><button type="button" aria-pressed="true" data-detail="Define the statistical problem, assumptions and mathematical model."><small>01</small>Model formulation</button><button type="button" aria-pressed="false" data-detail="Develop estimators, algorithms and theoretical properties."><small>02</small>Method development</button><button type="button" aria-pressed="false" data-detail="Evaluate methods with simulation, benchmarks and real data where appropriate."><small>03</small>Validation</button><button type="button" aria-pressed="false" data-detail="Document reproducible code, examples and research limitations."><small>04</small>Research software</button></div><div class="workflow-detail" aria-live="polite">Define the statistical problem, assumptions and mathematical model.</div></section><section id="repos"><p class="section-kicker">03 / Open research catalogue</p>
     <h2>Repositories</h2>
     <p class="sub">Public repositories on GitHub. Each repository is tagged by what it contains. Search, or filter by topic and language.</p>
     <div class="tools">
@@ -274,5 +279,5 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
 })();
 </script>
 
-</body>
+<script>document.querySelectorAll('.workflow button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.workflow button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});document.querySelector('.workflow-detail').textContent=b.dataset.detail})});</script></body>
 </html>
