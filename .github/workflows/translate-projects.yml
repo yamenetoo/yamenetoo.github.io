@@ -4,7 +4,6 @@ on:
   push:
     branches: [main]
     paths:
-      - 'projects/**'
       - 'translations/project-descriptions.json'
       - 'translations/manual-project-pages.json'
       - 'scripts/translate_site.py'
@@ -75,7 +74,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$branch"
-          git add ar fa ru projects sitemap.xml translations/reports .github/workflows/website-quality.yml
+          git add ar fa ru projects sitemap.xml translations/reports
           git commit -m "Generate Arabic, Persian and Russian technical project pages" || { echo "No changes"; exit 0; }
           git push origin "$branch"
           echo "Review: https://github.com/${GITHUB_REPOSITORY}/compare/main...${branch}?expand=1" >> "$GITHUB_STEP_SUMMARY"

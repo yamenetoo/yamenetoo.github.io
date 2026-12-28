@@ -47,10 +47,6 @@ root=ET.Element("{"+ns+"}urlset")
 for url in sorted(set(urls)):
     ET.SubElement(ET.SubElement(root,"{"+ns+"}url"),"{"+ns+"}loc").text=url
 ET.ElementTree(root).write("sitemap.xml",encoding="utf-8",xml_declaration=True)
-# Increase audit parallelism to account for four complete project catalogues.
-workflow=Path(".github/workflows/website-quality.yml")
-s=workflow.read_text().replace("max-parallel: 8","max-parallel: 12").replace("shard: [0, 1, 2, 3, 4, 5, 6, 7]","shard: ["+", ".join(map(str,range(24)))+"]").replace("SHARD_COUNT: 8","SHARD_COUNT: 24").replace("len(b)==8","len(b)==24")
-workflow.write_text(s)
 Path("translations/reports").mkdir(parents=True,exist_ok=True)
 for l in langs:shutil.copy(bundle/f"translation-{l}.json",f"translations/reports/translation-{l}.json")
 print(f"Verified project route coverage: {len(source_pages)} per language; {len(set(urls))} sitemap entries")

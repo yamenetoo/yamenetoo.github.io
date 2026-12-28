@@ -11,6 +11,22 @@ concurrency:
   group: quality-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      shards: ${{ steps.matrix.outputs.shards }}
+      matrix: ${{ steps.matrix.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: matrix
+        run: |
+          python - <<'PY'
+          import json, math, os, subprocess
+          pages = sum(x.endswith(".html") for x in subprocess.check_output(["git","ls-files","-z"]).decode().split("\0"))
+          shards = max(1,min(32,math.ceil(pages/27)))
+          with open(os.environ["GITHUB_OUTPUT"],"a") as f:
+              f.write(f"shards={shards}\nmatrix={json.dumps(list(range(shards)))}\n")
+          PY
   static:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
@@ -31,16 +47,17 @@ jobs:
           path: quality-reports/static/
           if-no-files-found: warn
   browser:
+    needs: plan
     runs-on: ubuntu-24.04
-    timeout-minutes: 55
+    timeout-minutes: 75
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 12
       matrix:
-        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+        shard: ${{ fromJSON(needs.plan.outputs.matrix) }}
     env:
       SHARD: ${{ matrix.shard }}
-      SHARD_COUNT: 8
+      SHARD_COUNT: ${{ needs.plan.outputs.shards }}
       QUALITY_TOOLS: /tmp/website-quality-tools
     steps:
       - uses: actions/checkout@v4
@@ -70,7 +87,7 @@ jobs:
           if-no-files-found: warn
   summary:
     if: always()
-    needs: [static, browser]
+    needs: [plan, static, browser]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/download-artifact@v4
@@ -82,6 +99,7 @@ jobs:
         env:
           STATIC_STATUS: ${{ needs.static.result }}
           BROWSER_STATUS: ${{ needs.browser.result }}
+          SHARDS: ${{ needs.plan.outputs.shards }}
         run: |
           python - <<'PY'
           import json, os
@@ -98,7 +116,7 @@ jobs:
           findings = s.get('issues',[]) + [f for r in b for f in r['findings']]
           errors = sum(f['level']=='error' for f in findings)
           warnings = sum(f['level']=='warning' for f in findings)
-          complete = bool(s) and len(b)==8 and page_count==expected and checks==3*expected and lh==2*s.get('content_pages',0)
+          complete = bool(s) and len(b)==int(os.environ.get('SHARDS') or 0) and page_count==expected and checks==3*expected and lh==2*s.get('content_pages',0)
           lines = ['# Website Quality Guard', '', f"Static job: {os.environ['STATIC_STATUS']} | Browser job: {os.environ['BROWSER_STATUS']}", f"HTML files: {expected} | Browser pages: {page_count} | Viewport tests: {checks} | Lighthouse scores: {lh}", f"Errors: {errors} | Warnings: {warnings} | Complete: {complete}", '', 'See individual artifacts for full findings and Lighthouse JSON.', '', '## Package versions']
           lines += [f"- {v['registry']} {v['name']}: {v['version'] or 'unverified'}" for v in s.get('versions',[])]
           Path('quality-summary.md').write_text('\n'.join(lines)+'\n')
