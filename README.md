@@ -79,3 +79,7 @@ All 44 catalogue descriptions have editorial Arabic, Persian and Russian transla
 The [Translate technical project pages](https://github.com/yamenetoo/yamenetoo.github.io/actions/workflows/translate-projects.yml) workflow generates the remaining project pages and completes research division labels locally with [M2M100](https://huggingface.co/facebook/m2m100_418M) and CTranslate2, no paid inference service or API key. It checks numeric tokens, acronyms, formula symbols, preserves code, and flags uncertain segments in the output reports. Automated output is explicitly marked as machine translation. The workflow writes a review branch, not main; a human should verify scientific terminology and merge after checking the artifacts and Website Quality Guard. Existing editorial translations are not machine-retranslated. English remains the original reference.
 
 To refresh generated technical pages after editing the English source, use **Run workflow** in Translate technical project pages. Quality Guard automatically sizes its browser matrix from the number of HTML files.
+
+## Full technical catalogue published
+
+All 182 original technical project pages now have Arabic, Persian and Russian routes. The generated translations from run 52403076937 are integrated with the latest English and localized home pages, including localized project links. Machine translations remain explicitly marked for terminology review, with reports under translations/reports. No new experimental results are claimed.
