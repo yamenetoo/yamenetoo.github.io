@@ -157,9 +157,9 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
 <div class="wrap">
   <header class="top">
     <strong>MYA / RESEARCH</strong>
-    <nav id="sections" aria-label="Sections"><a href="#about">About</a><a href="#work">Research</a><a href="#publications">Publications</a><a href="#workflow">Methods</a><a href="#repos">Projects</a><a href="#news">Teaching</a><a href="/cv/">CV</a><a href="#contact">Contact</a></nav>
+    <nav id="sections" aria-label="Sections"><a href="#about">About</a><a href="#work">Research</a><a href="#publications">Publications</a><a href="#figures">Figures</a><a href="#repos">Projects</a><a href="/services/">Services</a><a href="/collaboration/">Collaborate</a><a href="/cv/">CV</a><a href="#contact">Contact</a></nav>
     <button class="theme" id="themeBtn" type="button" aria-label="Switch colour theme">Theme</button>
-  </header>
+  </header><main>
 
   <div class="hero" id="about">
     <div>
@@ -167,14 +167,14 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
       <div class="id">
         <div class="avatar" aria-hidden="false"><span>YM</span><img src="/assets/portrait.jpg" alt="Photo of Mohamad Yamen Al-Mohamad" width="120" height="120" onerror="this.remove()"></div>
         <div>
-          <h1>Mohamad Yamen Al-Mohamad</h1>
+          <h1>Mohamad Yamen <span>Al-Mohamad</span></h1>
           <p class="ar" lang="ar">محمد يامن المحمد</p>
         </div>
       </div>
       <p class="lede">I study how to measure uncertainty in neural networks and how to decide which neurons to keep. I also develop probability models and publish statistical tools in Python and R.</p>
       <ul class="chips"><li>Statistics</li><li>Deep learning</li><li>Remote sensing</li><li>Seismology</li><li>Google Earth Engine</li><li>Python · R</li></ul>
       <div class="links d-flex flex-wrap gap-2">
-        <a class="btn" href="#repos">Browse projects</a><a class="btn alt" href="/cv/">Academic CV</a>
+        <a class="btn" href="#repos">Browse projects</a><a class="btn alt" href="/collaboration/">Collaborate</a><a class="btn alt" href="/cv/">Academic CV</a><a class="btn alt" href="https://www.linkedin.com/in/mohamad-yamen-mohamad/">LinkedIn</a>
         <a class="btn alt" href="https://github.com/yamenetoo" rel="noopener">GitHub profile</a>
         <a class="btn alt" href="https://scholar.google.com/citations?user=un_6SQwAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a>
         <a class="btn alt" href="https://orcid.org/0009-0009-1665-7203" rel="noopener">ORCID</a>
@@ -187,10 +187,41 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
   <section id="work"><p class="section-kicker">01 / Research</p><h2>Research areas</h2><div class="branch-grid"><a class="branch-card" href="/research/statistics/" style="--cover:url('/assets/images/mathematics.webp')"><small>28 catalogue entries / ↗</small><h3>Statistics</h3><p>Probability distributions, statistical inference, reliability and fuzzy methods.</p></a><a class="branch-card" href="/research/deep-learning/" style="--cover:url('/assets/images/technology.webp')"><small>9 catalogue entries / ↗</small><h3>Deep learning</h3><p>Neural architectures, statistical learning and model optimization.</p></a><a class="branch-card" href="/research/remote-sensing/" style="--cover:url('/assets/images/earth.webp')"><small>2 catalogue entries / ↗</small><h3>Remote sensing</h3><p>Satellite data, land-cover analysis and spectral modeling.</p></a><a class="branch-card" href="/research/computer-vision/" style="--cover:url('/assets/images/technology.webp')"><small>1 catalogue entry / ↗</small><h3>Computer vision</h3><p>Image and video analysis, detection and tracking.</p></a><a class="branch-card" href="/research/nlp/" style="--cover:url('/assets/images/technology.webp')"><small>1 catalogue entry / ↗</small><h3>NLP</h3><p>Natural language processing and sentiment analysis.</p></a><a class="branch-card" href="/research/finance/" style="--cover:url('/assets/images/mathematics.webp')"><small>2 catalogue entries / ↗</small><h3>Finance</h3><p>Financial forecasting and computational tools.</p></a><a class="branch-card" href="/research/seismology/" style="--cover:url('/assets/images/earth.webp')"><small>2 catalogue entries / ↗</small><h3>Seismology</h3><p>Earthquake modeling and seismic signal analysis.</p></a><a class="branch-card" href="/research/software/" style="--cover:url('/assets/images/library.webp')"><small>7 catalogue entries / ↗</small><h3>Software</h3><p>Scientific software, reproducibility and developer tools.</p></a></div></section>
 
   <section id="publications">
-    <h2>Selected publications and preprints</h2><ul class="papers"><li><small>2026 · SSRN preprint</small><br><a href="https://doi.org/10.2139/ssrn.7467424">Deep Learning as Statistical Modelling: Seven Families and Their Probabilistic Foundations</a></li><li><small>2026 · SSRN preprint</small><br><a href="https://doi.org/10.2139/ssrn.7273396">Bootstrap Statistical Testing for Neuron Significance with False Discovery Rate Control in Deep Neural Networks</a></li><li><small>2025 · ICAIIT Proceedings, 13(2), 319–330</small><br><a href="https://doi.org/10.25673/120452">Mathematical Model Using LU Decomposition as Cryptographic System</a></li><li><small>2024 · arXiv preprint</small><br><a href="https://doi.org/10.48550/arXiv.2409.16426">Statistical Tuning of Artificial Neural Network</a></li></ul>
+    <h2>Selected publications and preprints</h2><p class="source-note">Citation counts by source · 28 December 2026. Each index covers different publications. Counts refer to individual records.</p><ul class="papers"><li><small>2026 · SSRN preprint</small><br><a href="https://doi.org/10.2139/ssrn.7467424">Deep Learning as Statistical Modelling: Seven Families and Their Probabilistic Foundations</a><div class="cite"><a href="https://openalex.org/W7213362362">1 citation · OpenAlex ↗</a><button type="button" class="copy" hidden>Copy BibTeX</button><details><summary>BibTeX</summary><pre>@misc{AlMohamad2026Seven,
+  author = {Al-Mohamad, Mohamad Yamen and Heydari, Ali Akbar and Jabbari Khamnei, Hossein and Lakestani, Mehrdad and Franoudkia, Hajar},
+  title = {{Deep Learning as Statistical Modelling: Seven Families and Their Probabilistic Foundations}},
+  year = {2026},
+  doi = {10.2139/ssrn.7467424},
+  url = {https://doi.org/10.2139/ssrn.7467424},
+  howpublished = {SSRN preprint}
+}</pre></details><span role="status"></span></div></li><li><small>2026 · SSRN preprint</small><br><a href="https://doi.org/10.2139/ssrn.7273396">Bootstrap Statistical Testing for Neuron Significance with False Discovery Rate Control in Deep Neural Networks</a><div class="cite"><a href="https://api.crossref.org/works/10.2139/ssrn.7273396">0 citations · Crossref ↗</a><button type="button" class="copy" hidden>Copy BibTeX</button><details><summary>BibTeX</summary><pre>@misc{AlMohamad2026Bootstrap,
+  author = {Al-Mohamad, Mohamad Yamen and Heydari, Ali Akbar and Jabbari Khamnei, Hossein and Lakestani, Mehrdad and Farnoudkia, Hajar},
+  title = {{Bootstrap Statistical Testing for Neuron Significance with False Discovery Rate Control in Deep Neural Networks}},
+  year = {2026},
+  doi = {10.2139/ssrn.7273396},
+  url = {https://doi.org/10.2139/ssrn.7273396},
+  howpublished = {SSRN preprint}
+}</pre></details><span role="status"></span></div></li><li><small>2025 · ICAIIT Proceedings, 13(2), 319–330</small><br><a href="https://doi.org/10.25673/120452">Mathematical Model Using LU Decomposition as Cryptographic System</a><div class="cite"><a href="https://api.datacite.org/dois/10.25673/120452">0 citations · DataCite ↗</a><button type="button" class="copy" hidden>Copy BibTeX</button><details><summary>BibTeX</summary><pre>@inproceedings{Abed2025LU,
+  author = {AL-Din Abed, Basim Najim and Majeed, Sundus Hatem and Al-Mohamad, Mohamad Yamen and Hameed, Mohanad Abdulrahman and Abdullah, Jenan Najim},
+  title = {{Mathematical Model Using LU Decomposition as Cryptographic System}},
+  year = {2025},
+  doi = {10.25673/120452},
+  url = {https://doi.org/10.25673/120452},
+  booktitle = {ICAIIT Proceedings},
+  volume = {13},
+  number = {2},
+  pages = {319--330}
+}</pre></details><span role="status"></span></div></li><li><small>2024 · arXiv preprint</small><br><a href="https://doi.org/10.48550/arXiv.2409.16426">Statistical Tuning of Artificial Neural Network</a><div class="cite"><a href="https://openalex.org/W4403789137">1 citation · OpenAlex ↗</a><button type="button" class="copy" hidden>Copy BibTeX</button><details><summary>BibTeX</summary><pre>@misc{AlMohamad2024Tuning,
+  author = {Al-Mohamad, Mohamad Yamen and Bevrani, Hossein and Haydari, Ali Akbar},
+  title = {{Statistical Tuning of Artificial Neural Network}},
+  year = {2024},
+  doi = {10.48550/arXiv.2409.16426},
+  url = {https://doi.org/10.48550/arXiv.2409.16426},
+  howpublished = {arXiv preprint}
+}</pre></details><span role="status"></span></div></li></ul><a class="bibfile" href="/assets/publications.bib" download>Download all references (.bib)</a>
     <div class="links"><a class="btn" href="https://scholar.google.com/citations?user=un_6SQwAAAAJ">Google Scholar</a><a class="btn alt" href="https://orcid.org/0009-0009-1665-7203">ORCID</a></div>
   </section>
-  <section id="workflow"><p class="section-kicker">02 / Research methodology</p><h2>From mathematical theory to reproducible software</h2><p class="sub">Explore the stages of a typical research workflow.</p><div class="workflow" role="group" aria-label="Research stages"><button type="button" aria-pressed="true" data-detail="Define the statistical problem, assumptions and mathematical model."><small>01</small>Model formulation</button><button type="button" aria-pressed="false" data-detail="Develop estimators, algorithms and theoretical properties."><small>02</small>Method development</button><button type="button" aria-pressed="false" data-detail="Evaluate methods with simulation, benchmarks and real data where appropriate."><small>03</small>Validation</button><button type="button" aria-pressed="false" data-detail="Document reproducible code, examples and research limitations."><small>04</small>Research software</button></div><div class="workflow-detail" aria-live="polite">Define the statistical problem, assumptions and mathematical model.</div></section><section id="repos"><p class="section-kicker">03 / Open research catalogue</p>
+  <section id="figures"><div class="gallery-head"><h2>Research in figures</h2><div class="arrows" hidden><button aria-label="Previous figure">←</button><span role="status"></span><button aria-label="Next figure">→</button></div></div><div class="slide"><figure class="plot"><a href="/assets/figures/annstat.png" aria-label="Enlarge annstat · Network reduction"><img loading="lazy" src="/assets/figures/annstat.png" alt="Changes in performance as the fraction of retained neurons varies across five datasets. The horizontal baseline represents the full network."></a><figcaption><small>Experiment · annstat · Network reduction</small><p>Changes in performance as the fraction of retained neurons varies across five datasets. The horizontal baseline represents the full network.</p><a href="/assets/figures/annstat.png">Full size</a> · <a href="https://raw.githubusercontent.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches/1ef582d7928a754046c48db011671ace09893c1b/experiments/figures/e4_reduction.png">Original figure ↗</a></figcaption></figure><a class="action" href="/projects/artificial-neural-network-analysis-using-statistical-approaches/">Explore project →</a></div><div class="slide"><figure class="plot"><a href="/assets/figures/coverage.png" aria-label="Enlarge annstat · Interval coverage"><img loading="lazy" src="/assets/figures/coverage.png" alt="Coverage of accuracy intervals at three true accuracy levels as test sample size increases."></a><figcaption><small>Simulation · annstat · Interval coverage</small><p>Coverage of accuracy intervals at three true accuracy levels as test sample size increases.</p><a href="/assets/figures/coverage.png">Full size</a> · <a href="https://raw.githubusercontent.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches/1ef582d7928a754046c48db011671ace09893c1b/experiments/figures/e1_coverage.png">Original figure ↗</a></figcaption></figure><a class="action" href="/projects/artificial-neural-network-analysis-using-statistical-approaches/">Explore project →</a></div><div class="slide"><figure class="plot"><a href="/assets/figures/fuzzysample.png" aria-label="Enlarge fuzzysample · Membership functions"><img loading="lazy" src="/assets/figures/fuzzysample.png" alt="Four sets of simulated fuzzy observations show how membership curves vary across samples."></a><figcaption><small>Example · fuzzysample · Membership functions</small><p>Four sets of simulated fuzzy observations show how membership curves vary across samples.</p><a href="/assets/figures/fuzzysample.png">Full size</a> · <a href="https://raw.githubusercontent.com/yamenetoo/fuzzysample/33f9258d6a6e8a333fc95a4bfc66def5dc105d46/examples/demo.png">Original figure ↗</a></figcaption></figure><a class="action" href="/projects/fuzzysample/">Explore project →</a></div><div class="slide"><figure class="plot"><a href="/assets/figures/xgamma.png" aria-label="Enlarge xgamma · Weibull extension"><img loading="lazy" src="/assets/figures/xgamma.png" alt="Density and hazard curves for three parameter settings in the Weibull example."></a><figcaption><small>Example · xgamma · Weibull extension</small><p>Density and hazard curves for three parameter settings in the Weibull example.</p><a href="/assets/figures/xgamma.png">Full size</a> · <a href="https://raw.githubusercontent.com/yamenetoo/xgamma/a8e533688d616f80baf018ceb9bd57a336a5ea38/docs/img/oxg_weibull.png">Original figure ↗</a></figcaption></figure><a class="action" href="/projects/xgamma/">Explore project →</a></div><div class="slide"><figure class="plot"><a href="/assets/figures/bootqcc.png" aria-label="Enlarge bootqcc · Process monitoring"><img loading="lazy" src="/assets/figures/bootqcc.png" alt="A bootstrap distribution defines the control limits. The highlighted point crosses the upper limit."></a><figcaption><small>Diagram · bootqcc · Process monitoring</small><p>A bootstrap distribution defines the control limits. The highlighted point crosses the upper limit.</p><a href="/assets/figures/bootqcc.png">Full size</a> · <a href="https://raw.githubusercontent.com/yamenetoo/Statistical-Repository/824aab4c98f44e7138deea98b82d7b058ed0a5fa/bootqcc/man/figures/chart-illustration.png">Original figure ↗</a></figcaption></figure><a class="action" href="/projects/bootqcc/">Explore project →</a></div><div class="slide"><figure class="plot"><a href="/assets/figures/unit.png" aria-label="Enlarge unit-transform-dist · Model fitting"><img loading="lazy" src="/assets/figures/unit.png" alt="Histograms and fitted density curves illustrate several shapes on the unit interval."></a><figcaption><small>Example · unit-transform-dist · Model fitting</small><p>Histograms and fitted density curves illustrate several shapes on the unit interval.</p><a href="/assets/figures/unit.png">Full size</a> · <a href="https://raw.githubusercontent.com/yamenetoo/Statistical-Repository/824aab4c98f44e7138deea98b82d7b058ed0a5fa/UnitI%20Python/examples/demo.png">Original figure ↗</a></figcaption></figure><a class="action" href="/projects/uniti-python/">Explore project →</a></div></section><section id="packages"><h2>Software on CRAN and PyPI</h2><div class="tiles"><article><small>PyPI / Python</small><h3><a href="/projects/artificial-neural-network-analysis-using-statistical-approaches/">annstat</a></h3><p>Test and simplify trained neural networks.</p><a class="action" href="https://pypi.org/project/annstat/">PyPI · annstat ↗</a></article><article><small>PyPI / Python</small><h3><a href="/projects/fuzzysample/">fuzzysample</a></h3><p>Simulate fuzzy observations and analyse uncertainty.</p><a class="action" href="https://pypi.org/project/fuzzysample/">PyPI · fuzzysample ↗</a></article><article><small>PyPI / Python</small><h3><a href="/projects/xgamma/">xgamma</a></h3><p>Fit and compare Xgamma distribution models.</p><a class="action" href="https://pypi.org/project/xgamma/">PyPI · xgamma ↗</a></article><article><small>PyPI / Python</small><h3><a href="/projects/uniti-python/">unit-transform-dist</a></h3><p>Model continuous measurements between zero and one.</p><a class="action" href="https://pypi.org/project/unit-transform-dist/">PyPI · unit-transform-dist ↗</a></article><article><small>CRAN / R</small><h3><a href="/projects/unittrans/">UnitTrans</a></h3><p>Transform distributions to the unit interval.</p><a class="action" href="https://cran.r-project.org/web/packages/UnitTrans/index.html">CRAN · UnitTrans ↗</a></article><article><small>CRAN / R</small><h3><a href="/projects/bootqcc/">bootqcc</a></h3><p>Build bootstrap control charts for process monitoring.</p><a class="action" href="https://cran.r-project.org/web/packages/bootqcc/index.html">CRAN · bootqcc ↗</a></article></div></section><section id="workflow"><p class="section-kicker">02 / Research methodology</p><h2>From mathematical theory to reproducible software</h2><p class="sub">Explore the stages of a typical research workflow.</p><div class="workflow" role="group" aria-label="Research stages"><button type="button" aria-pressed="true" data-detail="Define the statistical problem, assumptions and mathematical model."><small>01</small>Model formulation</button><button type="button" aria-pressed="false" data-detail="Develop estimators, algorithms and theoretical properties."><small>02</small>Method development</button><button type="button" aria-pressed="false" data-detail="Evaluate methods with simulation, benchmarks and real data where appropriate."><small>03</small>Validation</button><button type="button" aria-pressed="false" data-detail="Document reproducible code, examples and research limitations."><small>04</small>Research software</button></div><div class="workflow-detail" aria-live="polite">Define the statistical problem, assumptions and mathematical model.</div></section><section id="repos"><p class="section-kicker">03 / Open research catalogue</p>
     <h2>Research projects and software</h2>
     <p class="sub">27 repositories and 17 subprojects. Filter by field or language, or search for a method or package.</p>
     <div class="tools">
@@ -215,7 +246,7 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
   </section><section id="contact" class="contact-section" aria-labelledby="contact-title">
  <p class="contact-kicker">Let's connect / Research &amp; collaboration</p>
  <h2 id="contact-title">Contact &amp; connections</h2>
- <p class="contact-intro">I welcome research positions and collaborations in statistical modelling, machine learning evaluation and scientific software. For consulting, send a short description of your data, question and timeline. Reach out through the channels below.</p>
+ <p class="contact-intro">I welcome research positions and collaborations in statistical modelling, machine learning evaluation and scientific software. For consulting, send a short description of your data, question and timeline. <a href="/services/">Explore services</a> or <a href="/collaboration/">propose a joint project</a>.</p>
  <div class="contact-grid"><a class="contact-tile" href="/cv/"><small>Academic profile</small><strong>Curriculum Vitae</strong><span>View / Print CV</span></a>
    <a class="contact-tile" href="tel:+989360807824"><small>Phone</small><strong>Call me</strong><span dir="ltr">+98 936 080 7824</span></a>
    <a class="contact-tile" href="https://wa.me/989360807824" rel="noopener noreferrer"><small>Messaging</small><strong>WhatsApp</strong><span dir="ltr">+98 936 080 7824</span></a>
@@ -224,14 +255,14 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
    <a class="contact-tile" href="https://github.com/yamenetoo" rel="noopener noreferrer"><small>Open-source code</small><strong>GitHub</strong><span>@yamenetoo</span></a>
    <div class="contact-tile"><small>Affiliation</small><strong>Department of Statistics</strong><span>University of Tabriz, Iran</span></div>
  </div>
- <div class="contact-socials" aria-label="Research profiles">
+ <div class="contact-socials" aria-label="Research profiles"><a href="https://www.linkedin.com/in/mohamad-yamen-mohamad/">LinkedIn</a>
    <a href="https://scholar.google.com/citations?user=un_6SQwAAAAJ" rel="noopener noreferrer">Google Scholar ↗</a>
    <a href="https://orcid.org/0009-0009-1665-7203" rel="noopener noreferrer">ORCID ↗</a>
    <a href="https://github.com/yamenetoo" rel="noopener noreferrer">GitHub ↗</a>
  </div>
  
 </section>
-<footer aria-label="Site footer"><span>© <span id="footer-year">2026</span> Mohamad Yamen Al-Mohamad</span><span>Statistics · Deep Learning · Research Software</span><span><a href="#about">Back to top ↑</a></span></footer>
+</main><footer aria-label="Site footer"><span>© <span id="footer-year">2026</span> Mohamad Yamen Al-Mohamad</span><span>Statistics · Deep Learning · Research Software</span><span><a href="#about">Back to top ↑</a></span></footer>
 </div>
 
 <script>
@@ -567,7 +598,7 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
       "Deep learning",
       "Statistics"
     ],
-    "l": "Python",
+    "l": "Python / Jupyter Notebook",
     "s": 1,
     "d": "annstat: statistical tuning, inference and compression of trained neural networks (classification and regression, any depth), with a GPU experiment suite and Colab notebooks. Companion code of the article with Bevrani and Haydari, arXiv:2409.16426.",
     "title": "annstat · Statistical neural network analysis",
@@ -601,7 +632,7 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
       "Seismology",
       "Statistics"
     ],
-    "l": "Python",
+    "l": "Python / Jupyter Notebook",
     "s": 0,
     "d": "Stochastic model of two interacting earthquake faults: Caputo fractional memory, impulsive ruptures and delayed stress pulses. Fitted by maximum likelihood with a particle filter; outputs rupture probabilities for a future window. Includes the validation study, the article and a conference version.",
     "title": "fractional-delayed-fault-model",
@@ -695,7 +726,7 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
       "Deep learning",
       "Statistics"
     ],
-    "l": "Python",
+    "l": "Python / Jupyter Notebook",
     "s": 0,
     "d": "fastfacetrack: face detection, extraction and target-face classification on video, with a built-in simulator and a one-click Colab notebook. Also SWIFT-MO, a scan-statistic engine that detects and classifies moving objects with a calibrated false-alarm threshold.",
     "title": "Fast-Face-tracking",
@@ -753,7 +784,7 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
   var list=document.getElementById('list'),tabs=document.getElementById('tabs'),sel=document.getElementById('lang'),
       q=document.getElementById('q'),count=document.getElementById('count');
 
-  var langs=[];REPOS.forEach(function(r){if(r.l&&langs.indexOf(r.l)<0)langs.push(r.l)});langs.sort();
+  var langs=[];REPOS.forEach(function(r){r.l.split(' / ').forEach(l=>{if(l&&!langs.includes(l))langs.push(l)})});langs.sort();
   sel.innerHTML='<option value="">All languages</option>'+langs.map(function(l){return '<option>'+l+'</option>'}).join('');
 
   function renderTabs(){
@@ -761,14 +792,14 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
     TOPICS.forEach(function(p){
       var b=document.createElement('button');b.type='button';b.textContent=p[1]+(p[0]==='all'?'':' '+REPOS.filter(function(r){return r.t.indexOf(p[0])>=0}).length);
       b.setAttribute('aria-pressed',String(topic===p[0]));
-      b.onclick=function(){topic=p[0];renderTabs();render()};
+      b.onclick=function(){topic=p[0];for(const tab of tabs.children)tab.setAttribute('aria-pressed',String(tab===b));render()};
       tabs.appendChild(b);
     });
   }
   function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
   function render(){
     var rows=REPOS.filter(function(r){
-      return (topic==='all'||r.t.indexOf(topic)>=0)&&(!lang||r.l===lang)&&
+      return (topic==='all'||r.t.indexOf(topic)>=0)&&(!lang||r.l.split(' / ').includes(lang))&&
         (!query||(r.n+' '+r.title+' '+r.d+' '+(r.p||'')).toLowerCase().indexOf(query)>=0);
     }).sort(function(a,b){return (b.f||0)-(a.f||0)});
     count.textContent=rows.length+' of '+REPOS.length;
@@ -804,15 +835,7 @@ body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{po
   }
   refreshCounts();
 
-  /* Theme toggle: cycles system -> light -> dark; remembered if storage works */
-  var root=document.documentElement,btn=document.getElementById('themeBtn');
-  try{var saved=localStorage.getItem('theme');if(saved)root.setAttribute('data-theme',saved)}catch(e){}
-  btn.onclick=function(){
-    var cur=root.getAttribute('data-theme');
-    var dark=cur?cur==='dark':true;
-    var next=dark?'light':'dark';root.setAttribute('data-theme',next);
-    try{localStorage.setItem('theme',next)}catch(e){}
-  };
+
 
 })();
 </script>

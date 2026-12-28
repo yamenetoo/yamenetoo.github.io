@@ -43,3 +43,53 @@ header.top nav { gap:14px }
  .hero .eyebrow {font-size:11px;letter-spacing:.08em}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+header.top nav{order:1}
+header.top .theme{order:2}
+header.top .menu{order:3}
+#workflow .workflow-detail{color:var(--fg)}
+#work h2,#work .section-kicker{text-shadow:none}
+.hero,.branch-hero { position:relative; isolation:isolate; overflow:hidden; background:#020b09; padding-bottom:64px }
+.hero::before,.branch-hero::before { content:""; position:absolute; inset:0; z-index:-2; background:linear-gradient(90deg,#010907fa,#02100db3 65%,#07161299),var(--cover,url('/assets/images/mathematics.webp')) center/cover; animation:none; opacity:.72 }
+.hero canvas,.branch-hero canvas { width:100%;height:100%;position:absolute;inset:0;z-index:-1;pointer-events:none;mask-image:linear-gradient(90deg,#0002,#0004 40%,black 68%) }
+.hero>div { background:linear-gradient(90deg,#010907e6,#01090766);max-width:710px }
+.branch-hero h1,.branch-hero>p{max-width:740px;text-shadow:0 2px 6px #000}
+.branch-hero>p {font-size:18px}
+.branch-hero>p.eyebrow {color:#ffd37b;font-size:13px}
+.branch-hero .btn,.motion,.arrows button,.copy,.action{font:500 14px/1.4 var(--f-mono,monospace);display:inline-block;padding:10px 14px;border:1px solid #598273;border-radius:6px;color:#edfff8;background:#051b15;cursor:pointer;text-decoration:none}
+.motion{position:absolute;right:16px;bottom:14px;z-index:3;font-size:12px}
+.motion:hover,.arrows button:hover,.copy:hover,.action:hover,.branch-hero .btn:hover{color:#10231c;background:#ffd37b}
+.feature{padding:clamp(23px,5vw,68px);padding-bottom:72px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px;margin-top:24px}
+.tiles article{display:flex;flex-direction:column;align-items:flex-start;padding:24px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.tiles article a:last-child{margin-top:auto}
+.tiles h3{margin:18px 0 10px;font-size:23px}
+.tiles small,.plot small{font:500 13px/1.5 var(--f-mono,monospace);color:var(--accent)}
+.tiles p,.plot p{color:var(--fg);font-size:17px}
+#publications .source-note,#publications .bibfile{color:#dbeee7}
+#publications .bibfile {display:inline-block;margin-bottom:18px}
+.cite,.arrows,.gallery-head{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.cite{margin-top:14px;color:#f1fff8;font-size:14px}
+.cite a{font-size:14px;color:#ffd37b}
+.cite details[open]{width:100%;min-width:0}
+.cite pre{white-space:pre-wrap;overflow-wrap:anywhere;max-width:100%;padding:16px;background:#01150f;color:white}
+.gallery-head{justify-content:space-between;margin-bottom:24px}
+.arrows{font:14px var(--f-mono)}
+.arrows button{font-size:21px;padding:7px 15px}
+.plot{margin:24px 0;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:center;border:1px solid var(--line);background:var(--panel);border-radius:10px;overflow:hidden}
+.plot>a{display:flex;width:100%;background:white;align-items:center;justify-content:center;min-height:290px}
+.plot img{width:100%;height:clamp(260px,28vw,420px);object-fit:contain;cursor:zoom-in}
+.plot figcaption{padding:clamp(18px,3vw,40px)}
+.plot p{margin:16px 0}
+.slide .plot small{color:#ffd37b}
+.slide .plot{background:#101612;color:white}
+.slide .plot p{color:#edf4ee}
+.slide .plot a{color:white}
+@media(prefers-reduced-motion:no-preference){.slide:not([hidden]){animation:appear .38s ease-out}}
+@keyframes appear{from{opacity:.35;transform:translateY(7px)}to{opacity:1;transform:none}}
+@media(max-width:1000px){header.top #sections{order:4}.plot{grid-template-columns:1fr}.plot>a{min-height:0}.plot img{height:clamp(155px,40vw,320px)}}
+@media(max-width:740px){.hero,.branch-hero{padding-bottom:68px}.hero canvas,.branch-hero canvas{opacity:.52;mask-image:linear-gradient(90deg,#0004,#000)}.hero>div{background:#01090770}.branch-hero>p{font-size:16px}.cite{gap:9px}.tiles article{padding:18px}}
+.hero h1{max-width:none}
+.hero h1 span{display:block}
+@media(min-width:741px){.hero h1{font-size:clamp(35px,4vw,54px)}.hero>div{max-width:760px}}
+@media(max-width:1000px){header.top #sections{max-height:62vh;overflow-y:auto}}
+@media(min-width:1001px){header.top .theme{order:1}header.top nav{order:0}}
