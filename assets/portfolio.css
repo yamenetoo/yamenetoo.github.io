@@ -93,3 +93,52 @@ header.top .menu{order:3}
 @media(min-width:741px){.hero h1{font-size:clamp(35px,4vw,54px)}.hero>div{max-width:760px}}
 @media(max-width:1000px){header.top #sections{max-height:62vh;overflow-y:auto}}
 @media(min-width:1001px){header.top .theme{order:1}header.top nav{order:0}}
+.ticket{position:relative;isolation:isolate}
+.ticket h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.ticket:focus-within,.ticket:hover,.step:hover,.step:focus-visible{border-color:var(--accent)}
+.ticket small,.intro small,.step small{font:500 12px var(--f-mono);color:var(--accent);letter-spacing:.04em}
+.ticket .meta{font-size:13px;color:var(--muted)}
+.mini a,.mini summary{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;background:var(--bg);color:var(--fg);border:1px solid var(--line);padding:10px 12px;margin-top:6px;border-radius:6px;font-size:14px;cursor:pointer;text-decoration:none;position:relative;z-index:2}
+.mini summary{color:var(--accent);background:transparent}
+.mini summary:after{content:"+"}.mini details[open] summary:after{content:"−"}
+.mini a:hover,.mini summary:hover{border-color:var(--accent)}
+.crumbs{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;font:13px/1.6 var(--f-mono);margin:18px 0 24px;color:var(--muted)}
+.crumbs a{color:var(--accent);text-decoration:underline;text-underline-offset:4px;padding-block:6px}
+.crumbs a:after{content:"  /";color:var(--muted);display:inline-block;margin-left:12px}
+#repos .crumbs a:after{display:none}
+.guide .study{padding:32px 0;border:0}
+.guide .study h2,.guide .intro h1{max-width:28ch;text-wrap:balance;line-height:1.13}
+.guide .study h2{font-size:clamp(25px,3vw,39px);margin-bottom:16px}
+.guide .intro h1{font-size:clamp(34px,5vw,64px);letter-spacing:-.04em;margin:16px 0}
+.guide .intro{padding:clamp(20px,4vw,48px);background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+.guide .study p,.guide>p,.guide .intro p,.pair p{max-width:78ch;font-size:clamp(16px,1.35vw,19px);color:var(--fg);line-height:1.65}
+.guide .projecthead{padding:clamp(24px,4vw,52px);padding-bottom:68px}
+.guide .projecthead .action{align-self:flex-start;margin-top:14px}
+.steps,.pair,.numbers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+.step,.pair>div,.experiment,.sample{display:flex;flex-direction:column;gap:13px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px;min-width:0;color:var(--fg);text-decoration:none}
+.step small{display:flex;justify-content:space-between}
+.step strong,.pair h3{font-size:21px;line-height:1.24;font-family:var(--f-display);margin:0}
+.step>span{font-size:16px;color:var(--muted);line-height:1.5}
+.step:hover{color:var(--fg);box-shadow:0 6px 24px #0001}
+.pair p{margin:0}
+.source{margin:24px 0;color:var(--muted)}
+.source summary{cursor:pointer;padding:12px 0}
+.sample{display:block;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55;font-size:14px}
+.sample code{color:var(--fg);white-space:inherit}
+.experiment{max-width:780px}
+.experiment output,.numbers strong{display:block;font:600 28px var(--f-display);color:var(--accent)}
+.numbers>div{border-top:1px solid var(--line);padding:18px 0}
+.experiment input{width:100%;accent-color:var(--accent);height:34px;cursor:pointer}
+.experiment button{align-self:flex-start}
+.tablewrap{overflow-x:auto;margin:22px 0}
+.tablewrap table{width:100%;text-align:left;background:var(--panel);color:var(--fg);border-collapse:collapse;font-variant-numeric:tabular-nums}
+.tablewrap :is(th,td){padding:12px;border:1px solid var(--line)}
+.tablewrap caption{color:var(--muted);caption-side:top;padding:12px 0}
+.guide img{max-width:100%}
+@media(min-width:1000px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.step:only-child{grid-column:span 2}}
+@media(max-width:600px){.guide .study{padding:20px 0}.guide .projecthead h1{font-size:29px}.ticket:hover{transform:none}}
+.procedure{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.procedure article{border-top:2px solid var(--line);padding:20px 0 0}
+.procedure small{color:var(--accent);font:13px var(--f-mono)}
+.procedure h3{margin:12px 0;font-size:21px}
+.guide .procedure p{font-size:16px;line-height:1.6}
