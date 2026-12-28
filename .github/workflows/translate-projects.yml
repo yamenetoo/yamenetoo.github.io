@@ -1,0 +1,82 @@
+name: Translate technical project pages
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'projects/**'
+      - 'translations/project-descriptions.json'
+      - 'translations/manual-project-pages.json'
+      - 'scripts/translate_site.py'
+      - 'scripts/assemble_translations.py'
+      - '.github/workflows/translate-projects.yml'
+permissions:
+  contents: read
+concurrency:
+  group: translate-projects
+  cancel-in-progress: true
+jobs:
+  translate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [ar, fa, ru]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install open-source local translation engine
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch==2.7.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install 'transformers==4.52.4' 'ctranslate2==4.6.0' 'sentencepiece==0.2.0' 'beautifulsoup4==4.13.4'
+      - uses: actions/cache@v4
+        id: model
+        with:
+          path: /tmp/m2m100-int8
+          key: m2m100-418m-ct2-int8-v1
+      - name: Prepare local model
+        if: steps.model.outputs.cache-hit != 'true'
+        run: ct2-transformers-converter --model facebook/m2m100_418M --output_dir /tmp/m2m100-int8 --quantization int8
+      - name: Generate translated HTML
+        run: python scripts/translate_site.py --lang ${{ matrix.lang }} --model /tmp/m2m100-int8 --out generated
+      - uses: actions/upload-artifact@v4
+        with:
+          name: translation-${{ matrix.lang }}
+          path: generated/
+          if-no-files-found: error
+  review-branch:
+    needs: translate
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'beautifulsoup4==4.13.4'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: translation-*
+          path: /tmp/generated-translations
+          merge-multiple: true
+      - name: Verify and assemble pages
+        run: python scripts/assemble_translations.py /tmp/generated-translations
+      - name: Create translation review branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          branch="translations/generated-${GITHUB_RUN_ID}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add ar fa ru projects sitemap.xml translations/reports .github/workflows/website-quality.yml
+          git commit -m "Generate Arabic, Persian and Russian technical project pages" || { echo "No changes"; exit 0; }
+          git push origin "$branch"
+          echo "Review: https://github.com/${GITHUB_REPOSITORY}/compare/main...${branch}?expand=1" >> "$GITHUB_STEP_SUMMARY"
+          gh pr create --base main --head "$branch" --title "Review full multilingual technical catalogue" --body "Generated with local M2M100 translation. Review technical terminology and flagged English segments before merging. See translation reports and run Website Quality Guard on the review branch." || echo "Open the comparison link to review and create a pull request."

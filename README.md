@@ -71,3 +71,9 @@ Every push to main and pull request runs static checks, external links and DOI r
 ## Website languages
 
 English remains the canonical source content. Localized HTML overviews are available at [العربية](/ar/), [فارسی](/fa/), [Русский](/ru/) for the home page, academic CV, consulting, collaboration and eight research divisions. Arabic and Persian use RTL layout. Article titles, bibliography, code, package identifiers and untranslated technical project descriptions remain in their original language. Detailed project guides are currently English-only; language links on those guides lead to the corresponding localized catalogue. Localized pages are listed in sitemap.xml and contain reciprocal hreflang links. Update translated pages when the English source changes.
+
+## Multilingual technical catalogue (expanded)
+
+All 44 catalogue descriptions have editorial Arabic, Persian and Russian translations. Eight technical source routes (24 translations) were translated directly, including DeepDistG, shapenovelty, GNC-PFSQR and AdditiveFuzzy. Three research guides include additional suggested reproducibility/validation protocols (not experimental findings).
+
+The [Translate technical project pages](https://github.com/yamenetoo/yamenetoo.github.io/actions/workflows/translate-projects.yml) workflow generates the remaining project pages and completes research division labels locally with [M2M100](https://huggingface.co/facebook/m2m100_418M) and CTranslate2, no paid inference service or API key. It checks numeric tokens, acronyms, formula symbols, preserves code, and flags uncertain segments in the output reports. Automated output is explicitly marked as machine translation. The workflow writes a review branch, not main; a human should verify scientific terminology and merge after checking the artifacts and Website Quality Guard. Existing editorial translations are not machine-retranslated. English remains the original reference.

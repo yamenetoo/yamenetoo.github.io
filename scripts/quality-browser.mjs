@@ -51,8 +51,15 @@ for(const file of selected){
         const before=await page.locator('html').getAttribute('data-theme');await theme.click();
         if(before===await page.locator('html').getAttribute('data-theme'))log('error','theme','Theme did not change');
       }
-      if(file==='index.html'){
-        const search=page.locator('#q');if(await search.isVisible()){await search.fill('quality-guard-nonexistent-xyz');if(!await page.locator('#list').innerText().then(x=>/no project/i.test(x)))log('error','catalogue-search','No-results state missing');await search.fill('');}
+      if(/^(?:(?:ar|fa|ru)\/)?index\.html$/.test(file)){
+        const search=page.locator('#q');if(await search.isVisible()){await search.fill('quality-guard-nonexistent-xyz');if(!(await page.locator('#list .empty').count()))log('error','catalogue-search','No-results state missing');await search.fill('');}
+      }
+      const slider=page.locator('#parameter'), reset=page.locator('#resetlab');
+      if(await slider.count() && await reset.count()){
+        const before=await slider.inputValue();
+        await slider.evaluate(el=>{el.value=el.value===el.max?el.min:el.max;el.dispatchEvent(new Event('input',{bubbles:true}));});
+        await reset.click();
+        if(await slider.inputValue()!==before)log('error','interactive-reset','Example did not reset to original value');
       }
       results.push({file,device,status:response?.status(),axeViolations:audit.violations.length});
     }catch(e){log('error','browser-test',e.message);results.push({file,device,status:'failed'});}
