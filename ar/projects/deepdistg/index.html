@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>DeepDistG | Mohamad Yamen Al-Mohamad</title>
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+
+
+
+
+
+<link rel="stylesheet" href="/assets/divisions.css"><link rel="canonical" href="https://yamenetoo.github.io/ar/projects/deepdistg/">
+<link rel="icon" href="/assets/icon.svg">
+<meta name="description" content="تجارب المحاكاة والتمييز بين النماذج مع سكربتات للتقييم بمونت كارلو والتصور البياني.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yamenetoo.github.io/ar/projects/deepdistg/">
+<meta property="og:title" content="DeepDistG | Mohamad Yamen Al-Mohamad">
+<meta property="og:description" content="تجارب المحاكاة والتمييز بين النماذج مع سكربتات للتقييم بمونت كارلو والتصور البياني.">
+<meta property="og:image" content="https://yamenetoo.github.io/assets/portrait.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"DeepDistG | Mohamad Yamen Al-Mohamad","url":"https://yamenetoo.github.io/ar/projects/deepdistg/","description":"تجارب المحاكاة والتمييز بين النماذج مع سكربتات للتقييم بمونت كارلو والتصور البياني.","inLanguage":"ar"}</script><link rel="stylesheet" href="/assets/portfolio.css"><script defer src="/assets/portfolio.js"></script><link rel="stylesheet" href="/assets/languages.css"><link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/projects/deepdistg/"><link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/ar/projects/deepdistg/"><link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/fa/projects/deepdistg/"><link rel="alternate" hreflang="ru" href="https://yamenetoo.github.io/ru/projects/deepdistg/"><link rel="alternate" hreflang="x-default" href="https://yamenetoo.github.io/projects/deepdistg/"></head>
+<body><div class="wrap"><header class="top"><strong>MYA / RESEARCH</strong><nav aria-label="الموقع"><a href="/ar/">الرئيسية</a><a href="/ar/#work">الأقسام البحثية</a></nav></header><nav class="site-languages" aria-label="Website language" dir="ltr"><a href="/projects/deepdistg/" lang="en" hreflang="en">English</a><a href="/ar/projects/deepdistg/" lang="ar" hreflang="ar" aria-current="page">العربية</a><a href="/fa/projects/deepdistg/" lang="fa" hreflang="fa">فارسی</a><a href="/ru/projects/deepdistg/" lang="ru" hreflang="ru">Русский</a></nav><main class="guide"><nav class="crumbs" aria-label="مسار التنقل"><a href="/ar/#repos">جميع المشروعات</a><a href="/projects/statistical-repository/">المستودع الإحصائي</a><span>DeepDistG</span></nav><div class="branch-hero projecthead" style="--cover:url('/assets/images/mathematics.webp')"><p class="eyebrow">الإحصاء / Python</p><h1>DeepDistG</h1><p>تجارب المحاكاة والتمييز بين النماذج مع سكربتات للتقييم بمونت كارلو والتصور البياني.</p><a class="action" href="#inside">استكشف موضوعين ↓</a></div><section class="study"><h2>إلى أي مدى تستطيع البيانات التمييز بين التحويلات الاحتمالية المركبة؟</h2><p>قارن استعادة النماذج لأربعة تحويلات مولدة وثلاثة أحجام عينات، مع 500 تكرار لكل تركيبة. افحص التمييز العددي عن المرشحين الأبسط.</p></section><div class="pair"><div><h3>ما تحتاج إليه</h3><p>تحويلات مولدة اصطناعية معلومة، وتركيبات مرشحة، ومجموعة أحجام عينات.</p></div><div><h3>قراءة المخرجات</h3><p>أبلغ عن الاستعادة والتغطية كلًا على حدة. التحديد الناجح ومعايرة عدم اليقين يجيبان عن سؤالين مختلفين.</p></div></div><section class="study" id="inside"><h2>محتويات DeepDistG</h2><div class="steps"><a class="step" href="/ar/projects/deepdistg/method/"><small>شرح تطبيقي <span aria-hidden="true">→</span></small><strong>المنهجية والتفسير</strong><span>تعريف مكتبة المرشحين · فحص التمييز · قراءة الحد</span></a><a class="step" href="/ar/projects/deepdistg/example/"><small>مثال تفاعلي <span aria-hidden="true">→</span></small><strong>تصميم المحاكاة</strong><span>لأربعة نماذج مولدة وثلاثة أحجام، يساوي عدد المحاكاة 12 ضعف عدد التكرارات. يبلغ الخطأ المعياري للنسبة الثنائية حده الأقصى عند 0.5.</span></a></div></section><section class="study"><h2>خطوة بخطوة</h2><div class="procedure"><article><small>الخطوة 01</small><h3>تعريف مكتبة المرشحين</h3><p>يقارن الأرشيف 79 تحويلًا متناوبًا بأربعة تحويلات مولدة معلومة. جميع مشاهدات الدراسة اصطناعية.</p></article><article><small>الخطوة 02</small><h3>فحص التمييز</h3><p>تتناول الدراسة العددية وشهادة المكتبة المحدودة سؤالين مختلفين. افحص أقرب مرشح أقل عمقًا قبل تفسير حدود حجم العينة.</p></article><article><small>الخطوة 03</small><h3>قراءة الحد</h3><p>يورد الأرشيف 12,300 حجمًا كافيًا للعينة وفق ضمان DKW المذكور عند 0.05. يعتمد ذلك على شروط الدراسة ولا يمثل حدًا أدنى.</p></article></div></section><section class="study"><h2>مثال توضيحي</h2><p>أربعة تحويلات مولدة × ثلاثة أحجام × 500 تكرار = 6,000 عينة اصطناعية. صنّف أعداد الاستعادة بحسب التحويل والحجم.</p></section><section class="study"><h2>محاذير</h2><p>لا يثبت التمييز العددي على مجموعة مرشحين محدودة نظرية عامة للوحدانية.</p></section><details class="source"><summary>الكود المصدري والمستودع</summary><a href="https://github.com/yamenetoo/Statistical-Repository/tree/main/DeepDistG">الكود المفتوح على GitHub ↗</a></details><section><h2>الأقسام البحثية</h2><nav class="branch-nav" aria-label="المجالات البحثية"><a href="/ar/research/statistics/">الإحصاء</a></nav></section><section><h2>أبحاث ذات صلة</h2><a href="/ar/#repos">ابحث في الفهرس الكامل</a> · <a href="/ar/collaboration/">ناقش تعاونًا بحثيًا</a></section><section class="study"><h2>توسيع البحث القابل لإعادة الإنتاج</h2><p>لكل عينة محاكاة، سجّل التحويل المولد وعمق المرشح وحجم العينة والبذرة العشوائية والنموذج المختار وصحة الاستعادة. قارن نسب الاستعادة بفترات عدم يقين ثنائية، منفصلة عن التغطية. هذه تحليلات مقترحة وليست نتائج تجريبية جديدة.</p></section></main><footer><a href="/ar/">الموقع الرئيسي</a><a href="mailto:yamenmohamad@tabrizu.ac.ir">التواصل</a></footer></div></body></html>
