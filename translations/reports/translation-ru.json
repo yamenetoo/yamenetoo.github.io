@@ -1,0 +1,1384 @@
+{
+  "language": "ru",
+  "source_project_pages": 182,
+  "manual_pages": 8,
+  "translated_segments": 1463,
+  "flagged_segments": 67,
+  "pages": [
+    {
+      "page": "projects/aemt-oscp/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/aemt-oscp/index.html",
+      "review_segments": 3,
+      "examples": [
+        "AEMT-OSCP | Mohamad Yamen Al-Mohamad",
+        "AEMT-OSCP | Mohamad Yamen Al-Mohamad",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/aemt-oscp/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/artificial-neural-network-analysis-using-statistical-approaches/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/artificial-neural-network-analysis-using-statistical-approaches/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/artificial-neural-network-analysis-using-statistical-approaches/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bayesian-estimation-for-topp-leone-distribution/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bayesian-estimation-for-topp-leone-distribution/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bayesian-estimation-for-topp-leone-distribution/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bkwg/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Set the outer beta parameters to one. The inner map 1 − (1 − uᵃ)ᵇ reduces to u when a = b = 1 or u² when a = 2 and b = 1.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bkwg/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Apply the Kumaraswamy transformation to baseline probabilities and then the beta CDF. Fit the resulting family and compare it with nested alternatives.",
+        "Set the outer beta parameters to one. The inner map 1 − (1 − uᵃ)ᵇ reduces to u when a = b = 1 or u² when a = 2 and b = 1.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bkwg/method/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Set the outer beta parameters to one. The inner map 1 − (1 − uᵃ)ᵇ reduces to u when a = b = 1 or u² when a = 2 and b = 1.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bootqcc/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bootqcc/index.html",
+      "review_segments": 2,
+      "examples": [
+        "CRAN · bootqcc ↗",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bootqcc/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bootqcc/phase-one/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/bootqcc/phase-two/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/codeanalyzer/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/codeanalyzer/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/codeanalyzer/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/cppdep/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/cppdep/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/cppdep/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/currency-calculator/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "At an illustrative rate of 100 local units per foreign unit, 3 foreign units convert to 300 local units. Dividing by 100 recovers 3.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/currency-calculator/index.html",
+      "review_segments": 2,
+      "examples": [
+        "At an illustrative rate of 100 local units per foreign unit, 3 foreign units convert to 300 local units. Dividing by 100 recovers 3.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/currency-calculator/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/deepstatguard/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/deepstatguard/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/deepstatguard/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/else/dle1/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/else/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/else/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/else/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/else/weighted-normal/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fast-face-tracking/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fast-face-tracking/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fast-face-tracking/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fast-face-tracking/swift-mo/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fractional-delayed-fault-model/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fractional-delayed-fault-model/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fractional-delayed-fault-model/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fst-architecture-selection/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fst-architecture-selection/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fst-architecture-selection/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzymfd/example/index.html",
+      "review_segments": 3,
+      "examples": [
+        "A triangular set with vertices 0, 5 and 10 assigns membership 0.6 to input 3. The same membership occurs at input 7.",
+        "← FuzzyMFD",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzymfd/index.html",
+      "review_segments": 2,
+      "examples": [
+        "A triangular set with vertices 0, 5 and 10 assigns membership 0.6 to input 3. The same membership occurs at input 7.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzymfd/method/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← FuzzyMFD",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/comparison/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Fuzzy R²",
+        "The package example below shows full-sample fits. Its in-sample R² labels use a different evaluation design from the held-out table above.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/data/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Three data layouts",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Fuzzy R²",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/metrics/index.html",
+      "review_segments": 3,
+      "examples": [
+        "For two triangles, sum the squared differences at the centre, left endpoint and right endpoint. For (8,10,14) and (9,10,13), the centre error is zero but the squared distance is 2. RMSE takes the square root of the mean squared distance.",
+        "Fuzzy R²",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/beta/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/diamond/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/gbm/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/glm/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/gp/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/index.html",
+      "review_segments": 4,
+      "examples": [
+        "Additive model: sum of penalised B-spline smooths, one per predictor.",
+        "Penalised B-spline (P-spline style, ridge penalty) for one predictor.",
+        "Weighted least squares fuzzy regression (pass sample_weight to fit).",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/kernel/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/knn/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/kriging/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/lasso/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/lms/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/local/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/logistic/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/neural/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/nonlinear/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/panel/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/pcr/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/pls/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/polynomial/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/quantile/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/ridge/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/robust_m/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/spline/index.html",
+      "review_segments": 4,
+      "examples": [
+        "Penalised B-spline (P-spline style, ridge penalty) for one predictor.",
+        "Penalised B-spline (P-spline style, ridge penalty) for one predictor.",
+        "Penalised B-spline (P-spline style, ridge penalty) for one predictor.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/svr/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/tanaka/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/theilsen/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/timeseries/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/tls/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/tsk/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/models/wls/index.html",
+      "review_segments": 4,
+      "examples": [
+        "Weighted least squares fuzzy regression (pass sample_weight to fit).",
+        "Weighted least squares fuzzy regression (pass sample_weight to fit).",
+        "Weighted least squares fuzzy regression (pass sample_weight to fit).",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzyregkit/r/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzysample/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Two readings have centre 5. Their supports are [4, 6] and [3, 7]. The second reading represents more imprecision even though their centres agree.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzysample/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Two readings have centre 5. Their supports are [4, 6] and [3, 7]. The second reading represents more imprecision even though their centres agree.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/fuzzysample/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/github-colab-runner/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/github-colab-runner/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/github-colab-runner/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/jamsml-templates/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/jamsml-templates/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/jamsml-templates/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/kme/example/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Reliability check | KME · Mohamad Yamen Al-Mohamad",
+        "← KME",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/kme/index.html",
+      "review_segments": 5,
+      "examples": [
+        "KME | Mohamad Yamen Al-Mohamad",
+        "Independent strength and stress measurements with the parameterisation used in the KME study.",
+        "Inside KME",
+        "KME | Mohamad Yamen Al-Mohamad"
+      ]
+    },
+    {
+      "page": "projects/kme/method/index.html",
+      "review_segments": 7,
+      "examples": [
+        "KME · Method | KME · Mohamad Yamen Al-Mohamad",
+        "KME · Method",
+        "KME · Method",
+        "Independent strength and stress measurements with the parameterisation used in the KME study."
+      ]
+    },
+    {
+      "page": "projects/kwlccharts/example/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Independent subgroups with constant probability p give mean 1/p and a chance 1 − (1 − p)²⁰ of signalling by subgroup 20.",
+        "← KwLccharts",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/kwlccharts/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Independent subgroups with constant probability p give mean 1/p and a chance 1 − (1 − p)²⁰ of signalling by subgroup 20.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/kwlccharts/method/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Independent subgroups with constant probability p give mean 1/p and a chance 1 − (1 − p)²⁰ of signalling by subgroup 20.",
+        "← KwLccharts",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/latex2word/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← LaTeX2Word",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/latex2word/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/latex2word/method/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← LaTeX2Word",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/lgbootstrapcontrolchart/example/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Four illustrative run lengths of 8, 10, 14 and 20 have mean 13. A full study needs many repetitions to assess the variability.",
+        "← LGBootStrapControlChart",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/lgbootstrapcontrolchart/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Four illustrative run lengths of 8, 10, 14 and 20 have mean 13. A full study needs many repetitions to assess the variability.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/lgbootstrapcontrolchart/method/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← LGBootStrapControlChart",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/lr-fuzzy-quantile/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← LR-Fuzzy-Quantile",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/lr-fuzzy-quantile/index.html",
+      "review_segments": 3,
+      "examples": [
+        "LR-Fuzzy-Quantile | Mohamad Yamen Al-Mohamad",
+        "LR-Fuzzy-Quantile | Mohamad Yamen Al-Mohamad",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/lr-fuzzy-quantile/method/index.html",
+      "review_segments": 3,
+      "examples": [
+        "LR-Fuzzy-Quantile · Method | LR-Fuzzy-Quantile · Mohamad Yamen Al-Mohamad",
+        "← LR-Fuzzy-Quantile",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/medsent/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/medsent/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/medsent/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/model-pruning/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/model-pruning/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/model-pruning/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/neural-distribution-transformation/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/neural-distribution-transformation/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/neural-distribution-transformation/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/nuclear-mass-peel-cqr/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "An initial interval [10, 14] with a calibration adjustment of 0.8 becomes [9.2, 14.8]. A held-out value of 14.5 lies inside it.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/nuclear-mass-peel-cqr/index.html",
+      "review_segments": 2,
+      "examples": [
+        "An initial interval [10, 14] with a calibration adjustment of 0.8 becomes [9.2, 14.8]. A held-out value of 14.5 lies inside it.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/nuclear-mass-peel-cqr/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/rremotesensing/example/index.html",
+      "review_segments": 3,
+      "examples": [
+        "If 300 of 1,000 equal-area valid cells are labelled cropland, the mapped share is 30%. Compare years using the same valid footprint.",
+        "Cropland cells out of 1,000",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/rremotesensing/geedownload/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/rremotesensing/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Jableh CA–Markov",
+        "If 300 of 1,000 equal-area valid cells are labelled cropland, the mapped share is 30%. Compare years using the same valid footprint.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/rremotesensing/jableh-ca-markov/index.html",
+      "review_segments": 5,
+      "examples": [
+        "Jableh CA–Markov | RremoteSensing · Mohamad Yamen Al-Mohamad",
+        "Jableh CA–Markov",
+        "Jableh CA–Markov",
+        "Jableh CA–Markov"
+      ]
+    },
+    {
+      "page": "projects/rremotesensing/lulc-toolkit/index.html",
+      "review_segments": 2,
+      "examples": [
+        "A district with 2 km² of water in 2020 and 2.5 km² in 2021 gains 0.5 km² of mapped water. Compare acquisition coverage before attributing the difference to physical change.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/rremotesensing/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/rremotesensing/usgs-splib07/index.html",
+      "review_segments": 2,
+      "examples": [
+        "USGS spectral library | RremoteSensing · Mohamad Yamen Al-Mohamad",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sbmmod/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sbmmod/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sbmmod/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/seqgrow/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Compare p = 0.012 with one supplied threshold. A full LORD run determines the threshold from the testing history.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/seqgrow/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Compare p = 0.012 with one supplied threshold. A full LORD run determines the threshold from the testing history.",
+        "At a target of 0.10 the archive reports empirical LORD FDR of 0.123 with 50 null candidates and 0.067 with 300. Finite runs can exceed the target. Dependence and ordering matter.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/seqgrow/method/index.html",
+      "review_segments": 3,
+      "examples": [
+        "At a target of 0.10 the archive reports empirical LORD FDR of 0.123 with 50 null candidates and 0.067 with 300. Finite runs can exceed the target. Dependence and ordering matter.",
+        "Compare p = 0.012 with one supplied threshold. A full LORD run determines the threshold from the testing history.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sismic-v1/completeness/index.html",
+      "review_segments": 2,
+      "examples": [
+        "If cumulative counts fall from 1,000 to 100 over a one-unit magnitude increase, the illustrative log-count slope is −1. Changing detection coverage can affect that slope.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sismic-v1/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Strict upper records | Sismic-V1 · Mohamad Yamen Al-Mohamad",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sismic-v1/index.html",
+      "review_segments": 5,
+      "examples": [
+        "Sismic-V1 | Mohamad Yamen Al-Mohamad",
+        "Inside Sismic-V1",
+        "Compare adaptive quadtree, constrained SKATER and Max-P using the same eligible catalogue. The default regional study uses at least 50 events.",
+        "Sismic-V1 | Mohamad Yamen Al-Mohamad"
+      ]
+    },
+    {
+      "page": "projects/sismic-v1/method/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Sismic-V1 · Method | Sismic-V1 · Mohamad Yamen Al-Mohamad",
+        "Compare adaptive quadtree, constrained SKATER and Max-P using the same eligible catalogue. The default regional study uses at least 50 events.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sismic-v1/st-jurp/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Start with 10 km cells. Constrained SKATER joins contiguous cells subject to a minimum event count. Fit on past records and retain right-censored waiting intervals at the end of observation.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/srf-s2/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/srf-s2/index.html",
+      "review_segments": 3,
+      "examples": [
+        "SRF_S2 | Mohamad Yamen Al-Mohamad",
+        "SRF_S2 | Mohamad Yamen Al-Mohamad",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/srf-s2/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/statistical-repository/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/statistical-repository/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/statistical-repository/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/stresssystems/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "If two independent components each succeed with probability 0.9 and both must survive, system reliability is 0.9² = 0.81.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/stresssystems/index.html",
+      "review_segments": 2,
+      "examples": [
+        "If two independent components each succeed with probability 0.9 and both must survive, system reliability is 0.9² = 0.81.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/stresssystems/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sup-score-growth/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sup-score-growth/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/sup-score-growth/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/tpl-grl-ss-model/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← TPL_GRL_SS_MODEL",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/tpl-grl-ss-model/index.html",
+      "review_segments": 3,
+      "examples": [
+        "TPL_GRL_SS_MODEL | Mohamad Yamen Al-Mohamad",
+        "TPL_GRL_SS_MODEL | Mohamad Yamen Al-Mohamad",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/tpl-grl-ss-model/method/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← TPL_GRL_SS_MODEL",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/uniti-python/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/uniti-python/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/uniti-python/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/unittrans/example/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/unittrans/index.html",
+      "review_segments": 2,
+      "examples": [
+        "CRAN · UnitTrans ↗",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/unittrans/method/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/unittransformdist/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← UnitTransformDist",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/unittransformdist/index.html",
+      "review_segments": 2,
+      "examples": [
+        "The transformation reverses order and adds a 1/y² Jacobian to the density. Check that fitted probabilities remain between zero and one.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/unittransformdist/method/index.html",
+      "review_segments": 3,
+      "examples": [
+        "The transformation reverses order and adds a 1/y² Jacobian to the density. Check that fitted probabilities remain between zero and one.",
+        "← UnitTransformDist",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/xgamma/example/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Hold S(2) at 0.8. The ratio S(3)/S(2) compares survivors at the second time with those still at risk at the first time.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/xgamma/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Hold S(2) at 0.8. The ratio S(3)/S(2) compares survivors at the second time with those still at risk at the first time.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/xgamma/method/index.html",
+      "review_segments": 2,
+      "examples": [
+        "Hold S(2) at 0.8. The ratio S(3)/S(2) compares survivors at the second time with those still at risk at the first time.",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/xgd/eqxgd/index.html",
+      "review_segments": 2,
+      "examples": [
+        "← XGD",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/xgd/example/index.html",
+      "review_segments": 3,
+      "examples": [
+        "Hold estimates 1.8 and 2.0 fixed. Against truth 2, average signed errors for bias and square errors before averaging for RMSE.",
+        "← XGD",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/xgd/gxgd/index.html",
+      "review_segments": 3,
+      "examples": [
+        "GXGD · Monte Carlo study | XGD · Mohamad Yamen Al-Mohamad",
+        "← XGD",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/xgd/index.html",
+      "review_segments": 5,
+      "examples": [
+        "XGD | Mohamad Yamen Al-Mohamad",
+        "Hold estimates 1.8 and 2.0 fixed. Against truth 2, average signed errors for bias and square errors before averaging for RMSE.",
+        "Separate bias, standard deviation and RMSE. Use independent evaluation samples for any neural estimator.",
+        "XGD | Mohamad Yamen Al-Mohamad"
+      ]
+    },
+    {
+      "page": "projects/xgd/method/index.html",
+      "review_segments": 4,
+      "examples": [
+        "Separate bias, standard deviation and RMSE. Use independent evaluation samples for any neural estimator.",
+        "Hold estimates 1.8 and 2.0 fixed. Against truth 2, average signed errors for bias and square errors before averaging for RMSE.",
+        "← XGD",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "projects/xgd/qxgd/index.html",
+      "review_segments": 3,
+      "examples": [
+        "A fitted 90th percentile below the empirical one suggests underestimation near that tail. Inspect adjacent quantiles before generalising.",
+        "← XGD",
+        "Breadcrumb"
+      ]
+    },
+    {
+      "page": "research/finance/index.html",
+      "review_segments": 0,
+      "examples": []
+    },
+    {
+      "page": "research/statistics/index.html",
+      "review_segments": 5,
+      "examples": [
+        "Python / R",
+        "Python / R",
+        "TPL_GRL_SS_MODEL ↗",
+        "LR-Fuzzy-Quantile ↗"
+      ]
+    },
+    {
+      "page": "research/nlp/index.html",
+      "review_segments": 2,
+      "examples": [
+        "NLP research by Mohamad Yamen Al-Mohamad. Natural language processing and sentiment analysis.",
+        "NLP research by Mohamad Yamen Al-Mohamad. Natural language processing and sentiment analysis."
+      ]
+    },
+    {
+      "page": "research/software/index.html",
+      "review_segments": 0,
+      "examples": []
+    },
+    {
+      "page": "research/deep-learning/index.html",
+      "review_segments": 0,
+      "examples": []
+    },
+    {
+      "page": "research/remote-sensing/index.html",
+      "review_segments": 1,
+      "examples": [
+        "Jableh CA–Markov →"
+      ]
+    },
+    {
+      "page": "research/seismology/index.html",
+      "review_segments": 0,
+      "examples": []
+    },
+    {
+      "page": "research/computer-vision/index.html",
+      "review_segments": 0,
+      "examples": []
+    }
+  ]
+}
