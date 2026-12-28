@@ -12,11 +12,16 @@ Personal website of **Mohamad Yamen Al-Mohamad** (محمد يامن المحمد
 
 ## Structure
 
-The site is a single static page with no build step:
+The site is a multi-page static portfolio served by GitHub Pages with no build step. Research divisions and project guides have independent routes; sitemap.xml enumerates the public content pages.
 
 | File | Purpose |
 |---|---|
-| `index.html` | The whole site: markup, styles and script (light and dark themes) |
+| `index.html` | Academic profile, publications and searchable project index |
+| `research/`, `projects/` | Research divisions, projects, methods and examples |
+| `assets/` | Shared styles, scripts, images and bibliography |
+| `cv/`, `services/`, `collaboration/` | Academic CV and collaboration information |
+| `sitemap.xml`, `robots.txt`, `404.html` | Search discovery and custom error page |
+| `scripts/quality-*.py`, `scripts/quality-browser.mjs` | Website Quality Guard checks |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 ## Preview locally
@@ -56,3 +61,9 @@ yamenmohamad@tabrizu.ac.ir
 - [supgrow](https://github.com/yamenetoo/sup-score-growth) and [SeqGrow](https://github.com/yamenetoo/seqgrow) — statistical neural network growth.
 
 Browse the [live research portfolio](https://yamenetoo.github.io/) or the [GitHub profile](https://github.com/yamenetoo) to find further research code.
+
+## Website Quality Guard
+
+[![Website Quality Guard](https://github.com/yamenetoo/yamenetoo.github.io/actions/workflows/website-quality.yml/badge.svg)](https://github.com/yamenetoo/yamenetoo.github.io/actions/workflows/website-quality.yml)
+
+Every push to main and pull request runs static checks, external links and DOI resolution, registry version lookup, three Chromium viewport checks per page, axe WCAG checks, and mobile/desktop Lighthouse reports for all content pages. The custom 404 page is tested with a real HTTP 404 response in the local preview. Reports are available under the run's Artifacts and job summaries. External throttling or network failures are warnings, not verified successes. Lighthouse scores are lab measurements, not real-user metrics. The audit runs on a local preview of the exact commit; it does not assert the public deployment is already updated. Errors fail CI; warnings are retained in reports. No site design files are modified by the audit.

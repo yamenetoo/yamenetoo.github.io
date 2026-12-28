@@ -1,0 +1,112 @@
+name: Website Quality Guard
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install 'beautifulsoup4==4.13.4' 'requests==2.32.5'
+      - run: python scripts/quality-static.py
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-static
+          path: quality-reports/static/
+          if-no-files-found: warn
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    env:
+      SHARD: ${{ matrix.shard }}
+      SHARD_COUNT: 8
+      QUALITY_TOOLS: ${{ runner.temp }}/quality-tools
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser and audit tools
+        run: |
+          mkdir -p "$QUALITY_TOOLS"
+          npm install --prefix "$QUALITY_TOOLS" playwright@1.52.0 axe-core@4.10.3 lighthouse@12
+          "$QUALITY_TOOLS/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Start preview
+        run: |
+          python scripts/quality-server.py > "$RUNNER_TEMP/quality-server.log" 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8765/ >/dev/null && exit 0; sleep 1; done
+          exit 1
+      - name: Test every assigned page
+        run: node scripts/quality-browser.mjs
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-browser-${{ matrix.shard }}
+          path: quality-reports/browser-${{ matrix.shard }}/
+          if-no-files-found: warn
+  summary:
+    if: always()
+    needs: [static, browser]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: quality-*
+          path: collected
+      - name: Consolidate results
+        env:
+          STATIC_STATUS: ${{ needs.static.result }}
+          BROWSER_STATUS: ${{ needs.browser.result }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          reports = []
+          for f in sorted(Path('collected').rglob('report.json')):
+              reports.append(json.loads(f.read_text()))
+          s = next((r for r in reports if 'pages' in r), {})
+          b = [r for r in reports if 'shard' in r]
+          expected = s.get('pages')
+          page_count = len(set(p for r in b for p in r['selected']))
+          checks = sum(len(r['results']) for r in b)
+          lh = sum(len(r['lighthouse']) for r in b)
+          findings = s.get('issues',[]) + [f for r in b for f in r['findings']]
+          errors = sum(f['level']=='error' for f in findings)
+          warnings = sum(f['level']=='warning' for f in findings)
+          complete = bool(s) and len(b)==8 and page_count==expected and checks==3*expected and lh==2*s.get('content_pages',0)
+          lines = ['# Website Quality Guard', '', f"Static job: {os.environ['STATIC_STATUS']} | Browser job: {os.environ['BROWSER_STATUS']}", f"HTML files: {expected} | Browser pages: {page_count} | Viewport tests: {checks} | Lighthouse scores: {lh}", f"Errors: {errors} | Warnings: {warnings} | Complete: {complete}", '', 'See individual artifacts for full findings and Lighthouse JSON.', '', '## Package versions']
+          lines += [f"- {v['registry']} {v['name']}: {v['version'] or 'unverified'}" for v in s.get('versions',[])]
+          Path('quality-summary.md').write_text('\n'.join(lines)+'\n')
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write('\n'.join(lines)+'\n')
+          if not complete or errors or os.environ['STATIC_STATUS']!='success' or os.environ['BROWSER_STATUS']!='success': raise SystemExit(1)
+          PY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-quality-summary
+          path: quality-summary.md

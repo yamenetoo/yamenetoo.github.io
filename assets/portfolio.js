@@ -1,6 +1,8 @@
 (() => {
   const head=document.querySelector('header.top'), root=document.documentElement;
+  if(!head)return;
   const nav=head.querySelector('nav');
+  if(!nav)return;
   const get=k=>{try{return localStorage.getItem(k)}catch{return null}};
   const save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
   const theme=document.querySelector('#themeBtn')||document.createElement('button');
@@ -49,6 +51,7 @@
   const slides=[...document.querySelectorAll('.slide')];
   if(slides.length){
     const arrows=document.querySelector('.arrows');
+    if(!arrows)return;
     arrows.hidden=false;
     let current=0;
     function show(i){
