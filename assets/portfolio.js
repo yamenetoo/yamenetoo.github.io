@@ -9,7 +9,7 @@
     const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/languages.css';document.head.append(css);
     const bar=document.createElement('nav');bar.className='site-languages';bar.dir='ltr';bar.setAttribute('aria-label','Translated website overviews');
     for(const [lang,name] of Object.entries({en:'English',ar:'العربية',fa:'فارسی',ru:'Русский'})){
-      const a=document.createElement('a');a.lang=lang;a.hreflang=lang;a.href=lang==='en'?location.pathname:'/'+lang+'/#repos';a.textContent=name;bar.append(a);
+      const a=document.createElement('a');a.lang=lang;a.hreflang=lang;a.href=lang==='en'?'/':'/'+lang+'/#repos';a.textContent=name;bar.append(a);
     }
     const note=document.createElement('p');note.className='locale-notice';note.textContent='Translated research overviews are available; this detailed guide is in English.';
     head.after(bar,note);

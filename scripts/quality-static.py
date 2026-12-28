@@ -155,4 +155,6 @@ lines=["# Website Quality Guard — static",f"Pages: {len(pages)} | External URL
 if os.getenv("GITHUB_STEP_SUMMARY"):
     with open(os.environ["GITHUB_STEP_SUMMARY"],"a") as f: f.write("\n".join(lines[:100])+"\n")
 print(lines[1])
+for item in issues:
+    print(f'{item["level"].upper()} {item["kind"]}: {item["page"]} — {item["detail"]}')
 sys.exit(bool(errors))
