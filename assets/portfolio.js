@@ -2,11 +2,24 @@
   const head=document.querySelector('header.top'), root=document.documentElement;
   if(!head)return;
   const nav=head.querySelector('nav');
+  const siteLanguage=document.documentElement.lang||'en';
+  const labels={en:['Theme','Close ×','☰ Menu','Copied','Text selected. Use Copy.','▶ Play motion','Ⅱ Pause motion'],ar:['المظهر','إغلاق ×','☰ القائمة','تم النسخ','تم تحديد النص. استخدم النسخ.','▶ تشغيل الحركة','Ⅱ إيقاف الحركة'],fa:['پوسته','بستن ×','☰ منو','کپی شد','متن انتخاب شد. آن را کپی کنید.','▶ پخش حرکت','Ⅱ توقف حرکت'],ru:['Тема','Закрыть ×','☰ Меню','Скопировано','Текст выделен. Скопируйте его.','▶ Включить движение','Ⅱ Пауза']};
+  const words=labels[siteLanguage]||labels.en;
+  if(!document.querySelector('.site-languages')){
+    const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/languages.css';document.head.append(css);
+    const bar=document.createElement('nav');bar.className='site-languages';bar.dir='ltr';bar.setAttribute('aria-label','Translated website overviews');
+    for(const [lang,name] of Object.entries({en:'English',ar:'العربية',fa:'فارسی',ru:'Русский'})){
+      const a=document.createElement('a');a.lang=lang;a.hreflang=lang;a.href=lang==='en'?location.pathname:'/'+lang+'/#repos';a.textContent=name;bar.append(a);
+    }
+    const note=document.createElement('p');note.className='locale-notice';note.textContent='Translated research overviews are available; this detailed guide is in English.';
+    head.after(bar,note);
+  }
+
   if(!nav)return;
   const get=k=>{try{return localStorage.getItem(k)}catch{return null}};
   const save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
   const theme=document.querySelector('#themeBtn')||document.createElement('button');
-  theme.className='theme';theme.id='themeBtn';theme.textContent='Theme';
+  theme.className='theme';theme.id='themeBtn';theme.textContent=words[0];
   theme.setAttribute('aria-label','Switch colour theme');
   head.append(theme);
   root.dataset.theme=get('theme')==='light'?'light':'dark';
@@ -20,7 +33,7 @@
   function set(open){
     if(mobile.matches&&head.lastElementChild!==nav)head.append(button,nav);
     if(!mobile.matches&&head.lastElementChild!==theme)head.append(nav,theme);
-    button.textContent=open?'Close ×':'☰ Menu';
+    button.textContent=open?words[1]:words[2];
     button.setAttribute('aria-expanded',String(open));
     nav.hidden=mobile.matches&&!open;
     measure();
@@ -39,12 +52,12 @@
     b.hidden=false;
     const block=b.parentElement, status=block.querySelector('[role=status]'),pre=block.querySelector('pre');
     b.onclick=async()=>{
-      try{await navigator.clipboard.writeText(pre.textContent);status.textContent='Copied'}
+      try{await navigator.clipboard.writeText(pre.textContent);status.textContent=words[3]}
       catch{
         block.querySelector('details').open=true;
         const range=document.createRange();range.selectNodeContents(pre);
         const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);
-        status.textContent='Text selected. Use Copy.';
+        status.textContent=words[4];
       }
     };
   });
@@ -114,7 +127,7 @@
   }
   function sync(){
     cancelAnimationFrame(raf);
-    toggle.textContent=stopped?'▶ Play motion':'Ⅱ Pause motion';
+    toggle.textContent=stopped?words[5]:words[6];
     if(visible&&!document.hidden&&!stopped){last=performance.now();raf=requestAnimationFrame(tick)}
   }
   new ResizeObserver(()=>{

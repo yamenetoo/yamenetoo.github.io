@@ -1,0 +1,1474 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Mohamad Yamen Al-Mohamad | Статистика, машинное обучение и научное ПО</title>
+
+
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a survey sheet. One wide hero with a land-cover raster, then a filterable index of repositories. */
+:root{
+  --bg:#f4f6fa; --panel:#ffffff; --fg:#14243b; --muted:#52647a; --line:#d5deea;
+  --accent:#245b96; --accent-fg:#ffffff; --built:#c4281b; --water:#419bdf;
+  --f-display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;
+  --f-body:'Instrument Sans','Segoe UI',system-ui,sans-serif;
+  --f-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1714; --panel:#16201c; --fg:#e6ede8; --muted:#92a39a; --line:#27362f;
+  --accent:#6fd39b; --accent-fg:#0b1511; --built:#ef6a5c; --water:#5aaeea; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1714; --panel:#16201c; --fg:#e6ede8; --muted:#92a39a; --line:#27362f;
+  --accent:#6fd39b; --accent-fg:#0b1511; --built:#ef6a5c; --water:#5aaeea; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.55;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto}
+header.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:18px;font-family:var(--f-mono);font-size:13px}
+header.top nav{display:flex;gap:18px;flex-wrap:wrap}
+header.top a{text-decoration:none;color:var(--muted)}
+header.top a:hover,header.top a:focus-visible{color:var(--fg);text-decoration:underline}
+button.theme{font:inherit;background:none;border:1px solid var(--line);color:var(--fg);padding:4px 10px;border-radius:4px;cursor:pointer}
+.hero{padding-block:48px 56px}
+.hero h1{font-family:var(--f-display);font-weight:700;font-size:clamp(40px,7vw,76px);line-height:.98;letter-spacing:-.025em;margin:0 0 10px;text-wrap:balance}
+.ar{font-size:22px;color:var(--muted);margin:0;direction:rtl;text-align:left;unicode-bidi:plaintext}
+.id{display:flex;align-items:center;gap:24px;margin-bottom:22px}
+.id>div:last-child{min-width:0}
+.avatar{position:relative;flex:none;width:120px;height:120px;border-radius:50%;overflow:hidden;border:1px solid var(--line);background:var(--panel);display:grid;place-items:center}
+.avatar span{font-family:var(--f-display);font-weight:700;font-size:36px;color:var(--accent)}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lede{font-size:19px;max-width:52ch;margin:0 0 22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
+.chips li{font-family:var(--f-mono);font-size:12.5px;border:1px solid var(--line);padding:3px 9px;border-radius:3px;background:var(--panel)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:9px 16px;border-radius:4px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-fg)}
+.btn.alt{background:none;color:var(--fg);border-color:var(--line)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.map{min-width:0}
+.map figure{margin:0}
+.map canvas{width:100%;height:auto;aspect-ratio:64/44;display:block;border:1px solid var(--line);image-rendering:pixelated;background:var(--panel)}
+.map figcaption{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-family:var(--f-mono);font-size:12px;color:var(--muted);margin-top:8px}
+.map button{font:inherit;font-family:var(--f-mono);font-size:12px;border:1px solid var(--line);background:var(--panel);color:var(--fg);padding:3px 9px;border-radius:3px;cursor:pointer}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;font-family:var(--f-mono);font-size:11.5px;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+section{padding-block:36px;border-top:1px solid var(--line)}
+h2{font-family:var(--f-display);font-size:30px;letter-spacing:-.015em;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 22px;max-width:60ch}
+.areas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.areas h3{font-family:var(--f-mono);font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin:0 0 8px;font-weight:500}
+.areas p{margin:0;color:var(--fg)}
+.areas ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.tools input,.tools select{font:inherit;font-size:15px;background:var(--panel);color:var(--fg);border:1px solid var(--line);border-radius:4px;padding:8px 10px}
+.tools input{flex:1 1 220px;min-width:0}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:14px;background:none;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:5px 13px;cursor:pointer}
+.tabs button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.count{font-family:var(--f-mono);font-size:12.5px;color:var(--muted);margin-left:auto}
+.repos{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;list-style:none;margin:0;padding:0}
+.repo{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.repo.feat{border-color:var(--accent)}
+.repo h3{margin:0;font-family:var(--f-display);font-size:19px;line-height:1.2;overflow-wrap:anywhere}
+.repo h3 a{text-decoration:none}
+.repo h3 a:hover{text-decoration:underline}
+.repo p{margin:0;color:var(--muted);font-size:14.5px;flex:1}
+.repo p.in{font-family:var(--f-mono);font-size:12px;margin:-4px 0 0;flex:none}
+.meta{display:flex;justify-content:space-between;gap:8px;font-family:var(--f-mono);font-size:12px;color:var(--muted)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-family:var(--f-mono);font-size:11.5px;color:var(--accent);border:1px solid var(--line);padding:1px 7px;border-radius:3px}
+.empty{padding:24px;border:1px dashed var(--line);border-radius:6px;color:var(--muted)}
+footer{padding-block:32px 48px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:14px;color:var(--muted)}
+footer code{font-family:var(--f-mono);color:var(--fg);user-select:all}
+@media (max-width:560px){.id{flex-direction:column;align-items:flex-start;gap:16px}.avatar{width:96px;height:96px}}
+@media (max-width:860px){.areas{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+<style>
+:root,:root[data-theme="dark"]{--bg:#080f1d;--panel:#101d30;--fg:#edf3ff;--muted:#a9b9cf;--line:#293b53;--accent:#e7bd78;--accent-fg:#101827;color-scheme:dark}
+:root[data-theme="light"]{--bg:#f4f6fa;--panel:#fff;--fg:#14243b;--muted:#52647a;--line:#d5deea;--accent:#245b96;--accent-fg:#fff;color-scheme:light}
+body{background:var(--bg);color:var(--fg)} .wrap{max-width:1240px} header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);flex-wrap:wrap;padding:16px 0} header.top nav{gap:16px} header.top strong{color:var(--accent);letter-spacing:.13em} .hero{position:relative;isolation:isolate;overflow:hidden;min-height: min(720px,85vh);display:flex;align-items:center;padding:clamp(28px,6vw,84px);margin:18px 0 32px;border:1px solid #344a65;border-radius:22px;color:#f4f7ff;background:#081221} .hero:before,.hero:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none} .hero:before{background:linear-gradient(90deg,rgba(5,11,24,.94),rgba(5,11,24,.36)),url('cinematic-field.svg') center/cover;animation:cinema 22s ease-in-out infinite alternate} .hero:after{background:radial-gradient(ellipse at 80% 20%,#4279b833,transparent 65%)} @keyframes cinema{to{transform:scale(1.13) translateX(-1%)}} .hero h1{font-size:clamp(38px,6vw,78px);max-width:15ch;line-height:1.02} .hero .ar{color:#c6d5e8}.hero .lede{color:#d7e3f2;max-width:62ch}.hero .avatar{width:136px;height:136px;border:2px solid #e7bd78;box-shadow:0 0 40px #d6ad6b35}.hero .chips li{background:#0d1a2cbb;border-color:#58718d;color:#e5efff}.hero .btn{background:#e7bd78;color:#101827;border-color:#e7bd78}.hero .btn.alt{background:#101d30aa;color:#fff;border-color:#60758e}.eyebrow{font-family:var(--f-mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#e7bd78;margin-bottom:24px}.hero .id{align-items:center}.hero .links{margin-top:30px} section{padding:58px 0} h2{font-size:clamp(28px,4vw,44px)} .areas{gap:16px}.areas>div{padding:30px;border:1px solid var(--line);border-radius:16px;background:var(--panel)} .repo{border-radius:14px;padding:22px;transition:transform .2s,border-color .2s;box-shadow:0 8px 25px #00000012}.repo:hover{transform:translateY(-4px);border-color:var(--accent)} .repo h3{font-size:20px}.repo.feat{border-color:var(--accent)} #publications{padding:48px 32px;border-radius:18px;background:linear-gradient(90deg,#081221ee,#08122188),url('cinematic-network.svg') center/cover;color:#fff} #publications .sub{color:#c8d8eb} #publications .btn.alt{color:#fff;border-color:#7890ab} .btn{border-radius:8px} .btn:hover{filter:brightness(1.12)} @media(max-width:600px){.hero{min-height:0;padding:40px 22px}.hero .id{align-items:flex-start}.hero .avatar{width:100px;height:100px}header.top nav{gap:10px;font-size:12px}section{padding:36px 0}} @media(prefers-reduced-motion:reduce){.hero:before{animation:none}.repo{transition:none}}
+</style>
+<style>
+:root,:root[data-theme="dark"]{--bg:#010704;--panel:#10231c;--fg:#e8f1ed;--muted:#a1b8b2;--line:#39594d;--accent:#08df9c;--accent-fg:#010704}
+:root[data-theme="light"]{--bg:#e8f1ed;--panel:#fff;--fg:#10231c;--muted:#39594d;--line:#a1b8b2;--accent:#087b58;--accent-fg:#fff}
+.wrap{max-width:1320px}header.top{padding:22px 0}.hero{min-height:640px;border-radius:4px;border-color:#39594d;background:#010704}.hero:before{background:linear-gradient(90deg,#010704 5%,#010704d9 35%,#01070422 100%),url('research-field.svg') center/cover}.hero:after{background:linear-gradient(0deg,#01070466,transparent)}.hero h1{font-size:clamp(38px,6vw,82px);letter-spacing:-.055em;max-width:16ch}.hero .avatar{border-color:#08df9c;box-shadow:0 0 40px #08df9c25}.eyebrow{color:#08df9c}.hero .btn{background:#08df9c;color:#010704;border-color:#08df9c}.hero .btn.alt{background:#01070499;color:#e8f1ed;border-color:#39594d}.hero .chips li{background:#10231caa;border-color:#39594d}.btn,.areas>div,.repo{border-radius:4px}.areas>div{background:linear-gradient(145deg,var(--panel),var(--bg));padding:32px}.areas h3{font-size:16px}.areas p{font-size:18px}.areas>div:before{display:block;color:var(--accent);font-family:var(--f-mono);font-size:32px;margin-bottom:32px}.areas>div:nth-child(1):before{content:"01 / ∑"}.areas>div:nth-child(2):before{content:"02 / ◇"}.areas>div:nth-child(3):before{content:"03 / ◎"}.repo:hover{box-shadow:0 12px 35px #08df9c15}#publications{border-radius:4px;background:linear-gradient(90deg,#010704ee,#01070488),url('research-field.svg') center/cover}.workflow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.workflow button{color:var(--fg);background:var(--panel);border:1px solid var(--line);padding:24px;text-align:left;min-height:110px}.workflow button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 -3px var(--accent)}.workflow small{display:block;color:var(--accent);margin-bottom:12px}.workflow-detail{padding:28px;border:1px solid var(--line);margin-top:12px;background:var(--panel);font-size:18px}.section-kicker{font-family:var(--f-mono);color:var(--accent);letter-spacing:.14em;font-size:12px;text-transform:uppercase}@media(max-width:700px){.hero{min-height:0}.workflow{grid-template-columns:repeat(2,1fr)}}
+</style>
+<style>
+.hero:before{background-image:linear-gradient(90deg,#010704f5 0%,#010704d9 35%,#01070455 100%),url('assets/images/mathematics.webp'),url('research-field.svg');background-position:center;background-size:cover}
+#work{position:relative;isolation:isolate;padding:56px 28px;background:linear-gradient(90deg,#010704ee,#010704b8),url('assets/images/technology.webp') center/cover;color:#e8f1ed;border:1px solid #39594d}
+#work .sub,#work p{color:#c1d4cb}#work .areas>div{background:#10231ce8;color:#e8f1ed}
+#workflow{padding:56px 28px;background:linear-gradient(90deg,#010704f2,#010704bb),url('assets/images/earth.webp') center/cover;color:#e8f1ed;border:1px solid #39594d}
+#workflow .sub{color:#c1d4cb}
+#publications{background:linear-gradient(90deg,#010704f2,#010704a8),url('assets/images/library.webp'),url('research-field.svg');background-position:center;background-size:cover}
+@media(max-width:700px){#work,#workflow{padding:32px 16px}.hero:before{background-position:65% center}}
+</style>
+<style id="visible-backgrounds">
+.hero{background:#010704 url('research-field.svg') center/cover no-repeat;min-height:690px}
+.hero:before{z-index:0;background:linear-gradient(90deg,rgba(1,7,4,.85),rgba(1,7,4,.12) 72%,transparent),url('assets/images/mathematics.webp') center/cover no-repeat;opacity:1}
+.hero:after{display:none}.hero>div{position:relative;z-index:1;max-width:780px;padding:24px;background:linear-gradient(90deg,#010704d9,#01070480);border-radius:8px}
+#work,#workflow,#publications{background-color:#10231c;background-image:linear-gradient(90deg,#010704b0,#01070433),var(--photo),url('research-field.svg');background-position:center;background-size:cover;background-repeat:no-repeat;min-height:360px}
+#work{--photo:url('assets/images/technology.webp')}
+#workflow{--photo:url('assets/images/earth.webp')}
+#publications{--photo:url('assets/images/library.webp')}
+#work .areas>div{background:#10231cbf}#work h2,#workflow h2,#publications h2,#work .sub,#workflow .sub,#publications .sub{text-shadow:0 2px 8px #000}
+@media(max-width:700px){.hero{min-height:0;padding:24px 12px}.hero>div{padding:16px}.hero:before{background-position:65% center}}
+</style>
+<style>
+.hero:before{background-image:linear-gradient(90deg,#010704b0,#01070415 75%),url('assets/images/mathematics.webp'),url('assets/images/fallback.svg');animation:cinema 22s ease-in-out infinite alternate}
+#work,#workflow,#publications{background-image:linear-gradient(90deg,#01070480,#01070420),var(--photo),url('assets/images/fallback.svg');background-attachment:fixed;background-position:center;background-size:cover}
+.hero>div{background:linear-gradient(90deg,#010704df,#01070466)}
+#work .areas>div{background:#10231cdb}
+@media(max-width:900px),(prefers-reduced-motion:reduce){#work,#workflow,#publications{background-attachment:scroll}.hero:before{animation:none}}
+</style><style>.branch-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}.branch-card{display:flex;flex-direction:column;justify-content:flex-end;min-height:230px;padding:24px;color:#fff;text-decoration:none;border:1px solid #39594d;background:linear-gradient(0deg,#010704f5,#01070435),var(--cover),url('/assets/images/fallback.svg');background-size:cover;background-position:center;transition:transform .2s}.branch-card:hover{transform:translateY(-4px);color:#fff;border-color:#08df9c}.branch-card small{color:#08df9c}.branch-card h3{font-size:25px;margin:12px 0}.branch-card p{margin:0;color:#d4e5dc}.branch-nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.branch-nav a{padding:8px 12px;border:1px solid var(--line);text-decoration:none}.branch-nav a[aria-current]{border-color:var(--accent);color:var(--accent)}.branch-hero{min-height:360px;padding:48px 30px;background:linear-gradient(90deg,#010704d9,#01070422),var(--cover),url('/assets/images/fallback.svg');background-size:cover;background-position:center;color:#fff;display:flex;flex-direction:column;justify-content:center}.branch-hero h1{font-size:clamp(38px,6vw,72px);font-family:var(--f-display)}@media(prefers-reduced-motion:reduce){.branch-card{transition:none}}</style><style id="contact-design">
+.contact-section{margin:54px 0 0;padding:clamp(28px,5vw,58px);background:linear-gradient(115deg,#06150fef,#0c2b21d9),url('/assets/images/technology.webp') center/cover;border:1px solid #315d4a;border-radius:12px;color:#eef8f3}
+.contact-section .contact-kicker{color:#18e8a5;font:600 12px var(--f-mono);letter-spacing:.18em;text-transform:uppercase}
+.contact-section h2{color:#fff;font-size:clamp(30px,5vw,52px);margin:10px 0}
+.contact-section .contact-intro{max-width:64ch;color:#c2d9cf}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px;margin:26px 0}
+.contact-tile{background:#071911d9;border:1px solid #3b7059;border-radius:8px;padding:20px;display:flex;flex-direction:column;gap:8px;min-width:0;text-decoration:none;color:#f4fff9}
+.contact-tile:hover,.contact-tile:focus-visible{border-color:#18e8a5;color:#fff;transform:translateY(-2px)}
+.contact-tile strong{font-size:17px}.contact-tile small{font-size:12px;color:#9ebbad;letter-spacing:.05em;text-transform:uppercase}.contact-tile span{overflow-wrap:anywhere;color:#b9e8d0}
+.contact-socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.contact-socials a{border:1px solid #4e8d71;padding:9px 14px;text-decoration:none;color:#eafff3;border-radius:6px}.contact-socials a:hover{background:#18e8a5;color:#05130d}
+.contact-bottom{margin-top:20px;font-size:13px;color:#9ebbad}
+@media(prefers-reduced-motion:reduce){.contact-tile{transition:none}}
+</style><link rel="canonical" href="https://yamenetoo.github.io/ru/">
+<link rel="icon" href="/assets/icon.svg">
+<meta name="description" content="Мохамад Ямен Аль-Мохамад: статистический вывод в нейросетях, вероятностные распределения и нечёткая статистика. Публикации, ПО и преподавание.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yamenetoo.github.io/ru/">
+<meta property="og:title" content="Mohamad Yamen Al-Mohamad | Статистика, машинное обучение и научное ПО">
+<meta property="og:description" content="Мохамад Ямен Аль-Мохамад: статистический вывод в нейросетях, вероятностные распределения и нечёткая статистика. Публикации, ПО и преподавание.">
+<meta property="og:image" content="https://yamenetoo.github.io/assets/portrait.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","name":"Mohamad Yamen Al-Mohamad | Статистика, машинное обучение и научное ПО","url":"https://yamenetoo.github.io/ru/","description":"Мохамад Ямен Аль-Мохамад: статистический вывод в нейросетях, вероятностные распределения и нечёткая статистика. Публикации, ПО и преподавание.","mainEntity":{"@type":"Person","name":"Mohamad Yamen Al-Mohamad","sameAs":["https://orcid.org/0009-0009-1665-7203","https://github.com/yamenetoo"],"affiliation":{"@type":"CollegeOrUniversity","name":"University of Tabriz"}},"hasPart":[{"@type":"ScholarlyArticle","name":"Deep Learning as Statistical Modelling: Seven Families and Their Probabilistic Foundations","datePublished":"2026","url":"https://doi.org/10.2139/ssrn.7467424","genre":"SSRN preprint"},{"@type":"ScholarlyArticle","name":"Bootstrap Statistical Testing for Neuron Significance with False Discovery Rate Control in Deep Neural Networks","datePublished":"2026","url":"https://doi.org/10.2139/ssrn.7273396","genre":"SSRN preprint"},{"@type":"ScholarlyArticle","name":"Mathematical Model Using LU Decomposition as Cryptographic System","datePublished":"2025","url":"https://doi.org/10.25673/120452","genre":"ICAIIT Proceedings, 13(2), 319–330"},{"@type":"ScholarlyArticle","name":"Statistical Tuning of Artificial Neural Network","datePublished":"2024","url":"https://doi.org/10.48550/arXiv.2409.16426","genre":"arXiv preprint"}],"inLanguage":"ru"}</script><link rel="stylesheet" href="/assets/portfolio.css"><script defer src="/assets/portfolio.js"></script><link rel="stylesheet" href="/assets/languages.css"><link rel="alternate" hreflang="en" href="https://yamenetoo.github.io/"><link rel="alternate" hreflang="ar" href="https://yamenetoo.github.io/ar/"><link rel="alternate" hreflang="fa" href="https://yamenetoo.github.io/fa/"><link rel="alternate" hreflang="ru" href="https://yamenetoo.github.io/ru/"><link rel="alternate" hreflang="x-default" href="https://yamenetoo.github.io/"></head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>MYA / RESEARCH</strong>
+    <nav id="sections" aria-label="Sections"><a href="#about">Обо мне</a><a href="#work">Исследования</a><a href="#publications">Публикации</a><a href="#repos">Проекты</a><a href="/ru/services/">Услуги</a><a href="/ru/collaboration/">Сотрудничество</a><a href="/ru/cv/">Резюме</a><a href="#contact">Контакты</a></nav>
+    <button class="theme" id="themeBtn" type="button" aria-label="Switch colour theme">Тема</button>
+  </header><nav class="site-languages" aria-label="Website language" dir="ltr"><a href="/" lang="en" hreflang="en">English</a><a href="/ar/" lang="ar" hreflang="ar">العربية</a><a href="/fa/" lang="fa" hreflang="fa">فارسی</a><a href="/ru/" lang="ru" hreflang="ru" aria-current="page">Русский</a></nav><p class="locale-notice">Названия статей, пакетов и некоторые описания проектов сохранены на языке оригинала; подробные технические руководства доступны на английском.</p><main>
+
+  <div class="hero" id="about">
+    <div>
+      <p class="eyebrow">Аспирант-исследователь · Математическая статистика · Тебризский университет</p>
+      <div class="id">
+        <div class="avatar" aria-hidden="false"><span>YM</span><img src="/assets/portrait.jpg" alt="Photo of Mohamad Yamen Al-Mohamad" width="120" height="120" onerror="this.remove()"></div>
+        <div>
+          <h1>Mohamad Yamen <span>Al-Mohamad</span></h1>
+          <p class="ar" lang="ar">محمد يامن المحمد</p>
+        </div>
+      </div>
+      <p class="lede">Я исследую измерение неопределённости в нейронных сетях и выбор нейронов, которые следует сохранить. Также разрабатываю вероятностные модели и публикую статистические инструменты на Python и R.</p>
+      <ul class="chips"><li>Статистика</li><li>Глубокое обучение</li><li>Дистанционное зондирование</li><li>Сейсмология</li><li>Google Earth Engine</li><li>Python · R</li></ul>
+      <div class="links d-flex flex-wrap gap-2">
+        <a class="btn" href="#repos">Обзор проектов</a><a class="btn alt" href="/ru/collaboration/">Сотрудничество</a><a class="btn alt" href="/ru/cv/">Академическое резюме</a><a class="btn alt" href="https://www.linkedin.com/in/mohamad-yamen-mohamad/">LinkedIn</a>
+        <a class="btn alt" href="https://github.com/yamenetoo" rel="noopener">Профиль GitHub</a>
+        <a class="btn alt" href="https://scholar.google.com/citations?user=un_6SQwAAAAJ&amp;hl=en" rel="noopener">Google Scholar</a>
+        <a class="btn alt" href="https://orcid.org/0009-0009-1665-7203" rel="noopener">ORCID</a>
+      </div>
+    </div>
+  </div>
+
+  
+
+  <section id="work"><p class="section-kicker">01 / Исследования</p><h2>Направления исследований</h2><div class="branch-grid"><a class="branch-card" href="/ru/research/statistics/" style="--cover:url('/assets/images/mathematics.webp')"><small>28 записей каталога / ↗</small><h3>Статистика</h3><p>Вероятностные распределения, статистический вывод, надёжность и нечёткие методы.</p></a><a class="branch-card" href="/ru/research/deep-learning/" style="--cover:url('/assets/images/technology.webp')"><small>9 записей каталога / ↗</small><h3>Глубокое обучение</h3><p>Нейронные архитектуры, статистическое обучение и оптимизация моделей.</p></a><a class="branch-card" href="/ru/research/remote-sensing/" style="--cover:url('/assets/images/earth.webp')"><small>2 записей каталога / ↗</small><h3>Дистанционное зондирование</h3><p>Спутниковые данные, анализ земного покрова и спектральное моделирование.</p></a><a class="branch-card" href="/ru/research/computer-vision/" style="--cover:url('/assets/images/technology.webp')"><small>1 записей каталога / ↗</small><h3>Компьютерное зрение</h3><p>Анализ изображений и видео, обнаружение и отслеживание.</p></a><a class="branch-card" href="/ru/research/nlp/" style="--cover:url('/assets/images/technology.webp')"><small>1 записей каталога / ↗</small><h3>Обработка естественного языка</h3><p>Обработка естественного языка и анализ тональности.</p></a><a class="branch-card" href="/ru/research/finance/" style="--cover:url('/assets/images/mathematics.webp')"><small>2 записей каталога / ↗</small><h3>Финансы</h3><p>Финансовое прогнозирование и вычислительные инструменты.</p></a><a class="branch-card" href="/ru/research/seismology/" style="--cover:url('/assets/images/earth.webp')"><small>2 записей каталога / ↗</small><h3>Сейсмология</h3><p>Моделирование землетрясений и анализ сейсмических сигналов.</p></a><a class="branch-card" href="/ru/research/software/" style="--cover:url('/assets/images/library.webp')"><small>7 записей каталога / ↗</small><h3>Программное обеспечение</h3><p>Научное ПО, воспроизводимость и инструменты разработчика.</p></a></div></section>
+
+  <section id="publications">
+    <h2>Избранные публикации и препринты</h2><p class="source-note">Число цитирований по источникам · 28 декабря 2026 г. Каждый индекс охватывает разные публикации; значения относятся к отдельным записям.</p><ul class="papers"><li><small>2026 · SSRN preprint</small><br><a href="https://doi.org/10.2139/ssrn.7467424">Deep Learning as Statistical Modelling: Seven Families and Their Probabilistic Foundations</a><div class="cite"><a href="https://openalex.org/W7213362362">1 citation · OpenAlex ↗</a><button type="button" class="copy" hidden>Копировать BibTeX</button><details><summary>BibTeX</summary><pre>@misc{AlMohamad2026Seven,
+  author = {Al-Mohamad, Mohamad Yamen and Heydari, Ali Akbar and Jabbari Khamnei, Hossein and Lakestani, Mehrdad and Franoudkia, Hajar},
+  title = {{Deep Learning as Statistical Modelling: Seven Families and Their Probabilistic Foundations}},
+  year = {2026},
+  doi = {10.2139/ssrn.7467424},
+  url = {https://doi.org/10.2139/ssrn.7467424},
+  howpublished = {SSRN preprint}
+}</pre></details><span role="status"></span></div></li><li><small>2026 · SSRN preprint</small><br><a href="https://doi.org/10.2139/ssrn.7273396">Bootstrap Statistical Testing for Neuron Significance with False Discovery Rate Control in Deep Neural Networks</a><div class="cite"><a href="https://api.crossref.org/works/10.2139/ssrn.7273396">0 citations · Crossref ↗</a><button type="button" class="copy" hidden>Копировать BibTeX</button><details><summary>BibTeX</summary><pre>@misc{AlMohamad2026Bootstrap,
+  author = {Al-Mohamad, Mohamad Yamen and Heydari, Ali Akbar and Jabbari Khamnei, Hossein and Lakestani, Mehrdad and Farnoudkia, Hajar},
+  title = {{Bootstrap Statistical Testing for Neuron Significance with False Discovery Rate Control in Deep Neural Networks}},
+  year = {2026},
+  doi = {10.2139/ssrn.7273396},
+  url = {https://doi.org/10.2139/ssrn.7273396},
+  howpublished = {SSRN preprint}
+}</pre></details><span role="status"></span></div></li><li><small>2025 · ICAIIT Proceedings, 13(2), 319–330</small><br><a href="https://doi.org/10.25673/120452">Mathematical Model Using LU Decomposition as Cryptographic System</a><div class="cite"><a href="https://api.datacite.org/dois/10.25673/120452">0 citations · DataCite ↗</a><button type="button" class="copy" hidden>Копировать BibTeX</button><details><summary>BibTeX</summary><pre>@inproceedings{Abed2025LU,
+  author = {AL-Din Abed, Basim Najim and Majeed, Sundus Hatem and Al-Mohamad, Mohamad Yamen and Hameed, Mohanad Abdulrahman and Abdullah, Jenan Najim},
+  title = {{Mathematical Model Using LU Decomposition as Cryptographic System}},
+  year = {2025},
+  doi = {10.25673/120452},
+  url = {https://doi.org/10.25673/120452},
+  booktitle = {ICAIIT Proceedings},
+  volume = {13},
+  number = {2},
+  pages = {319--330}
+}</pre></details><span role="status"></span></div></li><li><small>2024 · arXiv preprint</small><br><a href="https://doi.org/10.48550/arXiv.2409.16426">Statistical Tuning of Artificial Neural Network</a><div class="cite"><a href="https://openalex.org/W4403789137">1 citation · OpenAlex ↗</a><button type="button" class="copy" hidden>Копировать BibTeX</button><details><summary>BibTeX</summary><pre>@misc{AlMohamad2024Tuning,
+  author = {Al-Mohamad, Mohamad Yamen and Bevrani, Hossein and Haydari, Ali Akbar},
+  title = {{Statistical Tuning of Artificial Neural Network}},
+  year = {2024},
+  doi = {10.48550/arXiv.2409.16426},
+  url = {https://doi.org/10.48550/arXiv.2409.16426},
+  howpublished = {arXiv preprint}
+}</pre></details><span role="status"></span></div></li></ul><a class="bibfile" href="/assets/publications.bib" download>Скачать все ссылки (.bib)</a>
+    <div class="links"><a class="btn" href="https://scholar.google.com/citations?user=un_6SQwAAAAJ">Google Scholar</a><a class="btn alt" href="https://orcid.org/0009-0009-1665-7203">ORCID</a></div>
+  </section>
+  <section id="packages"><h2>Программы на CRAN и PyPI</h2><div class="tiles"><article><small>PyPI / Python</small><h3><a href="/projects/artificial-neural-network-analysis-using-statistical-approaches/">annstat</a></h3><p>Тестирование и упрощение обученных нейросетей.</p><a class="action" href="https://pypi.org/project/annstat/">PyPI · annstat ↗</a></article><article><small>PyPI / Python</small><h3><a href="/projects/fuzzysample/">fuzzysample</a></h3><p>Моделирование нечётких наблюдений и анализ неопределённости.</p><a class="action" href="https://pypi.org/project/fuzzysample/">PyPI · fuzzysample ↗</a></article><article><small>PyPI / Python</small><h3><a href="/projects/xgamma/">xgamma</a></h3><p>Подгонка и сравнение моделей распределения Xgamma.</p><a class="action" href="https://pypi.org/project/xgamma/">PyPI · xgamma ↗</a></article><article><small>PyPI / Python</small><h3><a href="/projects/uniti-python/">unit-transform-dist</a></h3><p>Моделирование непрерывных измерений между нулём и единицей.</p><a class="action" href="https://pypi.org/project/unit-transform-dist/">PyPI · unit-transform-dist ↗</a></article><article><small>CRAN / R</small><h3><a href="/projects/unittrans/">UnitTrans</a></h3><p>Преобразование распределений на единичный интервал.</p><a class="action" href="https://cran.r-project.org/web/packages/UnitTrans/index.html">CRAN · UnitTrans ↗</a></article><article><small>CRAN / R</small><h3><a href="/projects/bootqcc/">bootqcc</a></h3><p>Построение бутстреп-карт контроля процессов.</p><a class="action" href="https://cran.r-project.org/web/packages/bootqcc/index.html">CRAN · bootqcc ↗</a></article></div></section><section id="repos"><p class="section-kicker">02 / Открытый каталог исследований</p>
+    <h2>Исследовательские проекты и ПО</h2>
+    <p class="sub">Изучите 27 проектов и 17 подпроектов. Откройте карточку для полного руководства или выберите тему.</p>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Поиск проектов и тем" aria-label="Поиск проектов">
+      <select id="lang" aria-label="Фильтр по языку программирования"></select>
+      <div class="tabs" id="tabs" role="group" aria-label="Filter by topic"></div>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+    <nav class="crumbs" aria-label="Collections"><a href="/projects/statistical-repository/">17 статистических подпроектов</a><a href="/projects/fuzzyregkit/models/">30 моделей нечёткой регрессии</a><a href="/projects/rremotesensing/">Инструменты дистанционного зондирования</a></nav><ul class="repos" id="list"></ul>
+  </section>
+
+  <section id="news">
+    <h2>Преподавание</h2>
+    <p class="sub">В качестве ассистента преподавателя Тебризского университета я преподавал статистические методы и интеллектуальный анализ данных для магистрантов и аспирантов с использованием R и Python.</p>
+    <ul class="repos">
+      <li class="repo feat">
+        <h3><a href="https://meacademy.ir" rel="noopener">Курсы академии ME-Coding</a></h3>
+        <p>Онлайн-курсы по Scratch и разработке игр, Python, R, C++, MATLAB, веб-разработке и Android. Курс Scratch для детей 9–16 лет ведёт доктор Аббас Парчами; доступен перевод на арабский язык.</p>
+        <div class="meta"><span>Декабрь 2026</span><span><a href="https://meacademy.ir" rel="noopener">meacademy.ir</a></span></div>
+      </li>
+    </ul>
+  </section><section id="contact" class="contact-section" aria-labelledby="contact-title">
+ <p class="contact-kicker">Связаться / Исследования и сотрудничество</p>
+ <h2 id="contact-title">Контакты и связи</h2>
+ <p class="contact-intro">Я открыт к исследовательским позициям и сотрудничеству в статистическом моделировании, оценке машинного обучения и научном ПО. Для консультации пришлите краткое описание данных, вопроса и сроков. <a href="/ru/services/">Обзор услуг</a> или <a href="/ru/collaboration/">предложить совместный проект</a>.</p>
+ <div class="contact-grid"><a class="contact-tile" href="/ru/cv/"><small>Академический профиль</small><strong>Резюме</strong><span>Просмотр / печать резюме</span></a>
+   <a class="contact-tile" href="tel:+989360807824"><small>Телефон</small><strong>Позвонить</strong><span dir="ltr">+98 936 080 7824</span></a>
+   <a class="contact-tile" href="https://wa.me/989360807824" rel="noopener noreferrer"><small>Сообщения</small><strong>WhatsApp</strong><span dir="ltr">+98 936 080 7824</span></a>
+   <a class="contact-tile" href="mailto:yamenmohamad@tabrizu.ac.ir"><small>Университетская почта</small><strong>Тебризский университет</strong><span>yamenmohamad@tabrizu.ac.ir</span></a>
+   <a class="contact-tile" href="mailto:yamenmohamad@gmail.com"><small>Личная почта</small><strong>Gmail</strong><span>yamenmohamad@gmail.com</span></a>
+   <a class="contact-tile" href="https://github.com/yamenetoo" rel="noopener noreferrer"><small>Открытый исходный код</small><strong>GitHub</strong><span>@yamenetoo</span></a>
+   <div class="contact-tile"><small>Аффилиация</small><strong>Кафедра статистики</strong><span>Тебризский университет, Иран</span></div>
+ </div>
+ <div class="contact-socials" aria-label="Research profiles"><a href="https://www.linkedin.com/in/mohamad-yamen-mohamad/">LinkedIn</a>
+   <a href="https://scholar.google.com/citations?user=un_6SQwAAAAJ" rel="noopener noreferrer">Google Scholar ↗</a>
+   <a href="https://orcid.org/0009-0009-1665-7203" rel="noopener noreferrer">ORCID ↗</a>
+   <a href="https://github.com/yamenetoo" rel="noopener noreferrer">GitHub ↗</a>
+ </div>
+ 
+</section>
+</main><footer aria-label="Site footer"><span>© <span id="footer-year">2026</span> Mohamad Yamen Al-Mohamad</span><span>Статистика · Глубокое обучение · Научное ПО</span><span><a href="#about">Наверх ↑</a></span></footer>
+</div>
+
+<script>
+(function(){
+  var REPOS=[
+ {
+  "n": "fuzzyregkit",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python / R",
+  "s": 0,
+  "d": "Predict fuzzy responses with 30 Python model families and nine R methods. Explore membership levels and a reproducible comparison.",
+  "title": "fuzzyregkit",
+  "u": "https://github.com/yamenetoo/fuzzyregkit",
+  "sub": [
+   [
+    "/projects/fuzzyregkit/models/",
+    "30 Python model families"
+   ],
+   [
+    "/projects/fuzzyregkit/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/fuzzyregkit/example/",
+    "Triangular membership"
+   ],
+   [
+    "/projects/fuzzyregkit/gnc-pfsqr/",
+    "GNC-PFSQR · Research prototype"
+   ],
+   [
+    "/projects/fuzzyregkit/data/",
+    "Representing fuzzy observations"
+   ],
+   [
+    "/projects/fuzzyregkit/metrics/",
+    "Distances and evaluation"
+   ],
+   [
+    "/projects/fuzzyregkit/comparison/",
+    "Compare three fitted models"
+   ],
+   [
+    "/projects/fuzzyregkit/r/",
+    "R companion"
+   ]
+  ],
+  "search": "How can regression predict an imprecise measurement? Choose a data layout Fit a baseline Check support behaviour 30 Python model families Method and interpretation Triangular membership GNC-PFSQR · Research prototype Representing fuzzy observations Distances and evaluation Compare three fitted models R companion"
+ },
+ {
+  "n": "fuzzysample",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python",
+  "s": 1,
+  "d": "Simulate random fuzzy numbers from probability distributions, with fuzzy arithmetic, regression, ranking, statistical inference and quality control in Python.",
+  "title": "fuzzysample",
+  "u": "https://github.com/yamenetoo/fuzzysample",
+  "sub": [
+   [
+    "/projects/fuzzysample/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/fuzzysample/example/",
+    "Support width"
+   ]
+  ],
+  "search": "How do fuzzy samples differ from ordinary random samples? Define the random quantity Specify imprecision Validate the target Method and interpretation Support width"
+ },
+ {
+  "n": "xgamma",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python / R",
+  "s": 1,
+  "d": "Xgamma probability distributions and generalizations in Python and R, with scipy.stats-style simulation, estimation and goodness-of-fit tools.",
+  "title": "xgamma",
+  "u": "https://github.com/yamenetoo/xgamma",
+  "sub": [
+   [
+    "/projects/xgamma/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/xgamma/example/",
+    "Conditional survival"
+   ]
+  ],
+  "search": "Which lifetime distribution describes the observed tail? Check the family Estimate parameters Compare fits Method and interpretation Conditional survival"
+ },
+ {
+  "n": "deepstatguard",
+  "t": [
+   "Deep learning"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Statistical auditing, mathematical diagnostics, and anytime risk monitoring for machine learning researchers.",
+  "title": "deepstatguard",
+  "u": "https://github.com/yamenetoo/deepstatguard",
+  "sub": [
+   [
+    "/projects/deepstatguard/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/deepstatguard/example/",
+    "Error rate"
+   ]
+  ],
+  "search": "Is a frozen model reliable enough for a specified use? Plan the audit Choose an evidence rule Document the decision Method and interpretation Error rate"
+ },
+ {
+  "n": "sbmmod",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Statistical discovery of C++ code modules using directed degree-corrected stochastic block models, dependency DAGs and modular CMake experiments.",
+  "title": "sbmmod",
+  "u": "https://github.com/yamenetoo/sbmmod",
+  "sub": [
+   [
+    "/projects/sbmmod/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/sbmmod/example/",
+    "Shared dependencies"
+   ]
+  ],
+  "search": "Can source files be grouped by their dependencies? Extract the graph Estimate blocks Check the build Method and interpretation Shared dependencies"
+ },
+ {
+  "n": "cppdep",
+  "t": [
+   "Software"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "C++ dependency graph analysis, Markov runtime modeling, execution-time estimates and genetic-algorithm modularization experiments.",
+  "title": "cppdep",
+  "u": "https://github.com/yamenetoo/cppdep",
+  "sub": [
+   [
+    "/projects/cppdep/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/cppdep/example/",
+    "Dependency timing"
+   ]
+  ],
+  "search": "Where might a C++ program benefit from modularisation? Identify dependencies Estimate cost Compare partitions Method and interpretation Dependency timing"
+ },
+ {
+  "n": "nuclear-mass-peel-cqr",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Jupyter Notebook",
+  "s": 0,
+  "d": "Peel-CQR research code for calibrated nuclear mass prediction intervals under extrapolation, with temporal validation notebooks.",
+  "title": "nuclear-mass-peel-cqr",
+  "u": "https://github.com/yamenetoo/nuclear-mass-peel-cqr",
+  "sub": [
+   [
+    "/projects/nuclear-mass-peel-cqr/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/nuclear-mass-peel-cqr/example/",
+    "Interval calibration"
+   ]
+  ],
+  "search": "How wide should a prediction interval be for a new nucleus? Respect chronology Separate calibration Stratify errors Method and interpretation Interval calibration"
+ },
+ {
+  "n": "fst-architecture-selection",
+  "t": [
+   "Deep learning"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Simulation code for growing and pruning neural networks by fixed-sequence testing with family-wise error control.",
+  "title": "fst-architecture-selection",
+  "u": "https://github.com/yamenetoo/fst-architecture-selection",
+  "sub": [
+   [
+    "/projects/fst-architecture-selection/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/fst-architecture-selection/example/",
+    "Stopping rule"
+   ]
+  ],
+  "search": "When should a network stop growing or pruning? Order candidates Run the sequence Evaluate selection Method and interpretation Stopping rule"
+ },
+ {
+  "n": "sup-score-growth",
+  "t": [
+   "Deep learning"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "supgrow: multiplier-bootstrap sup-score tests for deciding when and where to add neural network hidden units.",
+  "title": "sup-score-growth",
+  "u": "https://github.com/yamenetoo/sup-score-growth",
+  "sub": [
+   [
+    "/projects/sup-score-growth/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/sup-score-growth/example/",
+    "Score comparison"
+   ]
+  ],
+  "search": "Does a new hidden unit add a detectable signal? Fit the current network Calibrate the search Inspect the trace Method and interpretation Score comparison"
+ },
+ {
+  "n": "neural-distribution-transformation",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python",
+  "s": 1,
+  "d": "Monotone neural approximation of quantile couplings, distribution-free confidence bands and reproducible statistical experiments.",
+  "title": "neural-distribution-transformation",
+  "u": "https://github.com/yamenetoo/neural-distribution-transformation",
+  "sub": [
+   [
+    "/projects/neural-distribution-transformation/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/neural-distribution-transformation/example/",
+    "Quantile matching"
+   ]
+  ],
+  "search": "How can a monotone map transform one distribution into another? Choose the fitting range Enforce monotonicity Measure discrepancy Method and interpretation Quantile matching"
+ },
+ {
+  "n": "GitHub-Colab-Runner",
+  "t": [
+   "Software"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Automated research execution on Google Colab using GitHub Actions.",
+  "title": "GitHub-Colab-Runner",
+  "u": "https://github.com/yamenetoo/GitHub-Colab-Runner",
+  "sub": [
+   [
+    "/projects/github-colab-runner/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/github-colab-runner/example/",
+    "Run planning"
+   ]
+  ],
+  "search": "How does an experiment move from a repository to Colab? Pin the experiment Use a smoke run Preserve evidence Method and interpretation Run planning"
+ },
+ {
+  "n": "jamsml-templates",
+  "t": [
+   "Software"
+  ],
+  "l": "TeX",
+  "s": 0,
+  "d": "English, Arabic and Persian Word and LaTeX manuscript templates for the Journal of Applied Mathematics, Statistics and Machine Learning.",
+  "title": "jamsml-templates",
+  "u": "https://github.com/yamenetoo/jamsml-templates",
+  "sub": [
+   [
+    "/projects/jamsml-templates/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/jamsml-templates/example/",
+    "Layout check"
+   ]
+  ],
+  "search": "How should a multilingual manuscript be prepared? Select a source Compile or edit Inspect both columns Method and interpretation Layout check"
+ },
+ {
+  "n": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python / R / Jupyter Notebook",
+  "s": 1,
+  "d": "Explore 17 statistical packages and studies on distributions, reliability, fuzzy data and process control.",
+  "f": 1,
+  "title": "Statistical-Repository",
+  "u": "https://github.com/yamenetoo/Statistical-Repository",
+  "sub": [
+   [
+    "/projects/statistical-repository/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/statistical-repository/example/",
+    "Choosing a study design"
+   ],
+   [
+    "/projects/stresssystems/",
+    "StressSystems"
+   ],
+   [
+    "/projects/bootqcc/",
+    "bootqcc"
+   ],
+   [
+    "/projects/bkwg/",
+    "BKwG"
+   ],
+   [
+    "/projects/unittrans/",
+    "UnitTrans"
+   ],
+   [
+    "/projects/unittransformdist/",
+    "UnitTransformDist"
+   ],
+   [
+    "/projects/uniti-python/",
+    "UnitI Python"
+   ],
+   [
+    "/projects/kwlccharts/",
+    "KwLccharts"
+   ],
+   [
+    "/projects/lgbootstrapcontrolchart/",
+    "LGBootStrapControlChart"
+   ],
+   [
+    "/projects/tpl-grl-ss-model/",
+    "TPL_GRL_SS_MODEL"
+   ],
+   [
+    "/projects/bayesian-estimation-for-topp-leone-distribution/",
+    "Bayesian estimation for Topp-Leone"
+   ],
+   [
+    "/projects/lr-fuzzy-quantile/",
+    "LR-Fuzzy-Quantile"
+   ],
+   [
+    "/projects/xgd/",
+    "XGD"
+   ],
+   [
+    "/projects/kme/",
+    "KME"
+   ],
+   [
+    "/projects/else/",
+    "Else"
+   ],
+   [
+    "/projects/deepdistg/",
+    "DeepDistG"
+   ],
+   [
+    "/projects/fuzzymfd/",
+    "FuzzyMFD"
+   ],
+   [
+    "/projects/shapenovelty/",
+    "shapenovelty"
+   ]
+  ],
+  "search": "Which statistical tool fits the question? Start from the quantity Match the implementation Design a comparison Method and interpretation Choosing a study design StressSystems bootqcc BKwG UnitTrans UnitTransformDist UnitI Python KwLccharts LGBootStrapControlChart TPL_GRL_SS_MODEL Bayesian estimation for Topp-Leone LR-Fuzzy-Quantile XGD KME Else DeepDistG FuzzyMFD shapenovelty"
+ },
+ {
+  "n": "StressSystems",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/StressSystems",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "Estimate stress–strength reliability for single components, ordered systems, s-out-of-k designs and cascades in R.",
+  "title": "StressSystems",
+  "sub": [
+   [
+    "/projects/stresssystems/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/stresssystems/example/",
+    "Series reliability"
+   ]
+  ],
+  "search": "What is the chance that strength exceeds stress? Specify the system Compare estimates Report uncertainty Method and interpretation Series reliability"
+ },
+ {
+  "n": "bootqcc",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/bootqcc",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "Parametric bootstrap control charts for any distribution: Phase I limits for a quantile or any statistic, ARL by Monte Carlo, Phase II monitoring and simulation grids. R package v0.1.0 with vignette and validation scripts.",
+  "title": "bootqcc",
+  "sub": [
+   [
+    "/projects/bootqcc/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/bootqcc/example/",
+    "Chart signal"
+   ],
+   [
+    "/projects/bootqcc/phase-one/",
+    "Phase I · Estimate limits"
+   ],
+   [
+    "/projects/bootqcc/phase-two/",
+    "Phase II · Monitor the process"
+   ]
+  ],
+  "search": "How can a process percentile be monitored? Define the statistic Estimate the limits Monitor prospectively Method and interpretation Chart signal Phase I · Estimate limits Phase II · Monitor the process"
+ },
+ {
+  "n": "BKwG",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/BKwG",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "Beta Kumaraswamy-G family of distributions (Handique et al., 2017) for 12 built-in or user-defined baselines and 6 nested sub-models; MLE, MPS, AD, CvM, LSE, WLSE; LR, Wald and bootstrap goodness-of-fit tests. R package v0.1.0.",
+  "title": "BKwG",
+  "sub": [
+   [
+    "/projects/bkwg/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/bkwg/example/",
+    "Baseline recovery"
+   ]
+  ],
+  "search": "Does adding shape parameters improve the fit? Select the baseline Fit competing shapes Check the gain Method and interpretation Baseline recovery"
+ },
+ {
+  "n": "UnitTrans",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/UnitTrans",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "UnitTrans 0.2.0 for R builds bounded distributions using monotone transformations and fits them by maximum likelihood.",
+  "title": "UnitTrans",
+  "sub": [
+   [
+    "/projects/unittrans/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/unittrans/example/",
+    "Two unit transforms"
+   ]
+  ],
+  "search": "Which transformation gives a useful model on the unit interval? Match the domain Compare candidate fits Inspect uncertainty Method and interpretation Two unit transforms"
+ },
+ {
+  "n": "UnitTransformDist",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/UnitTransformDist",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "unitTransformDist: (0,1) distributions from any base distribution on (0, ∞) via Y = 1/(1+X), with corrected profile-likelihood intervals and Monte Carlo tools. R package v0.1.0 with JSS and R Journal manuscripts.",
+  "title": "UnitTransformDist",
+  "sub": [
+   [
+    "/projects/unittransformdist/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/unittransformdist/example/",
+    "Inverse mapping"
+   ]
+  ],
+  "search": "How does a positive baseline induce a bounded distribution? Specify the base law Fit on the unit scale Assess interval accuracy Method and interpretation Inverse mapping"
+ },
+ {
+  "n": "UnitI Python",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/UnitI%20Python",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Python tools for bounded data, including unit transformations, regression, mixture models, censoring and fit diagnostics.",
+  "title": "UnitI Python",
+  "sub": [
+   [
+    "/projects/uniti-python/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/uniti-python/example/",
+    "Censoring threshold"
+   ]
+  ],
+  "search": "How can Python model bounded measurements? Construct a distribution Fit a competing model Examine residuals Method and interpretation Censoring threshold"
+ },
+ {
+  "n": "KwLccharts",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/KwLccharts",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "KwLccharts 1.0.0 for R implements Kumaraswamy–Lindley percentile charts, simulation and data examples.",
+  "title": "KwLccharts",
+  "sub": [
+   [
+    "/projects/kwlccharts/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/kwlccharts/example/",
+    "Run-length benchmark"
+   ]
+  ],
+  "search": "How can a Kumaraswamy–Lindley chart track a tail percentile? Declare fixed shapes Calibrate the tails Validate assumptions Method and interpretation Run-length benchmark"
+ },
+ {
+  "n": "LGBootStrapControlChart",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/LGBootStrapControlChart",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "Bootstrap percentile control chart for the Lindley-geometric distribution, with Monte Carlo ARL study and examples.",
+  "title": "LGBootStrapControlChart",
+  "sub": [
+   [
+    "/projects/lgbootstrapcontrolchart/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/lgbootstrapcontrolchart/example/",
+    "Run-length sensitivity"
+   ]
+  ],
+  "search": "What happens to chart performance when a lifetime percentile changes? Set simulation budgets Read the limit summaries Read the run lengths Method and interpretation Run-length sensitivity"
+ },
+ {
+  "n": "TPL_GRL_SS_MODEL",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/TPL_GRL_SS_MODEL",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "Stress–strength reliability with Topp-Leone strength and generalized-Rayleigh stress: estimation, multi-stress and cascade models, Monte Carlo study.",
+  "title": "TPL_GRL_SS_MODEL",
+  "sub": [
+   [
+    "/projects/tpl-grl-ss-model/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/tpl-grl-ss-model/example/",
+    "Multiple loads"
+   ]
+  ],
+  "search": "How do multiple stresses affect a Topp–Leone strength model? Check scaling Fit the marginals Vary the loading rule Method and interpretation Multiple loads"
+ },
+ {
+  "n": "Bayesian Estimation for Topp-Leone Distribution",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/Bayesian%20Estimation%20for%20Topp-Leone%20Distribution",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "R",
+  "s": 0,
+  "d": "Sixteen Bayes estimators for the Topp-Leone distribution under four loss functions and four priors.",
+  "title": "Bayesian estimation for Topp-Leone",
+  "sub": [
+   [
+    "/projects/bayesian-estimation-for-topp-leone-distribution/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/bayesian-estimation-for-topp-leone-distribution/example/",
+    "Prior sensitivity"
+   ]
+  ],
+  "search": "How sensitive is a Bayes estimate to the loss function? Select a prior Choose the decision cost Build a sensitivity grid Method and interpretation Prior sensitivity"
+ },
+ {
+  "n": "LR-Fuzzy-Quantile",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/LR-Fuzzy-Quantile",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Quantile representation of LR random fuzzy numbers: generator, simulations and inference, plus a re-implementation of Parchami et al. (2024).",
+  "title": "LR-Fuzzy-Quantile",
+  "sub": [
+   [
+    "/projects/lr-fuzzy-quantile/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/lr-fuzzy-quantile/example/",
+    "Right spread"
+   ]
+  ],
+  "search": "How can fuzzy observations be compared through quantiles? Define the shape Generate matched samples Assess recovery Method and interpretation Right spread"
+ },
+ {
+  "n": "XGD",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/XGD",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "XGamma-family distributions (EQXGD, GXGD, QXGD): maximum likelihood, Monte Carlo studies and neural-network parameter estimation.",
+  "title": "XGD",
+  "sub": [
+   [
+    "/projects/xgd/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/xgd/example/",
+    "Estimator error"
+   ],
+   [
+    "/projects/xgd/eqxgd/",
+    "EQXGD · Parameter learning"
+   ],
+   [
+    "/projects/xgd/gxgd/",
+    "GXGD · Monte Carlo study"
+   ],
+   [
+    "/projects/xgd/qxgd/",
+    "QXGD · Distribution fitting"
+   ]
+  ],
+  "search": "How can estimators for Xgamma variants be compared? Select a variant Simulate from known values Compare estimators Method and interpretation Estimator error EQXGD · Parameter learning GXGD · Monte Carlo study QXGD · Distribution fitting"
+ },
+ {
+  "n": "KME",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/KME",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Stress–strength reliability for the KM-Exponential distribution.",
+  "title": "KME",
+  "sub": [
+   [
+    "/projects/kme/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/kme/example/",
+    "Reliability check"
+   ]
+  ],
+  "search": "How can the KM-Exponential model describe stress–strength reliability? State the reliability event Evaluate the KME model Use a numerical check Method and interpretation Reliability check"
+ },
+ {
+  "n": "Else",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/Else",
+  "p": "Statistical-Repository",
+  "t": [
+   "Statistics"
+  ],
+  "l": "Python / R / Jupyter Notebook",
+  "s": 0,
+  "d": "Two notebooks on hidden-unit pruning and randomly weighted normal variables.",
+  "title": "Else",
+  "sub": [
+   [
+    "/projects/else/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/else/example/",
+    "Weighted observations"
+   ],
+   [
+    "/projects/else/dle1/",
+    "DLE1 · Hidden-unit pruning"
+   ],
+   [
+    "/projects/else/weighted-normal/",
+    "Randomly weighted normals"
+   ]
+  ],
+  "search": "What do these two independent notebooks investigate? Choose the notebook Establish a reference Compare against that reference Method and interpretation Weighted observations DLE1 · Hidden-unit pruning Randomly weighted normals"
+ },
+ {
+  "n": "RremoteSensing",
+  "t": [
+   "Remote sensing"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Four workflows for land-cover change, satellite data export and reference spectra.",
+  "f": 1,
+  "title": "RremoteSensing",
+  "u": "https://github.com/yamenetoo/RremoteSensing",
+  "sub": [
+   [
+    "/projects/rremotesensing/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/rremotesensing/example/",
+    "Land-cover area"
+   ],
+   [
+    "/projects/rremotesensing/lulc-toolkit/",
+    "Annual land-cover statistics"
+   ],
+   [
+    "/projects/rremotesensing/jableh-ca-markov/",
+    "Jableh CA–Markov"
+   ],
+   [
+    "/projects/rremotesensing/geedownload/",
+    "Earth Engine downloads"
+   ],
+   [
+    "/projects/rremotesensing/usgs-splib07/",
+    "USGS spectral library"
+   ]
+  ],
+  "search": "Which geospatial workflow fits a land-cover question? Choose a spatial unit Assemble comparable inputs Compare maps Method and interpretation Land-cover area Annual land-cover statistics Jableh CA–Markov Earth Engine downloads USGS spectral library"
+ },
+ {
+  "n": "Artificial-Neural-Network-Analysis-Using-Statistical-Approaches",
+  "t": [
+   "Deep learning",
+   "Statistics"
+  ],
+  "l": "Python / Jupyter Notebook",
+  "s": 1,
+  "d": "annstat: statistical tuning, inference and compression of trained neural networks (classification and regression, any depth), with a GPU experiment suite and Colab notebooks. Companion code of the article with Bevrani and Haydari, arXiv:2409.16426.",
+  "title": "annstat · Statistical neural network analysis",
+  "u": "https://github.com/yamenetoo/Artificial-Neural-Network-Analysis-Using-Statistical-Approaches",
+  "sub": [
+   [
+    "/projects/artificial-neural-network-analysis-using-statistical-approaches/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/artificial-neural-network-analysis-using-statistical-approaches/example/",
+    "Pruning trade-off"
+   ]
+  ],
+  "search": "Which hidden units can be removed with little loss? Record the baseline Compare reductions Check operating characteristics Method and interpretation Pruning trade-off"
+ },
+ {
+  "n": "Model-Pruning-",
+  "t": [
+   "Deep learning"
+  ],
+  "l": "Research notes",
+  "s": 0,
+  "d": "Reference links to statistical approaches for pruning neural networks.",
+  "title": "Model pruning",
+  "u": "https://github.com/yamenetoo/Model-Pruning-",
+  "sub": [
+   [
+    "/projects/model-pruning/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/model-pruning/example/",
+    "Retained network"
+   ]
+  ],
+  "search": "Which pruning approach should I investigate? Choose a question Pick a project Report a fair comparison Method and interpretation Retained network"
+ },
+ {
+  "n": "SRF_S2",
+  "t": [
+   "Remote sensing"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Sentinel-2 spectral response function.",
+  "title": "SRF_S2",
+  "u": "https://github.com/yamenetoo/SRF_S2",
+  "sub": [
+   [
+    "/projects/srf-s2/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/srf-s2/example/",
+    "Band integration"
+   ]
+  ],
+  "search": "How does a Sentinel-2 band respond to a spectrum? Identify the instrument Align the observations Validate with a constant Method and interpretation Band integration"
+ },
+ {
+  "n": "fractional-delayed-fault-model",
+  "t": [
+   "Seismology",
+   "Statistics"
+  ],
+  "l": "Python / Jupyter Notebook",
+  "s": 0,
+  "d": "Stochastic model of two interacting earthquake faults: Caputo fractional memory, impulsive ruptures and delayed stress pulses. Fitted by maximum likelihood with a particle filter; outputs rupture probabilities for a future window. Includes the validation study, the article and a conference version.",
+  "title": "fractional-delayed-fault-model",
+  "u": "https://github.com/yamenetoo/fractional-delayed-fault-model",
+  "sub": [
+   [
+    "/projects/fractional-delayed-fault-model/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/fractional-delayed-fault-model/example/",
+    "Delayed stress pulse"
+   ]
+  ],
+  "search": "How can ruptures on two faults interact over time? Construct trajectories Fit under observation noise Read the simulation log Method and interpretation Delayed stress pulse"
+ },
+ {
+  "n": "Sismic-V1",
+  "t": [
+   "Seismology"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Earthquake catalogue completeness, regional magnitude records and inter-record waiting times.",
+  "title": "Sismic-V1",
+  "u": "https://github.com/yamenetoo/Sismic-V1",
+  "sub": [
+   [
+    "/projects/sismic-v1/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/sismic-v1/example/",
+    "Strict upper records"
+   ],
+   [
+    "/projects/sismic-v1/st-jurp/",
+    "ST-JURP · Regional records"
+   ],
+   [
+    "/projects/sismic-v1/completeness/",
+    "Catalogue completeness"
+   ]
+  ],
+  "search": "How do earthquake catalogues reveal regional record sequences? Define eligible events Construct regions Evaluate forecasts Method and interpretation Strict upper records ST-JURP · Regional records Catalogue completeness"
+ },
+ {
+  "n": "seqgrow",
+  "t": [
+   "Deep learning",
+   "Statistics"
+  ],
+  "l": "Python",
+  "s": 1,
+  "d": "SeqGrow: grows a neural network one hidden unit at a time, testing each candidate with online false-discovery-rate control (LORD). Code for the article with Heydari and Jabbari Khamnei.",
+  "title": "seqgrow",
+  "u": "https://github.com/yamenetoo/seqgrow",
+  "sub": [
+   [
+    "/projects/seqgrow/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/seqgrow/example/",
+    "Admission decision"
+   ]
+  ],
+  "search": "When is an extra neuron worth adding? Prepare the stream Track each test Read the reported simulation Method and interpretation Admission decision"
+ },
+ {
+  "n": "Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria",
+  "t": [
+   "Deep learning",
+   "Finance"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Attention-based multi-asset forecasting with news-driven criteria.",
+  "title": "Multi-asset forecasting with news",
+  "u": "https://github.com/yamenetoo/Attention-Based-Multi-Asset-Forecasting-with-News-Driven-Criteria",
+  "sub": [
+   [
+    "/projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/example/",
+    "News alignment"
+   ]
+  ],
+  "search": "Can timestamped news add information to a forecasting model? Separate implemented pieces Construct a fair baseline Avoid overclaiming Method and interpretation News alignment"
+ },
+ {
+  "n": "medsent",
+  "t": [
+   "NLP",
+   "Deep learning"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Medication-review sentiment analysis with classical, recurrent and transformer models. The full replication requires additional data and configuration.",
+  "title": "medsent",
+  "u": "https://github.com/yamenetoo/medsent",
+  "sub": [
+   [
+    "/projects/medsent/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/medsent/example/",
+    "Classification errors"
+   ]
+  ],
+  "search": "How do text models compare on medication reviews? Prepare the corpus Check replication requirements Report class balance Method and interpretation Classification errors"
+ },
+ {
+  "n": "CodeAnalyzer",
+  "t": [
+   "Software"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Scan C++ class definitions and examine execution time in a separate timing experiment.",
+  "title": "CodeAnalyzer",
+  "u": "https://github.com/yamenetoo/CodeAnalyzer",
+  "sub": [
+   [
+    "/projects/codeanalyzer/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/codeanalyzer/example/",
+    "Counting definitions"
+   ]
+  ],
+  "search": "Where are classes defined in a C++ project? Locate definitions Review the map Interpret timing separately Method and interpretation Counting definitions"
+ },
+ {
+  "n": "LaTeX2Word",
+  "t": [
+   "Software"
+  ],
+  "l": "Python",
+  "s": 0,
+  "d": "Reconstruct editable Word documents from scientific LaTeX projects and compiled PDFs.",
+  "title": "LaTeX2Word",
+  "u": "https://github.com/yamenetoo/LaTeX2Word",
+  "sub": [
+   [
+    "/projects/latex2word/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/latex2word/example/",
+    "Editable equations"
+   ]
+  ],
+  "search": "Can a scientific document remain editable after conversion? Establish the reference Check structured objects Test editing Method and interpretation Editable equations"
+ },
+ {
+  "n": "currency-calculator",
+  "t": [
+   "Software",
+   "Finance"
+  ],
+  "l": "HTML",
+  "s": 0,
+  "d": "An Arabic calculator for amounts quoted in Syrian pounds.",
+  "title": "currency-calculator",
+  "u": "https://github.com/yamenetoo/currency-calculator",
+  "sub": [
+   [
+    "/projects/currency-calculator/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/currency-calculator/example/",
+    "Conversion direction"
+   ]
+  ],
+  "search": "How does a quoted exchange rate change the displayed amount? Read the units Check direction Check the interface Method and interpretation Conversion direction"
+ },
+ {
+  "n": "Fast-Face-tracking",
+  "t": [
+   "Computer vision",
+   "Deep learning",
+   "Statistics"
+  ],
+  "l": "Python / Jupyter Notebook",
+  "s": 0,
+  "d": "fastfacetrack: face detection, extraction and target-face classification on video, with a built-in simulator and a one-click Colab notebook. Also SWIFT-MO, a scan-statistic engine that detects and classifies moving objects with a calibrated false-alarm threshold.",
+  "title": "Fast-Face-tracking",
+  "u": "https://github.com/yamenetoo/Fast-Face-tracking",
+  "sub": [
+   [
+    "/projects/fast-face-tracking/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/fast-face-tracking/example/",
+    "Detection quality"
+   ],
+   [
+    "/projects/fast-face-tracking/swift-mo/",
+    "SWIFT-MO · Moving objects"
+   ]
+  ],
+  "search": "How can moving objects be detected and evaluated? Define the benchmark Separate processing stages Report a trade-off Method and interpretation Detection quality SWIFT-MO · Moving objects"
+ },
+ {
+  "n": "AEMT-OSCP",
+  "t": [
+   "Software"
+  ],
+  "l": "C++",
+  "s": 0,
+  "d": "A proposed framework for parallelisation, with a timing guide and a C++ example.",
+  "title": "AEMT-OSCP",
+  "u": "https://github.com/yamenetoo/AEMT-OSCP",
+  "sub": [
+   [
+    "/projects/aemt-oscp/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/aemt-oscp/example/",
+    "Parallel overhead"
+   ]
+  ],
+  "search": "How could sequential code be divided for parallel execution? Read the available materials Separate design from implementation Test the timing component Method and interpretation Parallel overhead"
+ },
+ {
+  "n": "DeepDistG",
+  "l": "Python",
+  "d": "Simulation and separation experiments with scripts for Monte Carlo evaluation and visualization.",
+  "t": [
+   "Statistics"
+  ],
+  "p": "Statistical-Repository",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/DeepDistG",
+  "title": "DeepDistG",
+  "sub": [
+   [
+    "/projects/deepdistg/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/deepdistg/example/",
+    "Simulation design"
+   ]
+  ],
+  "search": "How well can data distinguish composed probability maps? Define the candidate library Examine separation Read the bound Method and interpretation Simulation design"
+ },
+ {
+  "n": "FuzzyMFD",
+  "l": "R",
+  "d": "Tools for membership functions, fuzzification and defuzzification in R.",
+  "t": [
+   "Statistics"
+  ],
+  "p": "Statistical-Repository",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/FuzzyMFD",
+  "title": "FuzzyMFD",
+  "sub": [
+   [
+    "/projects/fuzzymfd/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/fuzzymfd/example/",
+    "Membership grade"
+   ]
+  ],
+  "search": "How does a numerical value acquire a fuzzy label? Choose a domain Fuzzify a reading Defuzzify carefully Method and interpretation Membership grade"
+ },
+ {
+  "n": "shapenovelty",
+  "l": "Python",
+  "d": "Compare distribution shapes and estimate the novelty of a family using reproducible Python examples.",
+  "t": [
+   "Statistics"
+  ],
+  "p": "Statistical-Repository",
+  "u": "https://github.com/yamenetoo/Statistical-Repository/tree/main/shapenovelty",
+  "title": "shapenovelty",
+  "sub": [
+   [
+    "/projects/shapenovelty/method/",
+    "Method and interpretation"
+   ],
+   [
+    "/projects/shapenovelty/example/",
+    "Shape distance"
+   ]
+  ],
+  "search": "Does a new distribution add a genuinely different shape? Remove location and scale Compare directions Interpret the supplied examples Method and interpretation Shape distance"
+ }
+];
+  var ORDER=['Statistics','Deep learning','Remote sensing','Computer vision','NLP','Finance','Seismology','Software'];
+  var TOPICS=[['all',"Все"]].concat(ORDER.filter(function(t){return REPOS.some(function(r){return r.t.indexOf(t)>=0})}).map(function(t){return [t,({"Statistics":"Статистика","Deep learning":"Глубокое обучение","Remote sensing":"Дистанционное зондирование","Computer vision":"Компьютерное зрение","NLP":"Обработка естественного языка","Finance":"Финансы","Seismology":"Сейсмология","Software":"Программное обеспечение"})[t]||t]}));
+  var LC={'Python':'#3572A5','R':'#198CE7','Jupyter Notebook':'#DA5B0B','HTML':'#e34c26','C++':'#f34b7d','':'#8a948e'};
+  var topic='all',lang='',query='';
+  var list=document.getElementById('list'),tabs=document.getElementById('tabs'),sel=document.getElementById('lang'),
+      q=document.getElementById('q'),count=document.getElementById('count');
+
+  var langs=[];REPOS.forEach(function(r){r.l.split(' / ').forEach(l=>{if(l&&!langs.includes(l))langs.push(l)})});langs.sort();
+  sel.innerHTML='<option value="">Все языки программирования</option>'+langs.map(function(l){return '<option>'+l+'</option>'}).join('');
+
+  function renderTabs(){
+    tabs.innerHTML='';
+    TOPICS.forEach(function(p){
+      var b=document.createElement('button');b.type='button';b.textContent=p[1]+(p[0]==='all'?'':' '+REPOS.filter(function(r){return r.t.indexOf(p[0])>=0}).length);
+      b.setAttribute('aria-pressed',String(topic===p[0]));
+      b.onclick=function(){topic=p[0];for(const tab of tabs.children)tab.setAttribute('aria-pressed',String(tab===b));render()};
+      tabs.appendChild(b);
+    });
+  }
+  function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+  function render(){
+    var rows=REPOS.filter(function(r){
+      return (topic==='all'||r.t.indexOf(topic)>=0)&&(!lang||r.l.split(' / ').includes(lang))&&
+        (!query||(r.n+' '+r.title+' '+r.d+' '+r.search+' '+(r.p||'')).toLowerCase().indexOf(query)>=0);
+    }).sort(function(a,b){return (b.f||0)-(a.f||0)});
+    count.textContent=rows.length+' of '+REPOS.length;
+    if(!rows.length){list.innerHTML='<li class="empty">Проекты не найдены. Очистите поиск или выберите другую тему.</li>';return}
+    list.innerHTML=rows.map(function(r){
+      const url='/projects/'+r.n.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')+'/';
+      const links=(r.n==='fuzzyregkit'?r.sub:[...r.sub.slice(2),...r.sub.slice(0,2)]).map(([u,t])=>'<a href="'+u+'">'+esc(t=== 'Method and interpretation'?"Метод и интерпретация":t)+' <span aria-hidden="true">→</span></a>');
+      const more=links.length>3?'<details><summary>Показать '+(links.length-2)+' дополнительных тем</summary>'+links.slice(2).join('')+'</details>':'';
+      return '<li class="repo ticket"><small>'+esc(r.p?'Статистический репозиторий / Подпроект':r.t.join(' · '))+'</small><h3><a href="'+url+'">'+esc(r.title)+' <span aria-hidden="true">↗</span></a></h3><p>'+esc(r.d)+'</p><div class="meta">'+esc(r.l)+(r.s?' · ★ '+r.s:'')+'</div><div class="mini">'+links.slice(0,more?2:3).join('')+more+'</div></li>';
+    }).join('');
+  }
+  q.oninput=function(){query=q.value.trim().toLowerCase();render()};
+  sel.onchange=function(){lang=sel.value;render()};
+  renderTabs();render();
+
+  // Refresh public star counts without blocking search or depending on GitHub availability.
+  function applyCounts(counts) {
+    REPOS.forEach(r => { if (!r.p && Number.isInteger(counts[r.n])) r.s=counts[r.n] });
+    if(!list.matches(":focus-within")&&!list.querySelector("details[open]"))render();
+  }
+  async function refreshCounts(){
+    try {
+      const cache=JSON.parse(localStorage.getItem('repoStars') || 'null');
+      if(cache && Date.now()-cache.time<3600000){applyCounts(cache.values);return}
+      const res=await fetch('https://api.github.com/users/yamenetoo/repos?per_page=100');
+      if(!res.ok)return;
+      const values=Object.fromEntries((await res.json()).map(r=>[r.name,r.stargazers_count]));
+      applyCounts(values);
+      localStorage.setItem('repoStars',JSON.stringify({time:Date.now(),values}));
+    } catch (_) { /* Keep the published counts offline. */ }
+  }
+  refreshCounts();
+
+
+
+})();
+</script>
+
+<script>document.getElementById('footer-year').textContent=String(new Date().getFullYear());</script></body>
+</html>
