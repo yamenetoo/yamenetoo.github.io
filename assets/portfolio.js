@@ -1,7 +1,7 @@
 (() => {
   const head=document.querySelector('header.top'), root=document.documentElement;
   if(!head)return;
-  const nav=head.querySelector('nav');
+  const nav=head.querySelector('nav:not(.site-languages)');
   const siteLanguage=document.documentElement.lang||'en';
   const labels={en:['Theme','Close ×','☰ Menu','Copied','Text selected. Use Copy.','▶ Play motion','Ⅱ Pause motion'],ar:['المظهر','إغلاق ×','☰ القائمة','تم النسخ','تم تحديد النص. استخدم النسخ.','▶ تشغيل الحركة','Ⅱ إيقاف الحركة'],fa:['پوسته','بستن ×','☰ منو','کپی شد','متن انتخاب شد. آن را کپی کنید.','▶ پخش حرکت','Ⅱ توقف حرکت'],ru:['Тема','Закрыть ×','☰ Меню','Скопировано','Текст выделен. Скопируйте его.','▶ Включить движение','Ⅱ Пауза']};
   const words=labels[siteLanguage]||labels.en;
@@ -12,9 +12,12 @@
       const a=document.createElement('a');a.lang=lang;a.hreflang=lang;a.href=lang==='en'?'/':'/'+lang+'/#repos';a.textContent=name;bar.append(a);
     }
     const note=document.createElement('p');note.className='locale-notice';note.textContent='Translated research overviews are available; this detailed guide is in English.';
-    head.after(bar,note);
+    head.append(bar);
+    head.after(note);
   }
 
+  const languageBar=document.querySelector('.site-languages');
+  if(languageBar&&languageBar.parentElement!==head)head.append(languageBar);
   if(!nav)return;
   const get=k=>{try{return localStorage.getItem(k)}catch{return null}};
   const save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
@@ -31,8 +34,6 @@
   head.insertBefore(button,nav);
   const mobile=matchMedia('(max-width:1000px)');
   function set(open){
-    if(mobile.matches&&head.lastElementChild!==nav)head.append(button,nav);
-    if(!mobile.matches&&head.lastElementChild!==theme)head.append(nav,theme);
     button.textContent=open?words[1]:words[2];
     button.setAttribute('aria-expanded',String(open));
     nav.hidden=mobile.matches&&!open;
