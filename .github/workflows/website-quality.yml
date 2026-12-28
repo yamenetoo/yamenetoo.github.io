@@ -41,7 +41,7 @@ jobs:
     env:
       SHARD: ${{ matrix.shard }}
       SHARD_COUNT: 8
-      QUALITY_TOOLS: ${{ runner.temp }}/quality-tools
+      QUALITY_TOOLS: /tmp/website-quality-tools
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
