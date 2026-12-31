@@ -1,0 +1,17 @@
+{
+  "unique_project_labs": 44,
+  "unique_technical_labs": 50,
+  "localized_interactive_labs": 376,
+  "localized_derivation_pages": 176,
+  "root_links": 176,
+  "updated_pages": 728,
+  "python_examples": 94,
+  "python_js_comparison_cases": 3498,
+  "counts": {
+    "methods": 176,
+    "examples": 176,
+    "technical": 200,
+    "roots": 176
+  },
+  "scope": "Executable instructional formula examples only; no new package validation or experimental claims."
+}
