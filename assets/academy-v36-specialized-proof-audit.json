@@ -311,7 +311,7 @@
     "route": "/projects/rremotesensing/usgs-splib07/",
     "statement": "cosθ=(uᵀv)/(||u||||v||)",
     "proof": "Cauchy–Schwarz يضمن النسبة في [−1,1]. في بعدين det²+dot²=||u||²||v||²، لذا atan2(|det|,dot) يعطي الزاوية.",
-    "limit": "المتجهان غير صفريين. يجب وضع حاصل ضرب الطولين كله في المقام؛ العرض الأصلي قد يضع العامل الثاني خارج الكسر.",
+    "limit": "المتجهان غير صفريين. فحص MathML والكود الأصلي يؤكد أن حاصل ضرب الطولين موجود بالفعل كله في المقام؛ التصحيح المطلوب هو رفض المتجه الصفري صراحة في كود المثال.",
     "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
   },
   {
