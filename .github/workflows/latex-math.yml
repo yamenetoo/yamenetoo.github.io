@@ -1,0 +1,44 @@
+name: Typeset tutorial equations with LaTeX
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/typeset_math.py'
+      - 'translations/academy/latex-equations.json'
+      - '.github/workflows/latex-math.yml'
+permissions:
+  contents: write
+concurrency:
+  group: latex-math
+  cancel-in-progress: true
+jobs:
+  typeset:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: npm install --prefix /tmp/mya-math --ignore-scripts --no-audit --no-fund katex@0.16.22
+      - name: Compile and validate all LaTeX
+        env:
+          KATEX_MODULE: /tmp/mya-math/node_modules/katex
+        run: |
+          python scripts/typeset_math.py
+      - name: Stage validated generated pages
+        run: |
+          git config user.name "latex-typeset[bot]"
+          git config user.email "latex-typeset[bot]@users.noreply.github.com"
+          git add projects ar/projects fa/projects ru/projects translations/academy/latex-render-report.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Typeset mathematical notation across all four-language project tutorials"
+          git push origin HEAD:refs/heads/latex/generated-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: latex-render-report
+          path: translations/academy/latex-render-report.json

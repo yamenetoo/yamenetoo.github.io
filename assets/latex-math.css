@@ -1,0 +1,14 @@
+/* Static mathematical notation rendered from LaTeX at build time. Native MathML:
+no runtime CDN or JavaScript dependency. Mathematics stays LTR in RTL lessons. */
+.site-math-display{display:block;direction:ltr;text-align:center;unicode-bidi:isolate;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:.55rem .3rem;line-height:normal}
+.site-math-display math{font-size:1.22em;direction:ltr}
+.site-math-inline{display:inline-block;direction:ltr;unicode-bidi:isolate;vertical-align:baseline;line-height:normal;max-width:100%}
+.site-math-inline math{font-size:1.06em;direction:ltr}
+.site-math-display math,.site-math-inline math{font-family:math,"Cambria Math","STIX Two Math",serif;color:inherit}
+.site-math-display .katex,.site-math-inline .katex{font:inherit;color:inherit}
+.formula:has(.site-math-display){font-family:inherit;white-space:normal}
+.lab-table td:has(.site-math-inline){white-space:normal;min-width:8rem}
+.lab-input .site-math-inline{flex:none}
+.site-text-reference{padding:14px;border:1px solid var(--line);background:var(--bg);border-radius:8px;line-height:1.6;overflow-wrap:anywhere}
+@media(max-width:550px){.site-math-display math{font-size:1.05em}.site-math-inline math{font-size:1em}.site-math-display{padding:.45rem .1rem}}
+@media print{.site-math-display{overflow:visible;break-inside:avoid}}
