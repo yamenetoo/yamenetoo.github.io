@@ -1,14 +1,6 @@
 name: Translate technical project pages
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'translations/project-descriptions.json'
-      - 'translations/manual-project-pages.json'
-      - 'scripts/translate_site.py'
-      - 'scripts/assemble_translations.py'
-      - '.github/workflows/translate-projects.yml'
 permissions:
   contents: read
 concurrency:

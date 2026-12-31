@@ -58,6 +58,8 @@ def digits(s):
     return collections.Counter(re.findall(r"\d+",s))
 def check(original,translated):
     if not translated or translated.strip()==original.strip():return False
+    if len(translated)>max(180,len(original)*4):return False
+    if re.search(r"(?iu)\b([^\W\d_]{2,})\b(?:[\s,،.!;:–-]+\1\b){3,}",translated):return False
     if digits(original)!=digits(translated):return False
     # Explicit URLs, DOIs, acronyms and common scientific formula operators cannot disappear.
     tokens=re.findall(r"https?://[^\s]+|\b[A-Z][A-Z0-9-]{1,}\b|\b[A-Za-z][A-Za-z0-9]*_[A-Za-z0-9_]+\b",original)
@@ -136,7 +138,7 @@ def main():
     glossary={k:v[idx] for k,v in NAV.items()};glossary.update({k:v[l] for k,v in descriptions.items()})
     soups={}
     for p in source_pages:
-        if str(p) in manual:continue
+        if str(p) in manual or read(Path(l)/p).find("meta",attrs={"name":"editorial-status","content":re.compile(r"^authored-")}):continue
         soups[p]=read(p)
     # Complete the research-division cards in each existing localized overview.
     for p in Path("research").rglob("index.html"):
@@ -173,7 +175,7 @@ def main():
         r=route(p);metadata(s,l,r);links(s,l);add_language(s,l,r,notice=True);extension(s,l,p)
         save(s,out/l/p);stats.append({"page":str(p),"review_segments":len(missing),"examples":missing[:4]})
     for p in source_pages:
-        if str(p) not in manual:continue
+        if p in soups:continue
         s=read(Path(l)/p);links(s,l);metadata(s,l,route(p));add_language(s,l,route(p),notice=False);save(s,out/l/p)
     report={"language":l,"source_project_pages":len(source_pages),"manual_pages":len(manual),"translated_segments":len(translations),"flagged_segments":len(fallback),"pages":stats}
     (out/f"translation-{l}.json").write_text(json.dumps(report,ensure_ascii=False,indent=2))

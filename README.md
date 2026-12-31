@@ -83,3 +83,7 @@ To refresh generated technical pages after editing the English source, use **Run
 ## Full technical catalogue published
 
 All 182 original technical project pages now have Arabic, Persian and Russian routes. The generated translations from run 52403076937 are integrated with the latest English and localized home pages, including localized project links. Machine translations remain explicitly marked for terminology review, with reports under translations/reports. No new experimental results are claimed.
+
+## Editorial research edition
+
+The authored lessons under translations/editorial cover 44 distinct project overviews in English, Persian and Russian; existing authored Arabic guides are retained. The renderer adds mathematical explanations, worked examples, reproducibility guidance, source code excerpts and source documentation. Teaching calculations are not new experimental findings. Detailed technical chapters may retain explicitly identified English source material; remaining machine-translated chapters are marked for review. The editorial content guard detects repeated text, corrupted metadata and missing authored roots, not scientific originality or proof correctness. The build produces a separate review branch; merge only after inspecting reports. Translation refresh is manual and preserves pages marked authored. 

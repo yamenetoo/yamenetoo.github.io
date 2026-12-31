@@ -1,0 +1,39 @@
+name: Build editorial research edition
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/rebuild_editorial.py'
+      - '.github/workflows/editorial-build.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  editorial:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: python scripts/rebuild_editorial.py
+      - run: python scripts/quality-content.py
+      - name: Publish validated review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c editorial/review-$GITHUB_RUN_ID
+          git add projects ar/projects fa/projects ru/projects translations/editorial/report.json
+          git commit -m "Publish authored multilingual research lessons and repaired metadata"
+          git push origin HEAD
+          echo "Review branch editorial/review-$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-report
+          path: |
+            quality-reports/static/editorial-report.json
+            translations/editorial/report.json
