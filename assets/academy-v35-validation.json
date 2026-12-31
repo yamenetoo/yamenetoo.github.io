@@ -1,0 +1,147 @@
+{
+  "version": "3.5",
+  "date": "2026-12-31",
+  "atlas_figures": 44,
+  "atlas_locales": 4,
+  "arabic_static_method_figures_verified": 44,
+  "non_arabic_integration": "same-origin atlas enhancement with fallback link; browser behavior not tested",
+  "foundations_full_paragraph_translation_per_non_arabic_language": 6,
+  "remaining_condensed_per_language": 38,
+  "source_reports": [
+    {
+      "path": "academy/v3/index.html",
+      "foundations": 44,
+      "fullTranslations": 6,
+      "math": 44,
+      "figures": 0,
+      "quizzes": 44,
+      "sha": "0c24ed0a43f51f85a55dc14b2fa270c3ee646f16"
+    },
+    {
+      "path": "fa/academy/v3/index.html",
+      "foundations": 44,
+      "fullTranslations": 6,
+      "math": 44,
+      "figures": 0,
+      "quizzes": 44,
+      "sha": "27ded7fba7c74ab81b396648f4cd5507a54f4e39"
+    },
+    {
+      "path": "ru/academy/v3/index.html",
+      "foundations": 44,
+      "fullTranslations": 6,
+      "math": 44,
+      "figures": 0,
+      "quizzes": 44,
+      "sha": "9791948f125bdadda0ba46d7e267a2a6018767cc"
+    },
+    {
+      "path": "ar/academy/v3/index.html",
+      "foundations": 44,
+      "fullTranslations": 0,
+      "math": 44,
+      "figures": 0,
+      "quizzes": 44,
+      "sha": "0d3c7750873092afffc3b2820178b20d76aaf358"
+    },
+    {
+      "path": "ar/academy/v3/visual/index.html",
+      "foundations": 0,
+      "fullTranslations": 0,
+      "math": 0,
+      "figures": 44,
+      "quizzes": 0,
+      "sha": "37e896f2abd465f6c0cb186bddf1e1217461a65c"
+    },
+    {
+      "path": "academy/v3/visual/index.html",
+      "foundations": 0,
+      "fullTranslations": 0,
+      "math": 0,
+      "figures": 44,
+      "quizzes": 0,
+      "sha": "bd4d952de926a1a7921b2bc29cbe6d03b463b8f1"
+    },
+    {
+      "path": "fa/academy/v3/visual/index.html",
+      "foundations": 0,
+      "fullTranslations": 0,
+      "math": 0,
+      "figures": 44,
+      "quizzes": 0,
+      "sha": "232151581690f03de2c023ead47e622ab3b76081"
+    },
+    {
+      "path": "ru/academy/v3/visual/index.html",
+      "foundations": 0,
+      "fullTranslations": 0,
+      "math": 0,
+      "figures": 44,
+      "quizzes": 0,
+      "sha": "cc974634a0adcd19b0b770cb36d3a133691c1655"
+    }
+  ],
+  "checks": [
+    {
+      "name": "paired losses",
+      "passed": true
+    },
+    {
+      "name": "attention sum",
+      "passed": true
+    },
+    {
+      "name": "posterior mean",
+      "passed": true
+    },
+    {
+      "name": "BKWG monotonic",
+      "passed": true
+    },
+    {
+      "name": "risk bound monotonic",
+      "passed": true
+    },
+    {
+      "name": "fuzzy nesting",
+      "passed": true
+    },
+    {
+      "name": "classification F1",
+      "passed": true
+    },
+    {
+      "name": "reliability ordering",
+      "passed": true
+    },
+    {
+      "name": "NDVI difference",
+      "passed": true
+    },
+    {
+      "name": "AIC penalty",
+      "passed": true
+    },
+    {
+      "name": "all line x coordinates ordered",
+      "passed": true
+    },
+    {
+      "name": "all numeric values finite",
+      "passed": true
+    },
+    {
+      "name": "all diagram edges valid",
+      "passed": true
+    },
+    {
+      "name": "44 distinct figures",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "No browser rendering/accessibility test performed; public GitHub Pages access could not be confirmed through web tool.",
+    "Chart axes and labels are English; surrounding educational prose is localized, but some captions remain English.",
+    "No claim of independent scientific certification of all 182 original lessons."
+  ]
+}
