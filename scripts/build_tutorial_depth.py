@@ -63,7 +63,7 @@ routes=manifest["routes"]
 expected_chapters={r.removeprefix("/projects/").rstrip("/") for s,rs in routes.items() for r in rs if r not in (f"/projects/{s}/",f"/projects/{s}/method/",f"/projects/{s}/example/")}
 assert set(x["slug"] for x in labs)==set(routes)
 assert expected_chapters==set(x["slug"] for x in chapters),(expected_chapters-set(x["slug"] for x in chapters),set(x["slug"] for x in chapters)-expected_chapters)
-FUNC={"sqrt":"Math.sqrt","exp":"Math.exp","log":"Math.log","ceil":"Math.ceil","floor":"Math.floor","abs":"Math.abs","min":"Math.min","max":"Math.max","acos":"Math.acos"}
+FUNC={"sqrt":"Math.sqrt","exp":"Math.exp","log":"Math.log","ceil":"Math.ceil","floor":"Math.floor","abs":"Math.abs","min":"Math.min","max":"Math.max","acos":"Math.acos","atan2":"Math.atan2"}
 OP={ast.Add:"+",ast.Sub:"-",ast.Mult:"*",ast.Div:"/",ast.Pow:"**"}
 CMP={ast.Lt:"<",ast.LtE:"<=",ast.Gt:">",ast.GtE:">=",ast.Eq:"===",ast.NotEq:"!=="}
 def expression_js(expr,allowed):
@@ -94,8 +94,8 @@ def code_for(d):
     slug=d["slug"];names=[safe_name(x["name"]) for x in d["inputs"]];allowed=set(names)
     assert len(allowed)==len(names)
     for i in d["inputs"]:assert i["min"]<=i["value"]<=i["max"] and i["step"]>0,(slug,i)
-    js=["const "+n+"=Number(v["+json.dumps(n)+"]);"+ "if(!Number.isFinite("+n+"))return null;" for n in names]
-    py=["from math import sqrt, exp, log, ceil, floor, acos, pi","","def calculate("+", ".join(names)+"):"]
+    js=["const "+n+"=Number(__values__["+json.dumps(n)+"]);"+ "if(!Number.isFinite("+n+"))return null;" for n in names]
+    py=["from math import sqrt, exp, log, ceil, floor, acos, atan2, pi","","def calculate("+", ".join(names)+"):"]
     guard=GUARDS.get(slug)
     if guard:
         js.append("if(!("+expression_js(guard,allowed)+"))return null;")
@@ -109,7 +109,7 @@ def code_for(d):
     py.append("    return {"+", ".join(repr(n)+": "+n for n in outs)+"}")
     py.extend(["","if __name__ == '__main__':","    values = "+repr({x["name"]:x["value"] for x in d["inputs"]}),"    for name, value in calculate(**values).items():","        print(f'{name}: {value:.10g}')",""])
     js.append("return {"+",".join(outs)+"};")
-    return "(v)=>{"+"".join(js)+"}", "\n".join(py)
+    return "(__values__)=>{"+"".join(js)+"}", "\n".join(py)
 # Reference implementation tests: only validated expressions are executed in Python.
 # Compare generated JS against Python on defaults, all one-input extremes and random grid points.
 outdir=Path("assets/tutorial-labs");outdir.mkdir(parents=True,exist_ok=True)
@@ -173,14 +173,14 @@ def laboratory(l,d,technical=False):
     fields=[]
     for i in inputs:
         name=E(i["name"],quote=True)
-        fields.append('<label class="lab-input" for="lab-'+name+'"><span><code dir="ltr">'+name+'</code><output dir="ltr" data-lab-input-value="'+name+'">'+E(str(i["value"]))+'</output></span><input type="range" id="lab-'+name+'" data-lab-input="'+name+'" min="'+str(i["min"])+'" max="'+str(i["max"])+'" step="'+str(i["step"])+'" value="'+str(i["value"])+'"><span class="lab-range" dir="ltr">'+E(str(i["min"]))+' — '+E(str(i["max"]))+'</span></label>')
+        fields.append('<label class="lab-input" for="tdlab-'+name+'"><span><code dir="ltr">'+name+'</code><output dir="ltr" data-lab-input-value="'+name+'">'+E(str(i["value"]))+'</output></span><input type="range" id="tdlab-'+name+'" data-lab-input="'+name+'" min="'+str(i["min"])+'" max="'+str(i["max"])+'" step="'+str(i["step"])+'" value="'+str(i["value"])+'"><span class="lab-range" dir="ltr">'+E(str(i["min"]))+' — '+E(str(i["max"]))+'</span></label>')
     def options(items,sel):return "".join('<option value="'+E(x,quote=True)+'"'+(" selected" if x==sel else "")+'>'+E(x)+'</option>' for x in items)
-    settings='<div class="lab-plot-settings"><label for="lab-plot-input">'+E(u[12])+'<select id="lab-plot-input" dir="ltr">'+options([i["name"] for i in inputs],first)+'</select></label><label for="lab-plot-output">'+E(u[13])+'<select id="lab-plot-output" dir="ltr">'+options(outputs,last)+'</select></label></div>'
+    settings='<div class="lab-plot-settings"><label for="tdlab-plot-input">'+E(u[12])+'<select id="tdlab-plot-input" dir="ltr">'+options([i["name"] for i in inputs],first)+'</select></label><label for="tdlab-plot-output">'+E(u[13])+'<select id="tdlab-plot-output" dir="ltr">'+options(outputs,last)+'</select></label></div>'
     # Chart is generated with real calculated values, with a table alternative for assistive readers.
-    plot='<h3>'+E(u[11])+'</h3>'+p(u[14])+settings+'<figure class="lab-figure"><svg id="lab-plot" role="img" aria-label="'+E(u[11],quote=True)+'" viewBox="0 0 600 280" preserveAspectRatio="xMidYMid meet"></svg><figcaption id="lab-plot-caption" dir="ltr" aria-live="polite"></figcaption></figure><details><summary>'+E(u[11])+' · '+E(u[9])+'</summary><div class="tablewrap"><table id="lab-sweep-table"><thead><tr><th scope="col">'+E(u[29])+'</th><th scope="col">'+E(u[30])+'</th></tr></thead><tbody></tbody></table></div></details>'
+    plot='<h3>'+E(u[11])+'</h3>'+p(u[14])+settings+'<figure class="lab-figure"><svg id="tdlab-plot" role="img" aria-label="'+E(u[11],quote=True)+'" viewBox="0 0 600 280" preserveAspectRatio="xMidYMid meet"></svg><figcaption id="tdlab-plot-caption" dir="ltr" aria-live="polite"></figcaption></figure><details><summary>'+E(u[11])+' · '+E(u[9])+'</summary><div class="tablewrap"><table id="tdlab-sweep-table"><thead><tr><th scope="col">'+E(u[29])+'</th><th scope="col">'+E(u[30])+'</th></tr></thead><tbody></tbody></table></div></details>'
     guard=GUARDS.get(slug)
     guard_note='<p dir="ltr"><code>'+E(guard)+'</code></p>' if guard else ""
-    b=p(d["explanation"][l])+p(u[24])+p(u[32])+'<h3>'+E(u[5])+'</h3>'+p(u[6])+guard_note+'<div class="lab-widget" data-lab-key="'+E(slug,quote=True)+'" data-invalid="'+E(u[19],quote=True)+'" data-empty="'+E(u[20],quote=True)+'"><div class="lab-inputs">'+''.join(fields)+'</div><button type="button" class="academy-button secondary" id="lab-reset">'+E(u[10])+'</button><p id="lab-status" role="status" aria-live="polite"></p><h3>'+E(u[4])+'</h3>'+step_table(l,d,True)+plot+'</div>'+note(l,d)+implementation(l,d)
+    b=p(d["explanation"][l])+p(u[24])+p(u[32])+'<h3>'+E(u[5])+'</h3>'+p(u[6])+guard_note+'<div class="lab-widget" data-lab-key="'+E(slug,quote=True)+'" data-invalid="'+E(u[19],quote=True)+'" data-empty="'+E(u[20],quote=True)+'"><div class="lab-inputs">'+''.join(fields)+'</div><button type="button" class="academy-button secondary" id="tdlab-reset">'+E(u[10])+'</button><p id="tdlab-status" role="status" aria-live="polite"></p><h3>'+E(u[4])+'</h3>'+step_table(l,d,True)+plot+'</div>'+note(l,d)+implementation(l,d)
     if not technical:b+='<p><a class="academy-button secondary" href="'+local(l,"/projects/"+slug+"/method/")+'#tutorial-derivation">'+E(u[22])+'</a></p>'
     return section("tutorial-lab",u[1],b)
 def assets(s,interactive):

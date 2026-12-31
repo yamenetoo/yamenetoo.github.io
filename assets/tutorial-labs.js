@@ -2,8 +2,8 @@
 const lab=document.querySelector("[data-lab-key]");if(!lab)return;
 const calc=globalThis.TUTORIAL_CALCULATIONS?.[lab.dataset.labKey];if(!calc)return;
 const inputs=[...lab.querySelectorAll("[data-lab-input]")],results=[...lab.querySelectorAll("[data-lab-result]")];
-const svg=lab.querySelector("#lab-plot"),caption=lab.querySelector("#lab-plot-caption"),tbody=lab.querySelector("#lab-sweep-table tbody"),xselect=lab.querySelector("#lab-plot-input"),yselect=lab.querySelector("#lab-plot-output");
-const status=lab.querySelector("#lab-status"),NS="http://www.w3.org/2000/svg";
+const svg=lab.querySelector("#tdlab-plot"),caption=lab.querySelector("#tdlab-plot-caption"),tbody=lab.querySelector("#tdlab-sweep-table tbody"),xselect=lab.querySelector("#tdlab-plot-input"),yselect=lab.querySelector("#tdlab-plot-output");
+const status=lab.querySelector("#tdlab-status"),NS="http://www.w3.org/2000/svg";
 const fmt=n=>Math.abs(n)<1e-12?"0":Number(n.toPrecision(6)).toString();
 const values=()=>Object.fromEntries(inputs.map(e=>[e.dataset.labInput,Number(e.value)]));
 function make(tag,attrs,text){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));if(text!==undefined)e.textContent=text;return e}
@@ -39,6 +39,6 @@ function update(){const v=values();for(const e of inputs){const out=lab.querySel
 }
 for(const e of inputs)e.addEventListener("input",update);
 xselect.addEventListener("change",update);yselect.addEventListener("change",update);
-lab.querySelector("#lab-reset").addEventListener("click",()=>{for(const e of inputs)e.value=e.defaultValue;update()});
+lab.querySelector("#tdlab-reset").addEventListener("click",()=>{for(const e of inputs)e.value=e.defaultValue;update()});
 update();lab.dataset.ready="true";
 })();

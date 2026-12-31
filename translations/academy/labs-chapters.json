@@ -1820,7 +1820,7 @@
       ],
       [
         "angle",
-        "acos(cosine)*180/pi"
+        "atan2(abs(u1*v2-u2*v1),dot)*180/pi"
       ]
     ]
   },
