@@ -192,7 +192,11 @@ def visual(s,l,form):
     return '<figure class="edu-figure"><svg viewBox="0 0 600 185" width="600" height="185" role="img" aria-label="'+E(cap)+'" xmlns="http://www.w3.org/2000/svg"><g font-size="13" fill="currentColor">'+paths+labels+'</g></svg><figcaption>'+E(cap)+'</figcaption></figure>'
 for s,(form,ls) in lessons.items():
     pth=Path("projects")/s/"index.html";row=by_slug[s];orig=originals[pth];ar=read(page("ar",pth));ar_main=ar.find("main")
-    setmeta(ar,"editorial-status","authored-root");add_css(ar);nav(ar,"ar",pth)
+    ar_title=text(ar.title)
+    if not safe_title(ar_title):ar_title=row["n"]+" — دليل المشروع البحثي | Mohamad Yamen Al-Mohamad"
+    ar_desc=meta(ar,"description")
+    if not ar_desc or len(ar_desc)>330 or pathological(ar_desc):ar_desc="دليل تعليمي وبحثي لمشروع "+row["n"]+"، مع المنهجية والأمثلة والتوثيق البرمجي."
+    metadata(ar,"ar",pth,ar_title,ar_desc,"authored-root");add_css(ar);nav(ar,"ar",pth)
     # Keep existing Arabic editorial material, including unique experiments and code.
     if ar.select_one(".reader-chapters"):
         for a in ar.select(".reader-chapters a[href]"):
