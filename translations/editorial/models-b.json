@@ -1,0 +1,137 @@
+[
+  [
+    "panel",
+    "PanelFuzzy",
+    "y_it−ȳ_i=βᵀ(x_it−x̄_i)+ε_it−ε̄_i",
+    "Fixed-effects fuzzy panel regression; Remove entity-specific time-constant effects by within-entity centering, then estimate relationships from variation over time; For one entity with y=4,8 and x=1,3, demeaned y=−2,2 and x=−1,1 give slope 2; Hold out future periods separately from new entities. Time-constant predictors cannot be identified by within variation.",
+    "الانحدار الضبابي للبيانات الطولية بتأثيرات ثابتة؛ اطرح متوسط كل وحدة لإزالة التأثير الثابت زمنيًا واستعمل التغير داخل الوحدة؛ لو كانت y=4,8 وx=1,3 تصبح y=−2,2 وx=−1,1 بعد التمركز والميل 2؛ افصل اختبار أزمنة جديدة عن وحدات جديدة. المتنبئ الثابت داخل الوحدة لا يتحدد بهذا التحويل.",
+    "رگرسیون پانل فازی با اثر ثابت؛ با مرکزکردن در هر واحد اثر ثابت زمانی حذف و رابطه از تغییرات درون واحد برآورد می‌شود؛ برای y=4,8 وx=1,3 مقادیر مرکز‌شده y=−2,2 وx=−1,1 شیب 2 می‌دهند؛ دوره آینده را جدا از واحد جدید بسنجید. متغیر ثابت درون واحد شناسایی نمی‌شود.",
+    "Нечёткая панельная регрессия с фиксированными эффектами; Удалите постоянный эффект объекта центрированием внутри него и используйте временную вариацию; При y=4,8 и x=1,3 центрированные значения −2,2 и −1,1 дают наклон 2; Различайте прогноз новых периодов и объектов. Постоянный внутри объекта признак не идентифицируется."
+  ],
+  [
+    "pcr",
+    "PCRFuzzy",
+    "Z=X_c V_k; y≈Zγ",
+    "Principal-component fuzzy regression; Project centered or standardized predictors onto leading variance directions and regress each response component; Two standardized perfectly correlated predictors have covariance eigenvalues 2 and 0, so one principal direction preserves their variance; Choose component count on training folds. High predictor variance does not imply high predictive relevance.",
+    "الانحدار الضبابي بالمكونات الرئيسية؛ أسقط المتنبئات الممركزة أو المعيارية على اتجاهات التباين الرئيسية ثم لائم كل مكون؛ متنبئان معياريان مترابطان تمامًا يعطيان قيمتي تغاير ذاتيتين 2 و0، فيكفي اتجاه واحد لحفظ تباينهما؛ اختر العدد داخل طيات التدريب. التباين الكبير لا يضمن الأهمية التنبؤية.",
+    "رگرسیون فازی مؤلفه‌های اصلی؛ پیش‌بین‌های مرکز‌شده یا استاندارد را روی جهت‌های واریانس اصلی تصویر و هر مؤلفه پاسخ را برازش دهید؛ دو پیش‌بین استاندارد با همبستگی کامل مقادیر ویژه 2 و0 دارند؛ یک جهت واریانس را حفظ می‌کند؛ تعداد را در آموزش انتخاب کنید. واریانس زیاد لزوماً قدرت پیش‌بینی نیست.",
+    "Нечёткая регрессия главных компонент; Спроецируйте центрированные или стандартизированные признаки на ведущие направления дисперсии и оцените компоненты отклика; Два идеально коррелирующих стандартизированных признака имеют собственные значения 2 и 0; достаточно одного направления; Выбирайте число компонент внутри обучения. Большая дисперсия не гарантирует предсказательность."
+  ],
+  [
+    "pls",
+    "PLSFuzzy",
+    "t=Xw; choose directions using Cov(t,y)",
+    "Partial least squares for fuzzy responses; Unlike PCR, PLS uses the response when constructing latent predictor directions; If Cov(x₁,y)=2 and Cov(x₂,y)=0 for standardized uncorrelated inputs, the first covariance-based direction aligns with x₁; Refit scaling and response-dependent projection in every training fold. Report component number and stability.",
+    "المربعات الصغرى الجزئية للبيانات الضبابية؛ بخلاف PCR تستخدم PLS الاستجابة لبناء الاتجاهات الكامنة؛ إذا كان تغاير x₁ مع y يساوي 2 وتغاير x₂ صفرًا لمتنبئين معياريين غير مترابطين فالاتجاه الأول يوازي x₁؛ أعد الملاءمة والتحجيم داخل كل طية تدريب، واذكر عدد المكونات وثباتها.",
+    "حداقل مربعات جزئی برای پاسخ فازی؛ برخلاف PCR، PLS از پاسخ برای ساخت جهت نهفته استفاده می‌کند؛ اگر کوواریانس x₁ با y برابر 2 و x₂ صفر باشد برای پیش‌بین‌های استاندارد نامرتبط جهت اول با x₁ هم‌راستاست؛ مقیاس و تصویر وابسته به پاسخ را در هر بخش آموزش دوباره برازش دهید.",
+    "Нечёткие частичные наименьшие квадраты; В отличие от PCR, PLS использует отклик для выбора латентных направлений; При ковариациях с y, равных 2 и 0 для стандартизированных некоррелированных признаков, первое направление совпадает с x₁; Переоценивайте масштабирование и проекцию внутри каждого обучающего фолда."
+  ],
+  [
+    "polynomial",
+    "PolynomialFuzzy",
+    "f(x)=β₀+β₁x+β₂x²+⋯",
+    "Polynomial fuzzy regression; Expand predictors into polynomial terms to represent curvature, then estimate components; For f(x)=1+2x+x², f(0)=1 and f(2)=9; Higher degree can oscillate or extrapolate poorly. Select degree within development data and compare to linear baseline.",
+    "الانحدار الضبابي متعدد الحدود؛ وسّع المتنبئات بحدود كثيرة الحدود لتمثيل الانحناء ثم قدر المكونات؛ للدالة f(x)=1+2x+x² نجد f(0)=1 وf(2)=9؛ الدرجة العالية قد تسبب تذبذبًا واستقراءً سيئًا؛ اخترها على بيانات التطوير وقارن بالخطي.",
+    "رگرسیون چندجمله‌ای فازی؛ پیش‌بین را با جمله‌های چندجمله‌ای گسترش دهید تا انحنا را نمایش دهد، سپس مؤلفه‌ها را برازش کنید؛ برای f(x)=1+2x+x² مقدار f(0)=1 و f(2)=9 است؛ درجه بالا ممکن است نوسان و برون‌یابی بد ایجاد کند؛ درجه را روی توسعه انتخاب کنید.",
+    "Нечёткая полиномиальная регрессия; Расширьте предикторы полиномиальными членами для кривизны и оцените компоненты; При f(x)=1+2x+x² имеем f(0)=1 и f(2)=9; Высокая степень вызывает колебания и плохую экстраполяцию. Сравните с линейной моделью."
+  ],
+  [
+    "quantile",
+    "QuantileFuzzy",
+    "ρτ(u)=u(τ−1[u<0]); u=y−q",
+    "Fuzzy quantile regression; Minimize asymmetric check loss for the desired conditional quantile of a response component; At τ=0.8, residual +2 costs 1.6 and residual −2 costs 0.4, so underprediction is penalized more; Probability quantiles differ from membership cuts. Check quantile crossing at common inputs.",
+    "الانحدار الكمي الضبابي؛ صغّر خسارة check غير المتماثلة للكمية الشرطية المطلوبة لكل مكون؛ عند τ=0.8 يكون ثمن المتبقي +2 هو 1.6 والمتبقي −2 هو 0.4، فتكون عقوبة التقليل أكبر؛ الكميات الاحتمالية تختلف عن مقاطع الانتماء. افحص تقاطع منحنيات الكميات.",
+    "رگرسیون چندکی فازی؛ زیان نامتقارن check را برای چندک شرطی مؤلفه کمینه کنید؛ در τ=0.8 زیان باقیمانده +2 برابر 1.6 و برای −2 برابر 0.4 است؛ چندک احتمالی با برش عضویت تفاوت دارد؛ تقاطع چندک‌ها را بررسی کنید.",
+    "Нечёткая квантильная регрессия; Минимизируйте асимметричную check-потерю для условного квантиля компонента; При τ=0.8 остаток +2 стоит 1.6, а −2 — 0.4; Вероятностные квантили не срезы принадлежности. Проверяйте пересечение квантилей."
+  ],
+  [
+    "ridge",
+    "RidgeFuzzy",
+    "β̂=(XᵀX+λI)⁻¹Xᵀy",
+    "Ridge regularization for fuzzy components; Add a squared coefficient penalty to stabilize correlated predictors and reconstruct valid fuzzy responses; For one centered predictor with XᵀX=4 and Xᵀy=8, λ=0 gives 2 and λ=4 gives 1; Tune α on development data, standardize if appropriate, and distinguish shrinkage from variable selection.",
+    "الانحدار الضبابي بعقوبة Ridge؛ أضف عقوبة مربعات المعاملات لتثبيت المتنبئات المترابطة وأعد بناء استجابة ضبابية صالحة؛ لمتنبئ ممركز XᵀX=4 وXᵀy=8 يعطي λ=0 معاملًا 2 وλ=4 معاملًا 1؛ اضبط α على بيانات التطوير، ووحّد المقاييس عند الحاجة، ولا تخلط التقليص بالاختيار.",
+    "رگرسیون ریج فازی؛ جریمه مربع ضرایب را برای پایداری در هم‌خطی اضافه و پاسخ معتبر بازسازی کنید؛ برای XᵀX=4 وXᵀy=8، λ=0 ضریب 2 و λ=4 ضریب 1 می‌دهد؛ α را روی توسعه تعیین و کوچک‌سازی را از انتخاب متغیر جدا کنید.",
+    "Нечёткая гребневая регрессия; Штраф квадратов коэффициентов стабилизирует коррелирующие предикторы; При XᵀX=4 и Xᵀy=8 получаем 2 при λ=0 и 1 при λ=4; Настройте α на разработке, масштабируйте при необходимости и отличайте сжатие от отбора."
+  ],
+  [
+    "robust_m",
+    "RobustMFuzzy",
+    "ρδ(u)=u²/2 for |u|≤δ; δ(|u|−δ/2) otherwise",
+    "Huber robust estimation; Use quadratic loss near zero and linear growth for large standardized residuals to limit their influence; With δ=1, residual 0.5 costs 0.125, residual 4 costs 3.5 instead of quadratic 8; A robust fit is not a licence to delete observations. Compare residuals, scales and predictive performance.",
+    "التقدير المتين بخسارة Huber؛ استخدم خسارة تربيعية قرب الصفر وخطية للمتبقيات المعيارية الكبيرة لتقليل تأثيرها؛ عند δ=1 تكون خسارة 0.5 هي 0.125 وخسارة 4 هي 3.5 بدل 8؛ الملاءمة المتينة لا تبرر حذف المشاهدات. قارن المتبقيات والمقاييس والأداء.",
+    "برآورد مقاوم Huber؛ زیان نزدیک صفر درجه دوم و برای باقیمانده استاندارد بزرگ خطی است تا اثر آن محدود شود؛ با δ=1 زیان 0.5 برابر 0.125 و برای 4 برابر 3.5 به جای 8 است؛ برازش مقاوم مجوز حذف مشاهده نیست. باقیمانده، مقیاس و کیفیت را مقایسه کنید.",
+    "Робастная оценка Хьюбера; Квадратичная потеря около нуля и линейная для больших стандартизированных остатков ограничивает влияние; При δ=1 потеря для 0.5 равна 0.125, для 4 — 3.5 вместо 8; Робастность не разрешение удалять наблюдения. Сравнивайте остатки, масштаб и прогноз."
+  ],
+  [
+    "spline",
+    "SplineFuzzy",
+    "f(x)=Σθ_j B_j(x); penalty λ‖θ‖²",
+    "Penalized spline fuzzy regression; Represent a smooth nonlinear relation by local B-spline basis functions and penalize coefficient complexity; At a point with basis values 0.25 and 0.75 and coefficients 4 and 8, the illustrative fit is 7; Knot count, degree and penalty govern flexibility. Choose them on training folds, and check boundary behavior.",
+    "الانحدار الضبابي بشرائح B-spline المعاقبة؛ مثّل العلاقة غير الخطية الناعمة بأسس محلية وعقوبة لتعقيد المعاملات؛ عند قيم أساس 0.25 و0.75 ومعاملين 4 و8 يكون التنبؤ التعليمي 7؛ عدد العقد والدرجة والعقوبة تتحكم بالمرونة. اضبطها داخل التدريب وافحص الأطراف.",
+    "رگرسیون فازی اسپلاین جریمه‌دار؛ رابطه هموار غیرخطی را با پایه‌های محلی B-spline و جریمه پیچیدگی نمایش دهید؛ در نقطه‌ای با پایه 0.25 و0.75 و ضرایب 4 و8، مقدار آموزشی 7 است؛ تعداد گره، درجه و جریمه انعطاف را تعیین می‌کنند؛ مرزها را بررسی کنید.",
+    "Нечёткая регрессия штрафованных сплайнов; Представьте гладкую нелинейность локальными B-сплайнами и штрафом сложности; При базисах 0.25 и 0.75 и коэффициентах 4 и 8 учебный прогноз 7; Число узлов, степень и штраф определяют гибкость. Проверяйте границы."
+  ],
+  [
+    "svr",
+    "SVRFuzzy",
+    "Lε(u)=max(0,|u|−ε)",
+    "Support-vector fuzzy regression; Use an epsilon-insensitive loss with regularization, optionally a nonlinear kernel; With ε=0.5, errors 0.3 and 1.2 yield losses 0 and 0.7; Scale features, tune C and epsilon jointly, and verify fuzzy reconstruction and performance outside training.",
+    "الانحدار الضبابي بمتجهات الدعم؛ استخدم خسارة غير حساسة ضمن epsilon مع الانتظام ونواة غير خطية عند الحاجة؛ عند ε=0.5 يعطي الخطآن 0.3 و1.2 خسارتين 0 و0.7؛ وحّد المقاييس واضبط C وepsilon معًا وافحص إعادة البناء خارج التدريب.",
+    "رگرسیون فازی بردار پشتیبان؛ زیان بی‌حساس به epsilon و منظم‌سازی با هسته در صورت نیاز؛ با ε=0.5 خطاهای 0.3 و1.2 زیان 0 و0.7 دارند؛ مقیاس، C و epsilon و اعتبار پاسخ را خارج آموزش بررسی کنید.",
+    "Нечёткая регрессия опорных векторов; Используйте ε-нечувствительную потерю, регуляризацию и при необходимости ядро; При ε=0.5 ошибки 0.3 и 1.2 дают потери 0 и 0.7; Масштабируйте признаки, совместно настройте C и epsilon, проверяйте вне обучения."
+  ],
+  [
+    "tanaka",
+    "TanakaLP",
+    "μ_y(x)≥h ⇔ y∈[c(x)−(1−h)s(x),c(x)+(1−h)s(x)]",
+    "Possibilistic linear regression; Choose a membership inclusion level and minimize fuzzy model spread subject to inclusion constraints in the classical symmetric formulation; With centre 10 and spread 4, h=0.5 gives interval [8,12]; observed crisp value 13 fails this constraint; Membership is not probability. Check feasibility, widths and assumptions of the dedicated formulation.",
+    "الانحدار الإمكاني الخطي؛ اختر مستوى انتماء للاحتواء وصغّر انتشار النموذج تحت قيود الاحتواء في الصيغة المتماثلة الكلاسيكية؛ مركز 10 وانتشار 4 عند h=0.5 يعطي [8,12]؛ القيمة الدقيقة 13 لا تحقق القيد؛ الانتماء ليس احتمالًا. افحص إمكانية الحل وعرض الفترات وافتراضات الصيغة.",
+    "رگرسیون خطی امکانی؛ سطح عضویت را انتخاب و در صورت‌بندی متقارن کلاسیک گستردگی را تحت قیود دربرگیری کمینه کنید؛ مرکز 10 و گستردگی 4 در h=0.5 بازه [8,12] می‌دهد؛ مقدار 13 قید را نقض می‌کند؛ عضویت احتمال نیست. شدنی‌بودن، عرض و فرض‌ها را بررسی کنید.",
+    "Линейная возможностная регрессия; Задайте уровень включения и минимизируйте разброс под ограничениями включения в классической симметричной форме; Центр 10 и разброс 4 при h=0.5 дают [8,12]; значение 13 нарушает ограничение; Принадлежность не вероятность. Проверяйте допустимость, ширину и предположения."
+  ],
+  [
+    "theilsen",
+    "TheilSenFuzzy",
+    "β̂=median_ij[(y_j−y_i)/(x_j−x_i)] (univariate)",
+    "Theil–Sen robust regression; The classical univariate slope is the median of pairwise slopes; the package applies a componentwise estimator; Points (0,0),(1,2),(2,4) give three slopes of 2 and median 2; The univariate formula is illustrative, not a full multivariate implementation. Computation and sensitivity vary with dimension.",
+    "الانحدار المتين Theil–Sen؛ الميل التقليدي أحادي المتنبئ هو وسيط ميول الأزواج، وتطبق الحزمة مقدرًا على المكونات؛ النقاط (0,0),(1,2),(2,4) تعطي ثلاثة ميول كلها 2 ووسيطًا 2؛ الصيغة الأحادية توضيحية لا وصف كامل للتنفيذ المتعدد، وتزداد الكلفة مع البعد.",
+    "رگرسیون مقاوم Theil–Sen؛ شیب کلاسیک تک‌متغیره میانه شیب‌های زوجی است؛ بسته برآورد را مؤلفه‌ای انجام می‌دهد؛ نقاط (0,0),(1,2),(2,4) سه شیب 2 و میانه 2 دارند؛ فرمول تک‌متغیره آموزشی است نه پیاده‌سازی کامل چندمتغیره؛ هزینه با بُعد تغییر می‌کند.",
+    "Робастная регрессия Theil–Sen; Классический одномерный наклон — медиана попарных наклонов, пакет оценивает компоненты; Точки (0,0),(1,2),(2,4) дают три наклона 2 и медиану 2; Формула иллюстрирует одномерный случай, не всю многомерную реализацию."
+  ],
+  [
+    "timeseries",
+    "TimeSeriesFuzzy",
+    "ĉ_t=a+Σ_(j=1)^p φ_j c_(t−j)",
+    "Autoregression of fuzzy time series; Use lagged centre and spread components to forecast the next fuzzy observation, respecting temporal order; In an AR(1) centre example a=1, φ=0.8 and c_(t−1)=10 imply forecast 9; Choose lag order using chronological validation; inspect nonnegative spreads, changing regimes and residual dependence.",
+    "الانحدار الذاتي للسلاسل الضبابية؛ استخدم تأخر المركز والانتشارين للتنبؤ بالمشاهدة التالية مع احترام الترتيب الزمني؛ في AR(1) تعليمي a=1 وφ=0.8 والمركز السابق 10، يكون التنبؤ 9؛ اختر الرتبة باختبار زمني وافحص الانتشار غير السالب وتغير الأنظمة والاعتماد.",
+    "خودرگرسیون سری زمانی فازی؛ وقفه‌های مرکز و گستردگی را برای پیش‌بینی بعدی با ترتیب زمانی استفاده کنید؛ در AR(1) آموزشی a=1 وφ=0.8 و مرکز پیشین 10، پیش‌بینی 9 است؛ مرتبه را با اعتبارسنجی زمانی انتخاب و گستردگی نامنفی و تغییر رژیم را بررسی کنید.",
+    "Авторегрессия нечёткого временного ряда; Используйте лаги центра и разбросов для следующего прогноза с сохранением хронологии; В учебной AR(1) a=1, φ=0.8 и прошлый центр 10 дают 9; Выбирайте лаги хронологически, проверяйте неотрицательность разбросов и зависимость."
+  ],
+  [
+    "tls",
+    "TLSFuzzy",
+    "min‖[ΔX,Δy]‖_F² subject to (X+ΔX)β=y+Δy",
+    "Total least squares for fuzzy data; Account for errors in predictors as well as responses in a geometric fitting criterion; The point (2,3) has squared vertical residual 1 from y=x but squared orthogonal distance 0.5; Scaling changes the geometry and requires scientific justification. TLS is not automatically correct for every measurement-error model.",
+    "المربعات الصغرى الكلية للبيانات الضبابية؛ راعِ الأخطاء في المتنبئات والاستجابة في معيار هندسي؛ النقطة (2,3) تبعد عن y=x بمربع متبق رأسي 1 ومربع مسافة عمودية على الخط 0.5؛ التحجيم يغير الهندسة ويحتاج تبريرًا. TLS ليست صحيحة تلقائيًا لكل أخطاء القياس.",
+    "حداقل مربعات کل فازی؛ خطای پیش‌بین و پاسخ را در معیار هندسی لحاظ کنید؛ نقطه (2,3) نسبت به y=x مربع خطای قائم 1 و مربع فاصله عمود بر خط 0.5 دارد؛ مقیاس هندسه را تغییر می‌دهد؛ TLS برای هر مدل خطای اندازه‌گیری خودکار معتبر نیست.",
+    "Нечёткий метод полных наименьших квадратов; Учитывайте ошибки и предикторов, и отклика геометрическим критерием; Для (2,3) относительно y=x квадрат вертикального остатка 1, ортогонального расстояния 0.5; Масштабирование меняет геометрию. TLS не универсальная модель ошибки измерения."
+  ],
+  [
+    "tsk",
+    "TSKFuzzy",
+    "f(x)=Σw_j(x)f_j(x)/Σw_j(x)",
+    "Takagi–Sugeno–Kang fuzzy rule regression; Blend local consequent models using rule activation weights for each input; With rule outputs 4 and 8 and activations 0.25 and 0.75, the combined output is 7; Rule activations are not calibrated event probabilities. Check rule count, coverage and held-out performance.",
+    "الانحدار بقواعد Takagi–Sugeno–Kang؛ ادمج النماذج المحلية التابعة للقواعد باستخدام أوزان تفعيلها لكل مدخل؛ خرجان 4 و8 وتنشيطان 0.25 و0.75 يعطيان 7؛ تفعيل القاعدة ليس احتمال حدث معايرًا. افحص عدد القواعد والتغطية والأداء.",
+    "رگرسیون قواعد فازی Takagi–Sugeno–Kang؛ مدل‌های نتیجه محلی را با وزن فعال‌سازی قواعد ترکیب کنید؛ خروجی‌های 4 و8 با وزن‌های 0.25 و0.75 مقدار 7 می‌دهند؛ فعال‌سازی احتمال کالیبره نیست؛ تعداد قواعد و پوشش و کیفیت مستقل را بسنجید.",
+    "Нечёткая регрессия Takagi–Sugeno–Kang; Объединяйте локальные заключения правил весами их активации; Выходы 4 и 8 с активациями 0.25 и 0.75 дают 7; Активации не калиброванные вероятности событий. Проверяйте число правил и качество вне обучения."
+  ],
+  [
+    "wls",
+    "WLSFuzzy",
+    "minβ Σw_i(y_i−x_iᵀβ)²",
+    "Weighted fuzzy least squares; Assign nonnegative observation weights with a declared meaning, then fit the response components; For an intercept-only example with y=4,10 and weights 3,1, the weighted mean is 5.5 versus unweighted 7; Weights may express precision or a sampling design; they are not interchangeable. Compare weighted and unweighted fits.",
+    "المربعات الصغرى الضبابية الموزونة؛ حدد أوزانًا غير سالبة بمعنى موثق ثم لائم المكونات؛ في نموذج ثابت فقط للقيم 4 و10 والأوزان 3 و1 المتوسط الموزون 5.5 مقابل 7 دون وزن؛ أوزان الدقة وأوزان المعاينة ليست متبادلة. قارن الملاءمتين.",
+    "حداقل مربعات وزن‌دار فازی؛ وزن نامنفی با معنای مشخص تعیین و مؤلفه‌ها را برازش کنید؛ در مدل فقط عرض از مبدأ با y=4,10 و وزن 3,1 میانگین وزن‌دار 5.5 و بدون وزن 7 است؛ وزن دقت و نمونه‌گیری یکسان نیستند؛ دو برازش را مقایسه کنید.",
+    "Взвешенный нечёткий МНК; Задайте неотрицательные веса с ясным смыслом и оцените компоненты; В модели с константой для 4,10 и весов 3,1 среднее 5.5 вместо невзвешенного 7; Веса точности и выборки не взаимозаменяемы. Сравнивайте обе оценки."
+  ]
+]
