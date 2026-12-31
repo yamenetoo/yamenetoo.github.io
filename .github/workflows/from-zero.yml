@@ -1,0 +1,46 @@
+name: Build beginner-first Arabic tutorials
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build_from_zero.py'
+      - 'translations/academy/from-zero-ar-projects.json'
+      - 'translations/academy/from-zero-ar-chapters.json'
+      - '.github/workflows/from-zero.yml'
+permissions:
+  contents: write
+concurrency:
+  group: from-zero
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: npm install --prefix /tmp/mya-math --ignore-scripts --no-audit --no-fund katex@0.16.22
+      - name: Build explanatory lessons and verify LaTeX
+        env:
+          KATEX_MODULE: /tmp/mya-math/node_modules/katex
+        run: |
+          python scripts/build_from_zero.py
+          python scripts/typeset_math.py
+      - name: Stage validated site
+        run: |
+          git config user.name "academy-tutorials[bot]"
+          git config user.email "academy-tutorials[bot]@users.noreply.github.com"
+          git add ar/projects projects fa/projects ru/projects translations/academy/from-zero-report.json translations/academy/latex-render-report.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Expand Arabic tutorials with beginner-first explanations and solved calculations"
+          git push origin HEAD:refs/heads/from-zero/generated-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: beginner-tutorial-report
+          path: translations/academy/from-zero-report.json
