@@ -1,0 +1,343 @@
+[
+  [
+    "fuzzyregkit",
+    "[Lα,Uα]=[c−l(1−α),c+r(1−α)]",
+    [
+      "Fuzzy regression: predicting an imprecise measurement",
+      "A temperature reported as approximately 10 is not the same as an exact 10. Represent it by a centre c and nonnegative left and right spreads l,r. FuzzyArray stores nested membership cuts; the task is to learn all three components from predictors.",
+      "Select crisp or fuzzy predictors;Fit a reference such as DiamondLS and alternative families on identical development folds;Reconstruct valid nested cuts and evaluate centre error, containment, overlap and width on held-out data",
+      "For c=10,l=2,r=4, the support at α=0 is [8,14]. At α=0.5 subtract 1 and add 2 to obtain [9,12]; at α=1 both ends equal 10.",
+      "A membership grade is not a probability or confidence level. A model with a small centre RMSE can have poor support containment. The 30 Python families have separate model guides; the R companion has different APIs.",
+      "Find the 0.5 cut for c=12,l=3,r=1.",
+      "[10.5,12.5]."
+    ],
+    [
+      "رگرسیون فازی: پیش‌بینی یک اندازه‌گیری نادقیق",
+      "دمای «حدود ۱۰» با مقدار دقیق ۱۰ یکسان نیست. آن را با مرکز c و گستردگی‌های نامنفی چپ و راست l,r نمایش می‌دهیم. FuzzyArray برش‌های تودرتوی عضویت را نگه می‌دارد؛ هدف یادگیری هر سه مؤلفه از متغیرهای پیش‌بین است.",
+      "نوع پیش‌بین‌ها را تعیین کنید؛مدل پایه DiamondLS و مدل‌های رقیب را روی بخش‌بندی یکسان توسعه برازش دهید؛برش‌های معتبر را بازسازی و خطای مرکز، همپوشانی، دربرگیری و عرض را روی داده مستقل ارزیابی کنید",
+      "برای c=10,l=2,r=4، تکیه‌گاه در α=0 برابر [8,14] است. در α=0.5 یک واحد کم و دو واحد اضافه می‌شود: [9,12]. در α=1 هر دو کران ۱۰ هستند.",
+      "درجه عضویت احتمال یا سطح اطمینان نیست. خطای کوچک مرکز لزوماً دربرگیری خوب را تضمین نمی‌کند. ۳۰ خانواده Python راهنمای جداگانه دارند؛ رابط بسته R متفاوت است.",
+      "برش 0.5 را برای c=12,l=3,r=1 بیابید.",
+      "[10.5,12.5]."
+    ],
+    [
+      "Нечёткая регрессия: прогноз неточного измерения",
+      "Температура «около 10» отличается от точного значения 10. Её можно представить центром c и неотрицательными левым и правым разбросами l,r. FuzzyArray хранит вложенные срезы принадлежности; требуется прогнозировать все три компонента.",
+      "Выберите тип предикторов;Оцените DiamondLS и альтернативы на одинаковых обучающих разбиениях;Восстановите вложенные срезы и оцените ошибку центра, перекрытие, включение и ширину на отложенных данных",
+      "При c=10,l=2,r=4 носитель при α=0 равен [8,14]. При α=0.5 получаем [9,12], при α=1 — [10,10].",
+      "Степень принадлежности не является вероятностью или доверительным уровнем. Малая RMSE центра не гарантирует хорошего включения носителя. Для 30 семейств Python имеются отдельные руководства; интерфейс R отличается.",
+      "Найдите срез 0.5 для c=12,l=3,r=1.",
+      "[10.5,12.5]."
+    ]
+  ],
+  [
+    "fuzzysample",
+    "E[X]=a·scale; [Lα,Uα]=[c−l(1−α),c+r(1−α)]",
+    [
+      "Randomness versus imprecision",
+      "Randomness describes variation between units; fuzziness describes imprecision of an individual measurement. The matched generator targets a chosen characteristic's distribution, while epistemic generation represents imprecise measurements of latent draws.",
+      "Choose a probability law and the characteristic;Set membership shape, spreads and seed;Generate observations and validate the chosen characteristic separately from the endpoints",
+      "A Gamma law with shape 3 and scale 2 has mean 6. A triangular observation centred at 6 with spreads 0.6 has cut [5.7,6.3] at α=0.5.",
+      "Matching a centroid distribution does not establish the law of the endpoints. The documented examples use distinct matched and epistemic generators; keep the seed and uncertainty rule fixed when comparing.",
+      "Which is wider at α=0.5: c=5 with symmetric spread 1 or spread 2?",
+      "[4.5,5.5] versus [4,6]; the second is wider."
+    ],
+    [
+      "تفاوت تصادفی بودن و فازی بودن",
+      "تصادفی بودن تغییر بین واحدها و فازی بودن نادقتی یک مشاهده را توصیف می‌کند. مولد matched قانون یک مشخصه را هدف می‌گیرد و epistemic اندازه‌گیری نادقیق یک مقدار پنهان را نشان می‌دهد.",
+      "قانون و مشخصه هدف را انتخاب کنید؛شکل عضویت، گستردگی و بذر را تعیین کنید؛نمونه بسازید و مشخصه هدف را جدا از کران‌ها بررسی کنید",
+      "میانگین Gamma با شکل ۳ و مقیاس ۲ برابر ۶ است. مشاهده مثلثی با مرکز ۶ و گستردگی 0.6 در α=0.5 برش [5.7,6.3] دارد.",
+      "تطابق قانون مرکز، قانون کران‌ها را اثبات نمی‌کند. مثال‌های matched و epistemic اهداف متفاوت دارند؛ بذر و قاعده نادقتی را ثابت نگه دارید.",
+      "در α=0.5 کدام پهن‌تر است: مرکز ۵ با گستردگی ۱ یا ۲؟",
+      "[4.5,5.5] در برابر [4,6]؛ دومی پهن‌تر است."
+    ],
+    [
+      "Случайность и нечёткость",
+      "Случайность описывает разброс между единицами, нечёткость — неточность отдельного измерения. Генератор matched задаёт закон выбранной характеристики, а epistemic моделирует неточное наблюдение скрытой величины.",
+      "Выберите закон и целевую характеристику;Задайте функцию принадлежности, разброс и seed;Сгенерируйте выборку и проверьте закон характеристики отдельно от границ",
+      "Для Gamma с формой 3 и масштабом 2 среднее равно 6. Треугольное наблюдение с центром 6 и разбросами 0.6 при α=0.5 даёт [5.7,6.3].",
+      "Совпадение закона центроидов не означает совпадения закона границ. Генераторы matched и epistemic отвечают на разные вопросы; фиксируйте seed и правило неточности.",
+      "Какой срез шире при α=0.5: центр 5 и разброс 1 или 2?",
+      "[4.5,5.5] и [4,6]; второй шире."
+    ]
+  ],
+  [
+    "xgamma",
+    "S(t)=1−F(t); P(T>3 | T>2)=S(3)/S(2)",
+    [
+      "Distribution fitting for lifetime and bounded data",
+      "The Xgamma catalogue provides continuous and count models with density, distribution, quantile, simulation and fitting interfaces. Choose a model by the observation domain and scientific quantity, not merely the family name.",
+      "Inspect support and verification status;Fit candidates using the same observation and censoring rules;Compare likelihood, AIC, goodness of fit, survival and tail quantiles",
+      "If S(2)=0.80 and S(3)=0.60, survival beyond 3 conditional on survival beyond 2 is 0.60/0.80=0.75.",
+      "The bounded xgamma_unit example is not a model for every positive lifetime. Tail accuracy and censoring matter; the catalogue contains variants at different verification stages.",
+      "If F(5)=0.70, find S(5).",
+      "0.30."
+    ],
+    [
+      "برازش توزیع برای داده‌های عمر و محدود",
+      "فهرست Xgamma مدل‌های پیوسته و شمارشی با توابع چگالی، توزیع، چندک، شبیه‌سازی و برازش ارائه می‌دهد. مدل را بر اساس دامنه داده و هدف علمی انتخاب کنید.",
+      "تکیه‌گاه و وضعیت اعتبارسنجی را بررسی کنید؛مدل‌ها را با قواعد مشاهده و سانسور یکسان برازش دهید؛درستنمایی، AIC، نیکویی برازش و دُم را مقایسه کنید",
+      "اگر S(2)=0.80 و S(3)=0.60 باشد، احتمال بقا تا پس از ۳ به شرط بقا تا پس از ۲ برابر 0.75 است.",
+      "مثال xgamma_unit برای داده محدود است، نه هر عمر مثبت. دُم و سانسور مهم‌اند؛ وضعیت اعتبارسنجی هر گونه را جدا بررسی کنید.",
+      "اگر F(5)=0.70، S(5) چیست؟",
+      "0.30."
+    ],
+    [
+      "Подбор распределения для времени жизни и ограниченных данных",
+      "Каталог Xgamma содержит непрерывные и счётные модели с функциями плотности, распределения, квантилей, симуляции и оценки. Выбирайте по области данных и научной цели.",
+      "Проверьте носитель и статус проверки;Оцените кандидатов при одинаковом механизме наблюдения и цензурирования;Сравните правдоподобие, AIC, согласие и хвостовые квантили",
+      "Если S(2)=0.80 и S(3)=0.60, условная вероятность дожить до 3 при выживании до 2 равна 0.75.",
+      "Пример xgamma_unit относится к ограниченным данным, а не любому положительному времени жизни. Проверяйте хвосты и статус конкретного распределения.",
+      "При F(5)=0.70 найдите S(5).",
+      "0.30."
+    ]
+  ],
+  [
+    "deepstatguard",
+    "p̂=k/n; δ=α/(2m); U=Beta⁻¹(1−δ;k+1,n−k)",
+    [
+      "Statistical evidence for machine-learning decisions",
+      "DeepStatGuard audits an existing frozen model rather than training it. A 97% accuracy estimate on 100 observations and on 10,000 observations has different uncertainty. Statistical evidence requires independent evaluation units, a prespecified endpoint and a justified decision rule.",
+      "Use ResearchAdvisor on development data and freeze the model;Use Auditor to inspect performance, overlap, calibration and paired comparisons on independent evaluation data;For fixed binary risk use risk_envelope, and for ongoing bounded risk use the documented AnytimeMonitor or ChangeMonitor assumptions",
+      "Three errors in 100 independent untouched test observations give 3% observed risk and an exact two-sided 95% interval [0.62%,8.52%]. At a prespecified 5% tolerance the decision is inconclusive. For 300 errors in 10,000, the same 3% estimate gives [2.67%,3.35%], within the limit under the design.",
+      "For m prespecified endpoints the Bonferroni tail probability is α/(2m). Declare within_limit only if U≤τ, above_limit if L>τ, inconclusive otherwise, and not_assessed if inference is unjustified. Repeated fixed intervals do not provide stream-level error control. E-processes require their conditional assumptions. Neural geometry (NTK, score outer products and Hessian spectra) is diagnostic, not a safety certificate.",
+      "Can 97% accuracy alone certify error below 5%?",
+      "No. The risk bound, sampling unit, assumptions, evaluation independence and tolerance determine the decision."
+    ],
+    [
+      "شواهد آماری برای تصمیم‌های یادگیری ماشین",
+      "DeepStatGuard مدل آموزش‌دیده و ثابت را ممیزی می‌کند، نه اینکه شبکه را آموزش دهد. دقت ۹۷٪ روی ۱۰۰ مشاهده و ۱۰٬۰۰۰ مشاهده عدم قطعیت یکسانی ندارد. استنباط به واحدهای مستقل، شاخص از پیش تعیین‌شده و قاعده تصمیم موجه نیاز دارد.",
+      "با ResearchAdvisor طرح توسعه را بررسی و مدل را تثبیت کنید؛با Auditor عملکرد، همپوشانی داده، کالیبراسیون و مقایسه زوجی را روی داده ارزیابی مستقل بررسی کنید؛برای ریسک دودویی ثابت risk_envelope و برای پایش ریسک کراندار AnytimeMonitor یا ChangeMonitor را تحت فرض‌های مستند به کار ببرید",
+      "سه خطا در ۱۰۰ مشاهده مستقل آزمون دست‌نخورده، ریسک ۳٪ و بازه دقیق دوطرفه ۹۵٪ [0.62%,8.52%] می‌دهد. نسبت به حد ۵٪ نتیجه نامعین است. با ۳۰۰ خطا در ۱۰٬۰۰۰ مشاهده، برآورد همچنان ۳٪ اما بازه [2.67%,3.35%] و تحت فرض‌ها در حد مجاز است.",
+      "برای m شاخص ثابت، احتمال هر دُم α/(2m) است. اگر U≤τ نتیجه within_limit، اگر L>τ نتیجه above_limit و در غیر این صورت inconclusive است؛ فرض ناموجه به not_assessed می‌انجامد. بازه ثابت تکرارشونده کنترل خطای جریان نیست. فرایندهای e نیازمند فرض‌های شرطی‌اند. NTK، حاصل‌ضرب خارجی امتیاز و طیف هسین تشخیصی‌اند، نه گواهی ایمنی.",
+      "آیا دقت ۹۷٪ به‌تنهایی ریسک کمتر از ۵٪ را ثابت می‌کند؟",
+      "خیر؛ کران ریسک، واحد نمونه‌گیری، فرض‌ها، استقلال ارزیابی و حد از پیش تعیین‌شده ضروری‌اند."
+    ],
+    [
+      "Статистические свидетельства для решений машинного обучения",
+      "DeepStatGuard проверяет уже обученную фиксированную модель, а не обучает сеть. Точность 97% на 100 и на 10 000 наблюдениях имеет разную неопределённость. Вывод требует независимых единиц оценки, заранее заданного показателя и обоснованного правила решения.",
+      "Спланируйте разработку с ResearchAdvisor и зафиксируйте модель;С помощью Auditor проверьте показатели, пересечение данных, калибровку и парные сравнения на независимой выборке;Для фиксированного бинарного риска используйте risk_envelope, для потока — AnytimeMonitor или ChangeMonitor при документированных предположениях",
+      "Три ошибки из 100 независимых нетронутых наблюдений дают риск 3% и точный двусторонний 95% интервал [0.62%,8.52%]. При лимите 5% вывод неопределённый. При 300 ошибках из 10 000 оценка та же, но интервал [2.67%,3.35%], то есть в пределах лимита при выполнении предположений.",
+      "Для m заранее заданных показателей вероятность хвоста α/(2m). within_limit при U≤τ, above_limit при L>τ, иначе inconclusive; при необоснованном выводе — not_assessed. Повторные фиксированные интервалы не контролируют ошибки потока. E-процессы требуют условных предположений. NTK, внешние произведения score и спектры гессиана — диагностика, а не сертификат безопасности.",
+      "Доказывает ли точность 97% риск ниже 5%?",
+      "Нет. Нужны граница риска, единица выборки, предположения, независимая оценка и заранее заданный порог."
+    ]
+  ],
+  [
+    "sbmmod",
+    "speedup ≤ W/S",
+    [
+      "Discovering C++ modules with dependency graphs",
+      "A shared header can attract many edges without identifying a coherent module. A directed degree-corrected stochastic block model separates degree from connection pattern; cycles are condensed into a DAG.",
+      "Extract components and directed edges with reproducible parser settings;Fit and compare block partitions and shared components;Construct the module DAG and validate CMake builds and behaviour",
+      "Tasks of 4 and 6 ms form a chain; an independent task takes 5 ms. Total work W=15 ms, span S=10 ms, ideal speedup at most 1.5.",
+      "The bound assumes ideal parallel scheduling; communication, build and runtime correctness need separate tests. Read analysis.json and plan.json rather than treating clusters as an automatic architectural guarantee.",
+      "If W=40 and S=20, what is the ideal bound?",
+      "2×."
+    ],
+    [
+      "کشف ماژول‌های C++ با گراف وابستگی",
+      "یک سرآیند مشترک می‌تواند یال‌های زیادی داشته باشد بدون آنکه یک ماژول منسجم تشکیل دهد. مدل بلوکی تصادفی جهت‌دار با تصحیح درجه، الگوی اتصال را از درجه جدا می‌کند و چرخه‌ها در DAG ادغام می‌شوند.",
+      "مؤلفه‌ها و یال‌های جهت‌دار را استخراج کنید؛تقسیم‌بندی‌های بلوکی و مؤلفه‌های مشترک را مقایسه کنید؛گراف ماژول و صحت ساخت CMake را بررسی کنید",
+      "کارهای ۴ و ۶ میلی‌ثانیه زنجیره‌اند و کار مستقل ۵ میلی‌ثانیه است. کار کل ۱۵ و مسیر بحرانی ۱۰ است؛ حد ایده‌آل 1.5 برابر.",
+      "حد نظری هزینه ارتباط را در نظر نمی‌گیرد. analysis.json و plan.json را بخوانید و صحت ساخت و رفتار را جدا آزمایش کنید.",
+      "اگر W=40 و S=20 باشد؟",
+      "2 برابر."
+    ],
+    [
+      "Поиск модулей C++ по графу зависимостей",
+      "Общий заголовок может иметь много связей, не образуя самостоятельный модуль. Направленная блочная модель с поправкой на степень разделяет паттерн связей и степень узла; циклы сворачиваются в DAG.",
+      "Извлеките компоненты и направленные рёбра;Сравните блочные разбиения и общие компоненты;Постройте DAG модулей и проверьте сборку CMake и поведение",
+      "Работы 4 и 6 мс образуют цепочку, независимая работа занимает 5 мс. W=15 мс, S=10 мс; идеальное ускорение не выше 1.5.",
+      "Граница не учитывает коммуникации. Анализируйте analysis.json и plan.json; отдельно проверяйте сборку и функциональную корректность.",
+      "При W=40 и S=20?",
+      "2×."
+    ]
+  ],
+  [
+    "cppdep",
+    "Tserial=Σtᵢ; Tcritical=max(path cost)",
+    [
+      "Dependency-based runtime modelling",
+      "cppdep builds class dependencies, models typical execution through Markov transitions, estimates class costs and searches partitions. Its target is program runtime, distinct from compilation time.",
+      "Extract graph and verify representative edges;Estimate class execution costs and transition paths;Compare partition candidates with measured runtime under identical inputs",
+      "A=4 ms must precede B=6 ms; C=5 ms is independent. Serial time is 15 ms, ideal critical path 10 ms, so ideal saving is 5 ms.",
+      "Source-based timing is not a proved worst-case execution-time bound. Use measured costs where possible and include communication and synchronization.",
+      "If communication adds 3 ms to the critical path?",
+      "13 ms; saving falls to 2 ms."
+    ],
+    [
+      "مدل‌سازی زمان اجرا با وابستگی‌ها",
+      "cppdep گراف کلاس‌ها، انتقال‌های مارکوف، هزینه تخمینی کلاس‌ها و تقسیم‌بندی را بررسی می‌کند. هدف زمان اجرای برنامه است، نه زمان کامپایل.",
+      "گراف و معنای یال‌ها را بررسی کنید؛هزینه و مسیرهای انتقال را برآورد کنید؛تقسیم‌بندی‌ها را با زمان واقعی روی ورودی یکسان مقایسه کنید",
+      "A=4 قبل از B=6 اجرا می‌شود و C=5 مستقل است. زمان ترتیبی ۱۵ و مسیر بحرانی ایده‌آل ۱۰ میلی‌ثانیه است؛ صرفه‌جویی ۵.",
+      "تخمین از کد، کران اثبات‌شده بدترین زمان نیست. هزینه اندازه‌گیری‌شده و سربار ارتباط را در نظر بگیرید.",
+      "اگر ۳ میلی‌ثانیه ارتباط افزوده شود؟",
+      "۱۳ میلی‌ثانیه؛ صرفه‌جویی ۲."
+    ],
+    [
+      "Моделирование времени исполнения по зависимостям",
+      "cppdep строит зависимости классов, моделирует типичные переходы Маркова, оценивает стоимость и ищет разбиение. Цель — время выполнения, а не компиляции.",
+      "Извлеките граф и проверьте смысл рёбер;Оцените затраты классов и пути переходов;Сравните разбиения с измеренным временем на одинаковых входах",
+      "A=4 мс предшествует B=6 мс, C=5 мс независима. Последовательно 15 мс, идеальный критический путь 10 мс; экономия 5 мс.",
+      "Оценка по исходникам не является доказанной границей худшего времени. Учитывайте реальные измерения и синхронизацию.",
+      "Если коммуникации добавят 3 мс?",
+      "13 мс; экономия 2 мс."
+    ]
+  ],
+  [
+    "nuclear-mass-peel-cqr",
+    "C(x)=[q_low(x)−s,q_high(x)+s]",
+    [
+      "Calibrated prediction intervals under nuclear extrapolation",
+      "An accurate average binding-energy estimate does not guarantee a useful interval for a nucleus first measured in a later AME release. Peel-CQR studies conformalized conditional quantiles under chronological extrapolation.",
+      "Train on an earlier AME release;Use a separate calibration release to estimate the adjustment and distance effects;Assess coverage and width on later newly measured nuclei by distance and time",
+      "An illustrative interval [10,14] and adjustment s=0.8 give [9.2,14.8]; a hypothetical observed value 14.5 is covered.",
+      "These numbers are not nuclear mass measurements. Temporal shift can invalidate exchangeability; historical coverage is not a universal guarantee. Use the AME provenance and notebooks in the repository.",
+      "Is 14.5 covered when s=0.4?",
+      "No, the interval is [9.6,14.4]."
+    ],
+    [
+      "بازه پیش‌بینی کالیبره برای برون‌یابی هسته‌ای",
+      "خطای متوسط کم در پیش‌بینی انرژی بستگی، پوشش مناسب هسته‌ای را که در نسخه بعدی AME اندازه‌گیری می‌شود تضمین نمی‌کند. Peel-CQR چندک‌های شرطی همدیس را در ارزیابی زمانی بررسی می‌کند.",
+      "روی نسخه قدیمی AME آموزش دهید؛نسخه کالیبراسیون جداگانه برای اصلاح و اثر فاصله به کار برید؛پوشش و عرض را روی هسته‌های تازه اندازه‌گیری‌شده بر حسب فاصله و زمان بسنجید",
+      "بازه آموزشی [10,14] با اصلاح 0.8 به [9.2,14.8] تبدیل می‌شود؛ مقدار فرضی 14.5 در آن قرار دارد.",
+      "این اعداد اندازه‌گیری واقعی هسته نیستند. تغییر توزیع زمانی ممکن است تبادل‌پذیری را نقض کند؛ پوشش تاریخی تضمین عمومی نیست. منشأ داده AME و دفترچه‌ها را بررسی کنید.",
+      "آیا با s=0.4 مقدار 14.5 پوشش دارد؟",
+      "خیر؛ بازه [9.6,14.4] است."
+    ],
+    [
+      "Калиброванные интервалы при экстраполяции ядерных данных",
+      "Малая средняя ошибка энергии связи не гарантирует покрытия ядра, впервые измеренного в более позднем выпуске AME. Peel-CQR изучает конформные условные квантили при временной экстраполяции.",
+      "Обучите модель на раннем выпуске AME;Отдельно откалибруйте поправку и эффект расстояния;Оцените покрытие и ширину на новых ядрах по времени и расстоянию",
+      "Учебный интервал [10,14] с поправкой 0.8 становится [9.2,14.8]; гипотетическое значение 14.5 покрывается.",
+      "Это не реальные измерения масс. Временной сдвиг может нарушать обменность; историческое покрытие не универсальная гарантия. Используйте данные AME и ноутбуки.",
+      "Покрывает ли интервал 14.5 при s=0.4?",
+      "Нет, [9.6,14.4]."
+    ]
+  ],
+  [
+    "fst-architecture-selection",
+    "Reject H_j only if p_j≤α and every preceding test rejects",
+    [
+      "Fixed-sequence architecture selection",
+      "Repeated growth or pruning choices can turn noise into apparently significant architecture changes. Fixed-sequence testing controls family-wise error under valid individual tests and a prespecified order.",
+      "Fix candidate order, hypotheses and margin before evaluation;Test the first reached hypothesis and continue only upon rejection;Record the stopping point and use untouched data for final predictive evaluation",
+      "At α=0.05, p-values 0.01, 0.08, 0.02 lead to rejection of the first, then stopping. The third hypothesis is not tested by this rule.",
+      "Do not reorder hypotheses after seeing outcomes. The repository simulations and trained-network experiments are distinct; read the loss and margin definitions.",
+      "How many rejections for 0.03,0.04,0.09?",
+      "Two, then stop."
+    ],
+    [
+      "انتخاب معماری با آزمون دنباله ثابت",
+      "تصمیم‌های مکرر رشد و هرس ممکن است نویز را معنادار نشان دهند. آزمون دنباله ثابت با ترتیب از پیش تعیین‌شده و آزمون‌های معتبر خطای خانوادگی را کنترل می‌کند.",
+      "ترتیب نامزدها، فرض‌ها و حاشیه را پیش از ارزیابی تعیین کنید؛آزمون را فقط پس از رد ادامه دهید؛نقطه توقف را ثبت و ارزیابی نهایی را مستقل انجام دهید",
+      "در α=0.05، مقادیر p برابر 0.01، 0.08، 0.02 به رد اول و توقف در دوم می‌انجامند. سوم در این روش آزمون نشده است.",
+      "پس از مشاهده نتایج ترتیب را تغییر ندهید. شبیه‌سازی و آزمایش شبکه آموزش‌دیده متمایزند؛ تعریف زیان و حاشیه را بخوانید.",
+      "برای 0.03،0.04،0.09 چند رد؟",
+      "دو رد، سپس توقف."
+    ],
+    [
+      "Выбор архитектуры фиксированной последовательностью тестов",
+      "Многократные решения о росте или обрезке могут принять шум за полезный сигнал. Фиксированная последовательность контролирует семейную ошибку при валидных тестах и заранее заданном порядке.",
+      "Задайте порядок, гипотезы и допуск заранее;Продолжайте только после отклонения текущей гипотезы;Запишите остановку и оцените прогноз на нетронутых данных",
+      "При α=0.05 значения p 0.01, 0.08, 0.02 приводят к отклонению первой и остановке на второй. Третья не проверена этим правилом.",
+      "Не меняйте порядок после просмотра результатов. Симуляции и обученные сети — разные эксперименты; читайте определения потерь и допуска.",
+      "Сколько отклонений для 0.03,0.04,0.09?",
+      "Два, затем остановка."
+    ]
+  ],
+  [
+    "sup-score-growth",
+    "T_obs=max_j T_j",
+    [
+      "Supremum score testing for network growth",
+      "Searching many directions for a new hidden unit increases the largest score even under no additional signal. The multiplier bootstrap calibrates the maximum over the same search space.",
+      "Fit the current K-unit model and define candidate directions;Compute the largest score and recompute the maximum in each multiplier replicate;Compare with the bootstrap reference, log decisions and evaluate on independent data",
+      "Candidate scores 1.1, 2.8 and 1.9 give T=2.8. A hypothetical critical value 3.1 means insufficient evidence for growth at this step.",
+      "Failure to reject does not prove absence of signal. The documented grow and sup_score_test functions address paths and individual steps; preserve the candidate set, seed and bootstrap budget.",
+      "What if T=3.4 and critical value 3.1?",
+      "Reject at this step, subject to the calibration assumptions."
+    ],
+    [
+      "آزمون بیشینه امتیاز برای رشد شبکه",
+      "جست‌وجوی جهت‌های فراوان برای نورون جدید حتی بدون سیگنال، بیشینه امتیاز را بالا می‌برد. بوت‌استرپ ضریبی بیشینه را روی همان فضای جست‌وجو کالیبره می‌کند.",
+      "شبکه فعلی K واحد و جهت‌ها را تعیین کنید؛بیشینه امتیاز را در داده و هر تکرار بوت‌استرپ محاسبه کنید؛با مرجع مقایسه و تصمیم‌ها را ثبت کنید، سپس ارزیابی مستقل",
+      "امتیازهای 1.1، 2.8، 1.9 بیشینه 2.8 دارند. با مقدار بحرانی فرضی 3.1 شواهد کافی برای رشد وجود ندارد.",
+      "عدم رد، نبود سیگنال را ثابت نمی‌کند. grow و sup_score_test مسیر رشد و گام منفرد را بررسی می‌کنند؛ مجموعه جهت‌ها، بذر و تعداد تکرارها را ثبت کنید.",
+      "اگر T=3.4 و حد 3.1 باشد؟",
+      "در این گام تحت فرض‌های کالیبراسیون رد می‌شود."
+    ],
+    [
+      "Тест максимального score для роста сети",
+      "Поиск многих направлений для нового нейрона увеличивает максимальный score даже при отсутствии сигнала. Множительный бутстрэп калибрует максимум по тому же множеству направлений.",
+      "Оцените текущую сеть из K единиц и задайте направления;Вычислите максимум в данных и каждой бутстрэп-реплике;Сравните с эталоном, запишите решения и проверьте прогноз отдельно",
+      "Scores 1.1, 2.8 и 1.9 дают максимум 2.8. При условном критическом значении 3.1 оснований для роста недостаточно.",
+      "Неотклонение не доказывает отсутствие сигнала. grow и sup_score_test описывают путь и один шаг; фиксируйте направления, seed и число реплик.",
+      "При T=3.4 и пороге 3.1?",
+      "Отклонение на данном шаге при выполнении предположений."
+    ]
+  ],
+  [
+    "neural-distribution-transformation",
+    "T(x)=G⁻¹(F(x))",
+    [
+      "Monotone neural transport by quantile matching",
+      "Quantile coupling sends a source percentile to the same target percentile. The monotone spline network enforces nonnegative slopes, rather than relying on a penalty for monotonicity.",
+      "Choose a common probability grid and fitting range;Fit the spline network to paired source and target quantiles;Check monotonicity and maximum error, separating tails from the interior",
+      "For normal to lognormal, T(x)=exp(x). The source median 0 maps to 1; x=1 maps to approximately 2.718.",
+      "Structural monotonicity does not imply accurate tail extrapolation. The documented task and sup_error evaluate known analytic transports; report the chosen range.",
+      "What is T(−1)?",
+      "Approximately 0.368."
+    ],
+    [
+      "انتقال یکنواخت توزیع‌ها با تطبیق چندک",
+      "اتصال چندکی هر صدک مبدأ را به صدک متناظر مقصد می‌برد. شبکه اسپلاین یکنواخت شیب نامنفی دارد؛ یکنوایی ساختاری است نه صرفاً جریمه.",
+      "شبکه احتمالات و دامنه برازش را تعیین کنید؛شبکه را روی جفت چندک‌ها برازش دهید؛یکنوایی و بیشینه خطا را جدا در مرکز و دُم بررسی کنید",
+      "در انتقال نرمال به لگ‌نرمال T(x)=exp(x) است؛ میانه ۰ به ۱ و x=1 به حدود 2.718 می‌رود.",
+      "یکنوایی دقت برون‌یابی دُم را تضمین نمی‌کند. مثال‌های مستند انتقال تحلیلی دارند؛ دامنه ارزیابی را گزارش کنید.",
+      "T(−1) چیست؟",
+      "حدود 0.368."
+    ],
+    [
+      "Монотонный нейронный перенос по квантилям",
+      "Квантильное сопряжение переносит процентиль источника в соответствующий процентиль цели. Монотонная сплайн-сеть задаёт неотрицательные наклоны структурно, а не штрафом.",
+      "Задайте сетку вероятностей и диапазон;Оцените сплайн по парам квантилей;Проверьте монотонность и максимальную ошибку отдельно в центре и хвостах",
+      "Для нормального и логнормального законов T(x)=exp(x). Медиана 0 переходит в 1, x=1 — примерно в 2.718.",
+      "Монотонность не гарантирует точность экстраполяции хвостов. Документированные примеры используют известные аналитические переносы; указывайте диапазон.",
+      "Чему равно T(−1)?",
+      "Около 0.368."
+    ]
+  ],
+  [
+    "github-colab-runner",
+    "N=jobs × replicates per job (disjoint jobs)",
+    [
+      "Reproducible execution across authorized compute environments",
+      "An experiment is reproducible only when the revision, dependencies, seeds, inputs and output manifest are identifiable. GitHub-Colab-Runner organizes execution and evidence, subject to authorized account access and runtime limits.",
+      "Pin the repository revision, entry point and dependency file;Run a small authorized smoke experiment and validate the output manifest;Scale only within permitted resources and merge distinct replicate IDs",
+      "Five disjoint jobs of 200 replicates give 1,000 replicates only when all five finish and their IDs are unique.",
+      "Local controller tests do not prove cloud authentication or GPU provisioning. Keep credentials and private data out of public logs; verify actual completion and respect service limits.",
+      "Four of five jobs finish. How many replicates are available?",
+      "800; disclose the missing job."
+    ],
+    [
+      "اجرای بازتولیدپذیر در محیط‌های مجاز",
+      "آزمایش زمانی بازتولیدپذیر است که نسخه کد، وابستگی، بذر، ورودی و فهرست خروجی مشخص باشد. ابزار اجرای Colab را در چارچوب دسترسی مجاز و محدودیت‌های محیط سامان می‌دهد.",
+      "نسخه مخزن، نقطه ورود و وابستگی را تثبیت کنید؛آزمایش کوچک مجاز اجرا و خروجی را بررسی کنید؛در منابع مجاز گسترش دهید و شناسه‌های تکرار متمایز را ادغام کنید",
+      "پنج کار مجزا با ۲۰۰ تکرار فقط در صورت تکمیل همه و یکتایی شناسه‌ها ۱۰۰۰ تکرار می‌دهد.",
+      "آزمون محلی، احراز هویت ابری یا تخصیص GPU را ثابت نمی‌کند. اسرار و داده خصوصی را در گزارش عمومی نگذارید؛ تکمیل واقعی و حدود سرویس را رعایت کنید.",
+      "اگر چهار کار از پنج تکمیل شود؟",
+      "۸۰۰ تکرار؛ کار ناقص را گزارش کنید."
+    ],
+    [
+      "Воспроизводимый запуск в разрешённых вычислительных средах",
+      "Для воспроизводимости нужны ревизия, зависимости, seed, входы и манифест результатов. Инструмент организует выполнение Colab в рамках разрешённого доступа и лимитов среды.",
+      "Зафиксируйте ревизию, точку входа и зависимости;Выполните малый разрешённый тест и проверьте результаты;Масштабируйте в допустимых пределах и объединяйте уникальные реплики",
+      "Пять непересекающихся заданий по 200 реплик дают 1000 только при завершении всех заданий и уникальных ID.",
+      "Локальные тесты не доказывают облачную авторизацию или выделение GPU. Не публикуйте секреты и частные данные; проверяйте завершение и соблюдайте лимиты.",
+      "Завершены четыре из пяти заданий. Сколько реплик?",
+      "800; сообщите о пропуске."
+    ]
+  ]
+]
