@@ -2,10 +2,10 @@
 from math import sqrt, exp, log, ceil, floor, acos, atan2, pi
 
 def calculate(generators, sizes, reps, success):
-    if not (success<=reps): raise ValueError('Invalid input combination')
+    if not (reps > 0 and 0 <= success <= reps): raise ValueError('Invalid simulation counts')
     total = generators*sizes*reps
     recovery = success/reps
-    mcse = sqrt(recovery*(1-recovery)/reps) if success<=reps else 0
+    mcse = sqrt(recovery*(1-recovery)/reps)
     return {'total': total, 'recovery': recovery, 'mcse': mcse}
 
 if __name__ == '__main__':
