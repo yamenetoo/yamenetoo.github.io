@@ -199,12 +199,17 @@ def road(slug,technical=False):
 def intro(slug,c,d,technical=False):
     return box("zero-intuition","ابدأ هنا: ما المشكلة؟",road(slug,technical)+heading(3,"مثال من الحياة أو من البحث")+para(c["problem"])+heading(3,"المفهوم قبل المعادلة")+para(c["concept"])+ ("" if technical else '<div class="academy-buttons">'+button("/ar/projects/"+slug+"/method/#zero-method","افهم الرياضيات خطوة بخطوة")+button("/ar/projects/"+slug+"/example/#zero-worked","انتقل إلى المثال المحلول")+'</div>'))
 def method(slug,c,d):
-    b=heading(3,"ماذا تعني الرموز؟")+para("هذه الرموز والقيم تخص المثال العددي في هذا الدرس. معلمات النموذج الكامل موجودة في التوثيق الأصلي.")+symbol_table(slug,d,c)+heading(3,"كيف ننتقل من المشكلة إلى الحل؟")+para(c["method"])+theory(slug)
-    b+=heading(3,"ما الذي يجب أن ننتبه إليه؟")+para(c["interpret"])
+    b=heading(3,"ماذا تعني الرموز؟")+para("هذه الرموز والقيم تخص المثال العددي في هذا الدرس. معلمات النموذج الكامل موجودة في التوثيق الأصلي.")+symbol_table(slug,d,c)+heading(3,"كيف ننتقل من المشكلة إلى الحل؟")
+    if "/" in slug:
+        b+='<ol class="zero-method-steps">'+''.join("<li>"+E(label(slug,n))+" — "+mathspan(ident(n,slug)+"="+tex(expr,slug),True)+"</li>" for n,expr in d["steps"])+"</ol>"
+    else:
+        b+=para(c["method"])
+    b+=theory(slug)
+    if "/" not in slug:b+=heading(3,"ما الذي يجب أن ننتبه إليه؟")+para(c["interpret"])
     if "/" not in slug:b+='<p>'+button("/ar/projects/"+slug+"/example/#zero-worked","الآن نطبق الحساب بالأرقام")+'</p>'
     return box("zero-method","فهم النموذج والرياضيات",b)
 def worked(slug,c,d,fn,v,out,technical=False):
-    b=heading(3,"المعطيات قبل الحل")+para(c["problem"])+symbol_table(slug,d,c)+heading(3,"الحل: عوّض رقمًا بعد رقم")+para("نستخدم في كل خطوة ناتج الخطوة السابقة. الأرقام تعليمية وليست نتائج جديدة من تنفيذ الحزمة البحثية.")+steps_html(slug,d,v,out)+heading(3,"كيف نفسّر هذه الأرقام؟")+para(c["interpret"])+heading(3,"تجربة ثانية: ماذا لو غيّرنا مدخلًا واحدًا؟")+comparison(slug,d,fn,v,out,c)+heading(3,"جرّب بنفسك")+para(c["experiment"])+'<p>'+button("#tutorial-lab","افتح المختبر وغيّر المدخلات")+'</p>'
+    b=(para("سنستخدم القيم الابتدائية الموضحة في جدول الرموز أعلاه.") if technical else heading(3,"المعطيات قبل الحل")+para(c["problem"])+symbol_table(slug,d,c))+heading(3,"الحل: عوّض رقمًا بعد رقم")+para("نستخدم في كل خطوة ناتج الخطوة السابقة. الأرقام تعليمية وليست نتائج جديدة من تنفيذ الحزمة البحثية.")+steps_html(slug,d,v,out)+heading(3,"كيف نفسّر هذه الأرقام؟")+para(c["interpret"])+heading(3,"تجربة ثانية: ماذا لو غيّرنا مدخلًا واحدًا؟")+comparison(slug,d,fn,v,out,c)+heading(3,"جرّب بنفسك")+para(c["experiment"])+'<p>'+button("#tutorial-lab","افتح المختبر وغيّر المدخلات")+'</p>'
     return box("zero-worked","مثال عددي محلول من البداية إلى النهاية",b)
 def read(path):return BeautifulSoup(path.read_text(encoding="utf-8"),"html.parser")
 def inject(path,markup):
@@ -213,12 +218,13 @@ def inject(path,markup):
     main=s.main
     anchor=main.select_one("#academy-navigation")
     new=BeautifulSoup(markup,"html.parser")
+    word_count=len(re.findall(r"\S+",new.get_text(" ",strip=True)))
     if anchor:anchor.insert_after(new)
     else:main.insert(0,new)
     if not s.select_one('link[href="/assets/from-zero.css"]'):
         s.head.append(s.new_tag("link",rel="stylesheet",href="/assets/from-zero.css"))
     path.write_text(str(s),encoding="utf-8")
-    return len(re.findall(r"\S+",new.get_text(" ",strip=True)))
+    return word_count
 counts=collections.Counter()
 for slug,d in labs.items():
     c=content[slug]
