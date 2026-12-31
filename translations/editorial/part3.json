@@ -1,0 +1,343 @@
+[
+  [
+    "bayesian-estimation-for-topp-leone-distribution",
+    "π(θ|x) ∝ L(θ;x)π(θ); δ*=argmin E[loss(θ,δ)|x]",
+    [
+      "Bayesian estimation and loss functions",
+      "The posterior combines a prior and the likelihood. An estimator minimizes posterior expected loss, so different losses can produce different decisions even from the same posterior. This study compares four priors and four losses for Topp–Leone.",
+      "Write the likelihood and prior and verify posterior integrability;Choose one of the documented losses and evaluate its posterior expectation;Compare the sixteen decision rules while holding the data fixed",
+      "As a separate teaching example, a posterior places weights 0.25 and 0.75 on 2 and 4. Under squared error its mean is 0.25×2+0.75×4=3.5.",
+      "The teaching example is not a fitted Topp–Leone result. Verify existence of all expectations required by the actual losses and disclose sensitivity to hyperparameters.",
+      "What if the posterior weights are equal?",
+      "The squared-error Bayes estimate is 3."
+    ],
+    [
+      "برآورد بیزی و توابع زیان",
+      "توزیع پسین از پیشین و درستنمایی حاصل می‌شود. برآوردگر زیان مورد انتظار پسین را کمینه می‌کند؛ زیان‌های متفاوت می‌توانند تصمیم‌های متفاوت دهند. مطالعه چهار پیشین و چهار زیان Topp–Leone را مقایسه می‌کند.",
+      "درستنمایی و پیشین و انتگرال‌پذیری پسین را بررسی کنید؛یکی از زیان‌های مستند و امید پسین آن را محاسبه کنید؛۱۶ قاعده تصمیم را با داده ثابت مقایسه کنید",
+      "مثال آموزشی مستقل: وزن‌های 0.25 و0.75 روی ۲ و۴. در زیان مربعی میانگین پسین 3.5 است.",
+      "مثال، نتیجه برازش Topp–Leone نیست. وجود امیدهای موردنیاز زیان و حساسیت به ابرپارامتر را بررسی کنید.",
+      "اگر وزن‌ها برابر باشند؟",
+      "برآورد بیزی زیان مربعی ۳ است."
+    ],
+    [
+      "Байесовское оценивание и функции потерь",
+      "Апостериорный закон объединяет prior и правдоподобие. Оценка минимизирует ожидаемые апостериорные потери; разные потери могут давать разные решения. Исследование сравнивает четыре prior и четыре потери для Topp–Leone.",
+      "Запишите правдоподобие и prior, проверьте интегрируемость;Выберите документированную потерю и вычислите её ожидание;Сравните 16 правил на фиксированных данных",
+      "Отдельный учебный пример: веса 0.25 и 0.75 на 2 и 4. При квадратичных потерях среднее равно 3.5.",
+      "Пример не является оценкой Topp–Leone. Проверяйте существование нужных ожиданий и чувствительность к гиперпараметрам.",
+      "Если веса равны?",
+      "Байесовская оценка при квадратичных потерях равна 3."
+    ]
+  ],
+  [
+    "lr-fuzzy-quantile",
+    "Triangular LR: Lα=c−l(1−α); Uα=c+r(1−α)",
+    [
+      "Quantile representation of LR random fuzzy numbers",
+      "An LR fuzzy number can have different left and right membership shapes. The project studies quantile representations of random fuzzy numbers and inference for their components without losing asymmetry.",
+      "Specify centre, left and right shape functions and component laws;Generate comparable fuzzy observations on a common membership grid;Evaluate the recovery of centres and endpoints separately",
+      "In the triangular special case c=5,l=1,r=3, the 0.5 cut is [4.5,6.5]. The asymmetry is visible in the upper endpoint.",
+      "This formula is for triangular LR numbers, not every LR shape. Probability quantiles and membership levels are distinct; a good centre fit does not guarantee accurate endpoints.",
+      "If r=1 instead?",
+      "The cut is [4.5,5.5]."
+    ],
+    [
+      "نمایش چندکی اعداد تصادفی فازی LR",
+      "عدد فازی LR می‌تواند شکل عضویت چپ و راست متفاوت داشته باشد. پروژه نمایش چندکی و استنباط مؤلفه‌ها را بدون حذف نامتقارنی بررسی می‌کند.",
+      "مرکز، توابع شکل و قوانین مؤلفه را تعیین کنید؛مشاهدات را روی شبکه عضویت مشترک بسازید؛بازیابی مرکز و کران‌ها را جدا بسنجید",
+      "در حالت مثلثی c=5,l=1,r=3، برش 0.5 برابر [4.5,6.5] است. نامتقارنی در کران بالا دیده می‌شود.",
+      "فرمول برای LR مثلثی است، نه همه شکل‌ها. چندک احتمالی با سطح عضویت متفاوت است؛ برازش مرکز صحت کران‌ها را تضمین نمی‌کند.",
+      "اگر r=1 باشد؟",
+      "[4.5,5.5]."
+    ],
+    [
+      "Квантильное представление случайных нечётких чисел LR",
+      "У LR-числа могут различаться левая и правая функции принадлежности. Проект изучает квантильное представление и вывод для компонентов без потери асимметрии.",
+      "Задайте центр, функции формы и законы компонентов;Сгенерируйте сравнимые наблюдения на общей сетке принадлежности;Оцените восстановление центров и границ отдельно",
+      "В треугольном случае c=5,l=1,r=3 срез 0.5 равен [4.5,6.5]. Асимметрия видна в верхней границе.",
+      "Формула относится к треугольному случаю, не ко всем LR. Вероятностный квантиль отличается от уровня принадлежности; точный центр не гарантирует точных границ.",
+      "Если r=1?",
+      "[4.5,5.5]."
+    ]
+  ],
+  [
+    "xgd",
+    "bias=mean(θhat)−θ; RMSE=√mean((θhat−θ)²)",
+    [
+      "Comparing estimators for XGamma variants",
+      "The archive studies EQXGD, GXGD and QXGD parameter estimation. In simulation the true parameter is known, so repeated fitted values reveal bias, variability, failure rates and accuracy.",
+      "Fix the exact variant and parameter convention;Simulate matched samples at several sizes and fit competing estimators;Record convergence, bias, standard deviation and RMSE, with independent testing for learned estimators",
+      "For true θ=2 and estimates 1.8,2,2.5, the mean is 2.1, bias 0.1 and squared errors 0.04,0,0.25. RMSE=√(0.29/3)≈0.311.",
+      "A small bias can coexist with large variability. Do not silently discard failed fits or evaluate a neural estimator on training samples.",
+      "Is RMSE equal to absolute bias?",
+      "Not generally; RMSE incorporates variability as well."
+    ],
+    [
+      "مقایسه برآوردگرهای گونه‌های XGamma",
+      "آرشیو برآورد پارامتر EQXGD، GXGD و QXGD را بررسی می‌کند. در شبیه‌سازی مقدار حقیقی معلوم است و برآوردهای تکراری اریبی، پراکندگی، شکست و دقت را نشان می‌دهند.",
+      "گونه و پارامتردهی دقیق را تثبیت کنید؛نمونه‌های همسان در حجم‌های مختلف بسازید و برآوردگرها را اعمال کنید؛همگرایی، اریبی، انحراف معیار و RMSE را ثبت و برآوردگر یادگرفته‌شده را مستقل آزمون کنید",
+      "برای θ=2 و برآوردهای 1.8،2،2.5 میانگین 2.1، اریبی 0.1 و مجموع مربع خطا 0.29 است؛ RMSE حدود 0.311.",
+      "اریبی کم می‌تواند با پراکندگی زیاد همراه باشد. شکست‌ها را پنهان نکنید و برآوردگر عصبی را روی آموزش ارزیابی نکنید.",
+      "آیا RMSE قدرمطلق اریبی است؟",
+      "عموماً خیر؛ پراکندگی را نیز در بر دارد."
+    ],
+    [
+      "Сравнение оценивателей вариантов XGamma",
+      "Архив изучает параметры EQXGD, GXGD и QXGD. В симуляции истинный параметр известен; повторные оценки показывают смещение, вариацию, отказы и точность.",
+      "Зафиксируйте вариант и параметризацию;Сгенерируйте одинаковые выборки разных объёмов и примените оцениватели;Запишите сходимость, смещение, стандартное отклонение и RMSE, отдельно тестируя обучаемые оцениватели",
+      "При θ=2 и оценках 1.8,2,2.5 среднее 2.1, смещение 0.1, сумма квадратов 0.29; RMSE≈0.311.",
+      "Малое смещение совместимо с большим разбросом. Не скрывайте неудачи и не тестируйте нейрооцениватель на обучении.",
+      "Равна ли RMSE абсолютному смещению?",
+      "Не всегда: она учитывает также разброс."
+    ]
+  ],
+  [
+    "kme",
+    "R=P(X>Y)=∫F_Y(x)f_X(x)dx (independent continuous)",
+    [
+      "KM-Exponential stress–strength reliability",
+      "Reliability is a probability of a defined success event, not simply mean strength. The project models strength and load through KM-Exponential distributions and compares estimation with numerical checks.",
+      "Define the physical variables, supports and units;Estimate marginals in the documented convention;Integrate under independence and compare with independent simulated pairs",
+      "If X and Y are independent draws from the same continuous law, symmetry gives P(X>Y)=P(Y>X), ties have probability zero, so R=0.5.",
+      "This symmetry case validates the calculation, not every application. Dependence, ties and incompatible units change the result.",
+      "If strength is stochastically larger and independent of the same load, what happens?",
+      "Reliability cannot decrease under first-order stochastic dominance."
+    ],
+    [
+      "قابلیت اطمینان تنش–مقاومت KM-Exponential",
+      "قابلیت اطمینان احتمال یک رویداد موفقیت معین است، نه فقط میانگین مقاومت. پروژه مقاومت و بار را با توزیع KM-Exponential مدل و برآورد را با بررسی عددی مقایسه می‌کند.",
+      "متغیرهای فیزیکی، تکیه‌گاه و واحد را تعریف کنید؛حاشیه‌ها را با پارامتردهی مستند برآورد کنید؛تحت استقلال انتگرال را با زوج‌های شبیه‌سازی مقایسه کنید",
+      "اگر X و Y مستقل و هم‌توزیع پیوسته باشند، دو احتمال بزرگ‌تر بودن برابرند و احتمال تساوی صفر است؛ R=0.5.",
+      "تقارن حالت کنترل محاسبه است، نه همه کاربردها. وابستگی، تساوی و واحد ناسازگار نتیجه را تغییر می‌دهند.",
+      "اگر مقاومت به‌طور تصادفی بزرگ‌تر و مستقل از همان بار باشد؟",
+      "تحت غالبیت تصادفی مرتبه اول قابلیت اطمینان کاهش نمی‌یابد."
+    ],
+    [
+      "Надёжность прочность–нагрузка KM-Exponential",
+      "Надёжность — вероятность заданного успеха, не просто средняя прочность. Проект моделирует прочность и нагрузку законами KM-Exponential и сравнивает оценки с численной проверкой.",
+      "Определите физические величины, носители и единицы;Оцените маргинальные законы в документированной параметризации;Интегрируйте при независимости и сравните с симуляцией независимых пар",
+      "Для независимых X и Y одного непрерывного закона P(X>Y)=P(Y>X), равенства имеют нулевую вероятность, R=0.5.",
+      "Симметрия проверяет вычисление, но не любое приложение. Зависимость, равенства и несовместимые единицы меняют вывод.",
+      "Если прочность стохастически больше и независима от прежней нагрузки?",
+      "При стохастическом доминировании первого порядка надёжность не уменьшается."
+    ]
+  ],
+  [
+    "else",
+    "Z=wX+(1−w)Y",
+    [
+      "Two independent experiments: pruning and density approximation",
+      "One notebook studies hidden-unit removal and weight transfer, another approximates the density of a randomly weighted normal sum. These are separate experiments, not a single method.",
+      "Choose the notebook that addresses your question;For pruning preserve baseline predictions, for density define the reference law;Fix random seeds and evaluate the relevant discrepancy",
+      "With X=2,Y=6,w=0.25, the weighted sum is 0.25×2+0.75×6=5. Changing w changes the value even with fixed X and Y.",
+      "The two notebooks have unrelated outcomes. Density error cannot validate model pruning and prediction error cannot validate a density approximation.",
+      "What is Z if w=0.5?",
+      "4."
+    ],
+    [
+      "دو آزمایش مستقل: هرس و تقریب چگالی",
+      "یک دفترچه حذف واحد پنهان و انتقال وزن را و دیگری چگالی مجموع نرمال با وزن تصادفی را بررسی می‌کند. این‌ها یک روش واحد نیستند.",
+      "دفترچه مناسب پرسش را انتخاب کنید؛برای هرس پیش‌بینی پایه و برای چگالی قانون مرجع را نگه دارید؛بذر را ثابت و اختلاف مربوط را ارزیابی کنید",
+      "با X=2,Y=6,w=0.25 مجموع 5 است. تغییر وزن حتی با X و Y ثابت مقدار را تغییر می‌دهد.",
+      "نتایج دو دفترچه مستقل‌اند. خطای چگالی هرس و خطای پیش‌بینی تقریب چگالی را اعتبارسنجی نمی‌کند.",
+      "اگر w=0.5؟",
+      "4."
+    ],
+    [
+      "Два независимых эксперимента: обрезка и аппроксимация плотности",
+      "Один ноутбук изучает удаление скрытых единиц и перенос весов, другой — плотность случайно взвешенной нормальной суммы. Это не единый метод.",
+      "Выберите подходящий ноутбук;Для обрезки сохраните исходные прогнозы, для плотности задайте эталон;Зафиксируйте seed и оцените соответствующую ошибку",
+      "При X=2,Y=6,w=0.25 сумма равна 5. Изменение веса меняет её даже при фиксированных X и Y.",
+      "Результаты двух экспериментов независимы. Ошибка плотности не проверяет обрезку, а ошибка прогноза — аппроксимацию плотности.",
+      "При w=0.5?",
+      "4."
+    ]
+  ],
+  [
+    "rremotesensing",
+    "share=n_class/n_valid (equal-area cells)",
+    [
+      "Land-cover change and satellite workflows",
+      "Satellite imagery represents measurements on a spatial grid. Comparing class areas across dates requires the same valid footprint, spatial reference, class definition and pixel-area convention.",
+      "Choose study boundary, sensor, time window and grid;Align masks, projections and class definitions, then build an observed transition table;Compare class areas and distinguish observed change from projected future maps",
+      "On a fixed grid of 1,000 valid equal-area cells, 300 cropland cells in year one and 350 in year two yield 30% and 35%: an increase of five percentage points.",
+      "Clouds and classification errors can create apparent changes. Disclose missing coverage and validation; the simple cell-count formula requires equal-area cells.",
+      "200 of 800 valid equal-area cells are cropland. Share?",
+      "25%."
+    ],
+    [
+      "تغییر پوشش زمین و گردش‌کار ماهواره‌ای",
+      "تصویر ماهواره‌ای اندازه‌گیری روی شبکه مکانی است. مقایسه مساحت طبقات در زمان به محدوده معتبر، مرجع مکانی، تعریف طبقه و مساحت پیکسل سازگار نیاز دارد.",
+      "مرز، حسگر، پنجره زمانی و شبکه را انتخاب کنید؛ماسک، تصویرسازی و تعریف طبقه را هماهنگ و جدول گذار مشاهده‌شده بسازید؛مساحت و تغییر مشاهده‌شده را از نقشه پیش‌بینی جدا کنید",
+      "از ۱۰۰۰ سلول هم‌مساحت معتبر، ۳۰۰ و ۳۵۰ سلول کشاورزی در دو سال به ۳۰٪ و۳۵٪ می‌انجامد؛ افزایش ۵ واحد درصد.",
+      "ابر و خطای طبقه‌بندی تغییر ظاهری ایجاد می‌کنند. پوشش ناقص و اعتبارسنجی را گزارش کنید؛ شمارش ساده به مساحت برابر نیاز دارد.",
+      "۲۰۰ از ۸۰۰ سلول معتبر؟",
+      "۲۵٪."
+    ],
+    [
+      "Изменения земного покрова и спутниковые данные",
+      "Снимок — измерения на пространственной сетке. Сравнение площадей классов требует одинаковой валидной области, системы координат, классов и учёта площади пикселя.",
+      "Выберите границы, сенсор, даты и сетку;Согласуйте маски, проекции и классы, постройте таблицу наблюдаемых переходов;Сравните площади и отделите наблюдения от будущих прогнозов",
+      "Из 1000 валидных равновеликих ячеек 300 пахотных в первом году и 350 во втором дают 30% и 35%, рост на 5 процентных пунктов.",
+      "Облачность и ошибки классификации могут создавать ложные изменения. Укажите пропуски и валидацию; подсчёт ячеек требует равной площади.",
+      "200 из 800 валидных ячеек?",
+      "25%."
+    ]
+  ],
+  [
+    "artificial-neural-network-analysis-using-statistical-approaches",
+    "d_i=loss(reduced_i,y_i)−loss(full_i,y_i)",
+    [
+      "Statistical tuning and compression of trained networks",
+      "A smaller trained network is useful only if its performance change is acceptable. annstat investigates paired full and reduced model predictions, so the same evaluation cases provide a meaningful comparison of losses.",
+      "Save full-model predictions and select candidate units using development data;Reduce or compensate units using the documented approach and measure paired loss changes;Evaluate frozen reductions on untouched observations and report size, speed and uncertainty",
+      "Accuracy 0.94 versus 0.93 after removal of 40% of units is a one-percentage-point reduction, not automatically an acceptable trade-off.",
+      "Unit fraction is not parameter fraction or latency. Specify a meaningful margin before evaluation; failure to reject a difference is not proof of equivalence.",
+      "Both models have 94% observed accuracy. Is equivalence established?",
+      "No; paired uncertainty and a prespecified equivalence or noninferiority margin are required."
+    ],
+    [
+      "تنظیم آماری و فشرده‌سازی شبکه آموزش‌دیده",
+      "شبکه کوچک‌تر فقط وقتی مفید است که تغییر عملکرد پذیرفتنی باشد. annstat پیش‌بینی‌های زوجی مدل کامل و کاهش‌یافته را روی همان مشاهدات بررسی می‌کند.",
+      "پیش‌بینی پایه را ذخیره و واحد نامزد را روی داده توسعه انتخاب کنید؛طبق روش مستند کاهش یا جبران کنید و اختلاف زیان زوجی بسنجید؛مدل ثابت را روی داده دست‌نخورده و اندازه، سرعت و عدم قطعیت ارزیابی کنید",
+      "دقت 0.94 در برابر 0.93 پس از حذف ۴۰٪ واحدها یعنی کاهش یک واحد درصد، نه پذیرش خودکار.",
+      "سهم واحدها سهم پارامتر یا زمان نیست. حاشیه علمی را پیشاپیش تعیین کنید؛ عدم رد تفاوت اثبات هم‌ارزی نیست.",
+      "اگر هر دو دقت ۹۴٪ داشته باشند، هم‌ارزی ثابت شده؟",
+      "خیر؛ عدم قطعیت زوجی و حاشیه از پیش تعیین‌شده لازم است."
+    ],
+    [
+      "Статистическая настройка и сжатие обученных сетей",
+      "Меньшая сеть полезна только при допустимом изменении качества. annstat изучает парные прогнозы полной и сокращённой моделей на одинаковых наблюдениях.",
+      "Сохраните исходные прогнозы и выберите кандидатов на данных разработки;Сократите или компенсируйте единицы по документации и вычислите парные изменения потерь;Оцените фиксированную модель на нетронутых данных, сообщите размер, скорость и неопределённость",
+      "Точность 0.94 против 0.93 после удаления 40% единиц означает потерю одного процентного пункта, не автоматическую приемлемость.",
+      "Доля единиц не равна доле параметров или задержке. Задайте научно значимый допуск заранее; неотклонение различия не доказывает эквивалентность.",
+      "При наблюдаемой точности 94% у обеих доказана ли эквивалентность?",
+      "Нет: нужна парная неопределённость и заранее заданный допуск."
+    ]
+  ],
+  [
+    "model-pruning",
+    "retained fraction=(N−removed)/N",
+    [
+      "Choosing a neural-network pruning strategy",
+      "Pruning reduces units or weights of a trained model; different studies address fixed-model reduction and ordered architecture selection. This route is an index of related implementations, not a standalone pruning library.",
+      "Choose annstat for paired fixed-model comparisons or FST-Arch for ordered tests;Match evaluation data, training budget and fine-tuning policy;Measure predictive changes, retained parameters and runtime separately",
+      "Removing 10 units from 50 retains 40/50=80% of units. It does not establish the parameter count or inference speed.",
+      "Avoid interpreting equal observed means as equivalence; use held-out data and prespecified tolerances. Follow the linked implementations.",
+      "Remove 15 units from 60. Fraction retained?",
+      "45/60=75%."
+    ],
+    [
+      "انتخاب راهبرد هرس شبکه عصبی",
+      "هرس واحدها یا وزن‌های مدل آموزش‌دیده را کاهش می‌دهد؛ مطالعات کاهش مدل ثابت و انتخاب معماری مرتب متفاوت‌اند. این صفحه نمایه پیاده‌سازی‌هاست، نه کتابخانه مستقل.",
+      "برای مقایسه زوجی annstat و برای آزمون مرتب FST-Arch را انتخاب کنید؛داده، بودجه آموزش و تنظیم مجدد را یکسان کنید؛کیفیت، پارامتر باقی‌مانده و زمان را جدا بسنجید",
+      "حذف ۱۰ واحد از ۵۰، ۴۰/۵۰=۸۰٪ واحدها را باقی می‌گذارد، نه لزوماً ۸۰٪ پارامتر یا سرعت.",
+      "برابری میانگین مشاهده‌شده هم‌ارزی را ثابت نمی‌کند؛ داده مستقل و حاشیه پیشینی لازم است. پیاده‌سازی‌های پیوندشده را بخوانید.",
+      "حذف ۱۵ از ۶۰؟",
+      "45/60=75%."
+    ],
+    [
+      "Выбор стратегии обрезки нейросети",
+      "Обрезка уменьшает число единиц или весов обученной модели; исследования сокращения фиксированной сети и упорядоченного выбора архитектуры различаются. Это индекс реализаций, не отдельная библиотека.",
+      "Выберите annstat для парного сравнения или FST-Arch для упорядоченных тестов;Согласуйте данные, бюджет обучения и дообучение;Измерьте качество, параметры и время отдельно",
+      "Удаление 10 из 50 единиц оставляет 40/50=80% единиц, не обязательно параметров или скорости.",
+      "Равенство наблюдаемых средних не доказывает эквивалентность; нужны независимые данные и заранее заданные допуски.",
+      "Удалить 15 из 60?",
+      "45/60=75%."
+    ]
+  ],
+  [
+    "srf-s2",
+    "ρ_band=∫ρ(λ)R(λ)dλ / ∫R(λ)dλ",
+    [
+      "Spectral response of Sentinel-2 bands",
+      "A satellite band responds to a range of wavelengths, not a single wavelength. The response curve weights a material's reflectance spectrum; comparable spectral observations must use consistent units and wavelength overlap.",
+      "Select spacecraft and MSI band;Align wavelength grids within measured overlap;Integrate the weighted spectrum and verify against a constant reference",
+      "For two equal-width bins with reflectances 0.2,0.6 and response weights 1,3, the weighted mean is (0.2+1.8)/4=0.5.",
+      "The simple weighted sum assumes equal bin widths. With unequal grids use appropriate numerical integration; avoid extrapolating unmeasured spectra.",
+      "What happens for a constant reflectance of 0.4?",
+      "The weighted mean remains 0.4 for a positive nonzero response integral."
+    ],
+    [
+      "پاسخ طیفی باندهای Sentinel-2",
+      "باند ماهواره به گستره طول موج پاسخ می‌دهد، نه یک طول موج. منحنی پاسخ، طیف بازتاب ماده را وزن می‌دهد؛ واحد و همپوشانی طول موج باید سازگار باشند.",
+      "ماهواره و باند MSI را انتخاب کنید؛شبکه طول موج را در همپوشانی اندازه‌گیری هم‌تراز کنید؛طیف وزنی را انتگرال و با مرجع ثابت بررسی کنید",
+      "برای دو بازه هم‌عرض با بازتاب 0.2 و0.6 و وزن ۱ و۳، میانگین وزنی 0.5 است.",
+      "جمع ساده عرض برابر می‌خواهد. در شبکه نامساوی انتگرال عددی مناسب به کار برید و خارج دامنه اندازه‌گیری برون‌یابی نکنید.",
+      "برای بازتاب ثابت 0.4؟",
+      "با انتگرال پاسخ مثبت، میانگین 0.4 است."
+    ],
+    [
+      "Спектральная характеристика каналов Sentinel-2",
+      "Спутниковый канал реагирует на диапазон длин волн. Кривая отклика взвешивает спектр отражения; единицы и область перекрытия должны совпадать.",
+      "Выберите аппарат и канал MSI;Согласуйте сетки длин волн в измеренном перекрытии;Интегрируйте взвешенный спектр и проверьте на постоянном эталоне",
+      "Для двух равных по ширине интервалов с отражением 0.2,0.6 и весами 1,3 среднее равно 0.5.",
+      "Простая сумма требует одинаковой ширины интервалов. Для неравной сетки используйте численное интегрирование; избегайте экстраполяции за измерения.",
+      "Для постоянного отражения 0.4?",
+      "Среднее 0.4 при положительном интеграле отклика."
+    ]
+  ],
+  [
+    "fractional-delayed-fault-model",
+    "arrival time=release time+delay",
+    [
+      "Fractional memory and delayed interaction of two faults",
+      "The stochastic research model uses Caputo fractional memory, impulsive releases and delayed stress coupling between faults. Noisy observations motivate particle-filter likelihood approximation, not exact deterministic prediction.",
+      "Specify two fault states, memory, delay and observation noise;Simulate ordered pulses and compare coupling against a no-coupling reference;Fit with the documented particle filter and record failed fits and sensitivity",
+      "A modeled pulse released at time 10 with delay 3 arrives at time 13. This illustrates the delay mechanism, not a forecast of a real earthquake.",
+      "Rupture probabilities are conditional on model, data and assumptions. Inspect particle count, random seed and noise sensitivity; no exact future event time is established.",
+      "What if the delay is 5?",
+      "Arrival at model time 15."
+    ],
+    [
+      "حافظه کسری و برهم‌کنش تأخیری دو گسل",
+      "مدل تصادفی پژوهش از حافظه کسری Caputo، رهاسازی ضربه‌ای و تنش تأخیری بین گسل‌ها استفاده می‌کند. مشاهده نویزی، تقریب درستنمایی با فیلتر ذره‌ای را ایجاب می‌کند، نه پیش‌بینی قطعی.",
+      "حالت دو گسل، حافظه، تأخیر و نویز را تعیین کنید؛پالس‌های مرتب را شبیه‌سازی و با حالت بدون اتصال مقایسه کنید؛فیلتر ذره‌ای مستند را برازش و شکست و حساسیت را ثبت کنید",
+      "پالس مدل در زمان ۱۰ با تأخیر ۳ در زمان ۱۳ می‌رسد. این سازوکار تأخیر است، نه پیش‌بینی زلزله واقعی.",
+      "احتمال گسیختگی مشروط به مدل، داده و فرض‌هاست. حساسیت تعداد ذره، بذر و نویز را بررسی کنید؛ زمان دقیق رخداد آینده اثبات نمی‌شود.",
+      "اگر تأخیر ۵ باشد؟",
+      "زمان ۱۵ در مدل."
+    ],
+    [
+      "Дробная память и запаздывающее взаимодействие разломов",
+      "Стохастическая модель использует дробную память Капуто, импульсные разрывы и запаздывающую передачу напряжения. Шум наблюдений мотивирует частичный фильтр для приближения правдоподобия, а не точный детерминированный прогноз.",
+      "Задайте состояния, память, задержку и шум;Симулируйте упорядоченные импульсы и сравните со случаем без связи;Оцените модель документированным фильтром частиц и регистрируйте отказы",
+      "Импульс модели в момент 10 с задержкой 3 прибывает в 13. Это иллюстрация механизма, не прогноз реального землетрясения.",
+      "Вероятности разрыва условны на модель и данные. Проверяйте чувствительность к частицам, seed и шуму; точное будущее время не установлено.",
+      "При задержке 5?",
+      "Время 15 в модели."
+    ]
+  ],
+  [
+    "sismic-v1",
+    "record if M_t > max(M_1,…,M_{t−1})",
+    [
+      "Magnitude records and inter-record waiting times",
+      "A strict record exceeds every earlier eligible magnitude in its region. Regional boundaries, magnitude harmonization and catalogue completeness determine which events can be compared.",
+      "Remove duplicates, harmonize magnitudes and choose a completeness threshold;Define regions using historical eligible events only;Extract records in time order and evaluate waiting-time forecasts on later data",
+      "Magnitudes 3.2,3.0,3.7,3.7,4.1 yield strict records 3.2,3.7,4.1; the repeated 3.7 is a tie.",
+      "Changes in detection and magnitude scale can create artificial records. Do not use future events to construct regions for historical forecasting or claim exact event times.",
+      "Would another 4.1 be a strict record?",
+      "No, it must exceed 4.1."
+    ],
+    [
+      "رکورد بزرگای زمین‌لرزه و زمان انتظار",
+      "رکورد سخت‌گیرانه از همه بزرگاهای واجد شرایط قبلی در منطقه بیشتر است. مرز منطقه، هماهنگی مقیاس بزرگا و کامل بودن کاتالوگ تعیین می‌کنند چه رخدادهایی قابل مقایسه‌اند.",
+      "تکراری‌ها را حذف و مقیاس و آستانه کامل بودن را تعیین کنید؛مناطق را فقط با داده تاریخی بسازید؛رکوردها را زمانی استخراج و پیش‌بینی انتظار را روی داده بعدی بسنجید",
+      "دنباله 3.2،3.0،3.7،3.7،4.1 رکوردهای 3.2،3.7،4.1 دارد؛ تکرار 3.7 تساوی است.",
+      "تغییر آشکارسازی یا مقیاس رکورد مصنوعی می‌سازد. از آینده برای ساخت منطقه استفاده نکنید یا زمان دقیق رخداد ادعا نکنید.",
+      "آیا 4.1 دیگر رکورد است؟",
+      "خیر؛ باید بزرگ‌تر باشد."
+    ],
+    [
+      "Рекорды магнитуд и время между рекордами",
+      "Строгий рекорд превышает все предыдущие допустимые магнитуды региона. Границы региона, согласование шкал и полнота каталога определяют сравнимость событий.",
+      "Устраните дубликаты, согласуйте шкалы и порог полноты;Определите регионы только по историческим событиям;Извлеките рекорды по времени и оцените прогноз ожидания на более поздних данных",
+      "3.2,3.0,3.7,3.7,4.1 дают рекорды 3.2,3.7,4.1; повтор 3.7 — равенство.",
+      "Изменения регистрации и шкалы могут создавать ложные рекорды. Не используйте будущее для построения регионов и не заявляйте точное время события.",
+      "Будет ли ещё 4.1 строгим рекордом?",
+      "Нет, требуется превышение."
+    ]
+  ]
+]
