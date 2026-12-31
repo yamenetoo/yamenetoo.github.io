@@ -5,6 +5,9 @@
   const siteLanguage=document.documentElement.lang||'en';
   const labels={en:['Theme','Close ×','☰ Menu','Copied','Text selected. Use Copy.','▶ Play motion','Ⅱ Pause motion'],ar:['المظهر','إغلاق ×','☰ القائمة','تم النسخ','تم تحديد النص. استخدم النسخ.','▶ تشغيل الحركة','Ⅱ إيقاف الحركة'],fa:['پوسته','بستن ×','☰ منو','کپی شد','متن انتخاب شد. آن را کپی کنید.','▶ پخش حرکت','Ⅱ توقف حرکت'],ru:['Тема','Закрыть ×','☰ Меню','Скопировано','Текст выделен. Скопируйте его.','▶ Включить движение','Ⅱ Пауза']};
   const words=labels[siteLanguage]||labels.en;
+  if(/^\/(?:(?:ar|fa|ru)\/)?projects\/fuzzyregkit\/models\/[^/]+\//.test(location.pathname)){
+    const modelLesson=document.createElement('script');modelLesson.src='/assets/fuzzy-model-lessons.js';modelLesson.defer=true;document.head.append(modelLesson);
+  }
   if(!document.querySelector('.site-languages')){
     const css=document.createElement('link');css.rel='stylesheet';css.href='/assets/languages.css';document.head.append(css);
     const bar=document.createElement('nav');bar.className='site-languages';bar.dir='ltr';bar.setAttribute('aria-label','Translated website overviews');
