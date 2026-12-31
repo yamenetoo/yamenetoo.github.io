@@ -9,8 +9,8 @@
     "authored-chapter-with-source": 334,
     "original": 48,
     "machine-review-needed": 142,
-    "authored-chapter": 26,
-    "source-fallback-review": 2
+    "authored-chapter": 28,
+    "source-fallback-review": 0
   },
   "repaired_metadata": [
     "projects/aemt-oscp/example/index.html",
@@ -390,10 +390,7 @@
     "fa/projects/xgd/method/index.html",
     "ru/projects/xgd/method/index.html"
   ],
-  "fallback_pages": [
-    "fa/projects/fuzzyregkit/models/index.html",
-    "fa/projects/fuzzyregkit/models/ridge/index.html"
-  ],
+  "fallback_pages": [],
   "preserved_editorial": [
     "projects/deepdistg/example/index.html",
     "ar/projects/deepdistg/example/index.html",
@@ -421,5 +418,10 @@
     "ar/projects/shapenovelty/method/index.html",
     "fa/projects/shapenovelty/method/index.html",
     "ru/projects/shapenovelty/method/index.html"
+  ],
+  "heading_repairs": 334,
+  "additional_authored_chapters": [
+    "fa/projects/fuzzyregkit/models/index.html",
+    "fa/projects/fuzzyregkit/models/ridge/index.html"
   ]
 }
