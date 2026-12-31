@@ -1,0 +1,28 @@
+{
+  "roots": {
+    "en": 44,
+    "ar": 44,
+    "fa": 44,
+    "ru": 44
+  },
+  "chapter_navigation": {
+    "en": 138,
+    "ar": 138,
+    "fa": 138,
+    "ru": 138
+  },
+  "applied_assessments": {
+    "en": 44,
+    "ar": 44,
+    "fa": 44,
+    "ru": 44
+  },
+  "practicums": {
+    "en": 44,
+    "ar": 44,
+    "fa": 44,
+    "ru": 44
+  },
+  "hubs": 4,
+  "scope": "New authored practical cases, research assignments, course navigation and local completion tracking. Not an independent scientific peer review or execution of all project packages."
+}
