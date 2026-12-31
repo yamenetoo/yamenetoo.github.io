@@ -146,3 +146,6 @@ header.top .menu{order:3}
 [data-keyboard-scroll=true]:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .d-flex{display:flex!important}.flex-wrap{flex-wrap:wrap!important}.gap-2{gap:.5rem!important}
 @media(max-width:740px){.hero::before,.branch-hero::before{animation:none!important}.hero canvas,.branch-hero canvas{mask-image:none;opacity:.65}}
+
+/* Match Bootstrap's few used utility classes locally; keep the site's original buttons and theme. */
+button,input,select{font-family:inherit}img,svg{vertical-align:middle}

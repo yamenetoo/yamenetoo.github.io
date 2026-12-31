@@ -21,7 +21,7 @@
   // Make overflowing code, formulas and tables keyboard accessible.
   const regionLabels={en:['Scrollable code','Scrollable table','Scrollable formula','Scrollable content'],ar:['كود قابل للتمرير','جدول قابل للتمرير','معادلة قابلة للتمرير','محتوى قابل للتمرير'],fa:['کد قابل پیمایش','جدول قابل پیمایش','فرمول قابل پیمایش','محتوای قابل پیمایش'],ru:['Прокручиваемый код','Прокручиваемая таблица','Прокручиваемая формула','Прокручиваемое содержимое']};
   const names=regionLabels[siteLanguage]||regionLabels.en;
-  const scrollCandidates='pre,.tablewrap,.formula,.tutorial-formula,.reader-sidebar,.original-doc,.table-responsive,.tutorial-table,.tutorial-code,.sample';
+  const scrollCandidates='pre,.tablewrap,.formula,.tutorial-formula,.reader-sidebar,.original-doc,.table-responsive,.tutorial-table,.tutorial-code,.sample,.reader-section [style*="overflow"],.lesson [style*="overflow"]';
   const managed=new WeakSet(),watched=new WeakSet();
   function prepareScroll(el){
     const s=getComputedStyle(el);
@@ -29,11 +29,12 @@
     if(scrollable&&!el.hasAttribute('tabindex')){
       el.tabIndex=0;el.dataset.keyboardScroll='true';
       if(!el.hasAttribute('aria-label')&&!el.hasAttribute('aria-labelledby')&&!el.matches('nav')){
+        if(!el.hasAttribute('role')){el.setAttribute('role','region');el.dataset.scrollRole='true'}
         el.setAttribute('aria-label',names[el.matches('pre,.sample')?0:el.matches('.tablewrap,.table-responsive,.tutorial-table')?1:el.matches('.formula,.tutorial-formula')?2:3]);el.dataset.scrollLabel='true';
       }
       managed.add(el);
     }else if(!scrollable&&managed.has(el)&&el!==document.activeElement){
-      el.removeAttribute('tabindex');if(el.dataset.scrollLabel){el.removeAttribute('aria-label');delete el.dataset.scrollLabel}delete el.dataset.keyboardScroll;managed.delete(el);
+      el.removeAttribute('tabindex');if(el.dataset.scrollLabel){el.removeAttribute('aria-label');delete el.dataset.scrollLabel}if(el.dataset.scrollRole){el.removeAttribute('role');delete el.dataset.scrollRole}delete el.dataset.keyboardScroll;managed.delete(el);
     }
   }
   const scrollObserver=new ResizeObserver(entries=>entries.forEach(e=>prepareScroll(e.target)));
