@@ -1,0 +1,402 @@
+{
+  "version": "3.6",
+  "scope": "Independent mathematical derivations of selected core claims in each of 44 Academy projects; not review of every theorem in original papers.",
+  "rows": [
+    {
+      "slug": "aemt-oscp",
+      "status": "identity",
+      "statement": "S=T₁/Tₚ; E=S/p; Tₚ≥W/p",
+      "proof": "إذا كان العمل W مجموع أزمنة العمليات على معالج واحد وتنفذ p عمليات زمنية في آن واحد على الأكثر، فإن pTₚ≥W. القسمة تعطي الحد. تعريف التسريع لا يثبت بلوغه.",
+      "limit": "لا تستنتج تسريعًا فعليًا من الحد؛ اختلاف العتاد والعمل والتخزين المؤقت يتطلب قياسًا.",
+      "lesson": "/ar/projects/aemt-oscp/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "artificial-neural-network-analysis-using-statistical-approaches",
+      "status": "conditional",
+      "statement": "Dᵢ=Lᵢ¹−Lᵢ⁰; E[D̄]=E[D]; Var(D̄)=Var(D)/n",
+      "proof": "بالخطية متوسط الفروق غير متحيز لمتوسط الفرق عند نفس المجتمع. الاستقلال بين الأزواج يحذف التغايرات؛ داخل الزوج Var(D)=Var(L¹)+Var(L⁰)−2Cov(L¹,L⁰).",
+      "limit": "اختبار فروق الأخطاء على نفس البيانات التي اختيرت منها الوحدات ليس مضمون الصلاحية؛ لا تستنتج استقلال البذور والنقاط.",
+      "lesson": "/ar/projects/artificial-neural-network-analysis-using-statistical-approaches/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "attention-based-multi-asset-forecasting-with-news-driven-criteria",
+      "status": "identity",
+      "statement": "aᵢ≥0, Σaᵢ=1 ⇒ min v≤Σaᵢvᵢ≤max v",
+      "proof": "نضرب الحدين الأدنى والأعلى في كل وزن غير سالب ثم نجمع. وقت الإتاحة = وقت النشر + التأخير غير السالب.",
+      "limit": "المجموع ليس تفسيرًا سببيًا؛ لا تدخل خبرًا قبل وقت وصوله الفعلي.",
+      "lesson": "/ar/projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "bayesian-estimation-for-topp-leone-distribution",
+      "status": "conditional",
+      "statement": "F(x)=[x(2−x)]^θ; θ|x∼Gamma(a+n,b−Σlog[xᵢ(2−xᵢ)])",
+      "proof": "نشتق F: الكثافة θ[ x(2−x)]^(θ−1)·2(1−x). حاصل ضرب الكثافات يعطي θ^n exp(θΣlog uᵢ) بعد إهمال الثوابت. ضرب قبلي Gamma بمعلمة معدل b يعطي الشكل والمعدل المذكورين. تحت خسارة مربعة E[(θ−d)²|x]=Var(θ|x)+(E[θ|x]−d)².",
+      "limit": "يتطلب عينة IID داخل (0,1)، a,b>0، وتوزيعًا بعديًا سليمًا. لا يعمم على جميع خسائر الدراسة الست عشرة.",
+      "lesson": "/ar/projects/bayesian-estimation-for-topp-leone-distribution/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "bkwg",
+      "status": "conditional",
+      "statement": "K(u)=1−(1−uᵃ)ᵇ; K′(u)=ab u^(a−1)(1−uᵃ)^(b−1); H=I_K(F)(c,d)",
+      "proof": "للمعلمات الموجبة K(0)=0 وK(1)=1 ومشتقها موجب داخليًا. دالة بيتا المنتظمة أيضًا CDF رتيبة. التركيب CDF؛ للكثافة نطبق قاعدة السلسلة: h=K^(c−1)(1−K)^(d−1)K′(F)f/B(c,d).",
+      "limit": "التطبيع ينتج من حدود CDF؛ لا يثبت قابلية تحديد المعلمات أو جدة العائلة. معلمات التحويل كلها 1 تستعيد F.",
+      "lesson": "/ar/projects/bkwg/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "bootqcc",
+      "status": "conditional",
+      "statement": "P(R>g|L,U)=(1−q(L,U))^g; E[R|L,U]=1/q(L,U)",
+      "proof": "مع حدود ثابتة ودفعات IID واحتمال إشارة q>0، عدم الإشارة g مرات حاصل ضرب الاحتمالات. مجموع الذيل متسلسلة هندسية. إذا كانت الحدود عشوائية من Phase I فإن ARL غير الشرطي E[1/q] لا يساوي عادة 1/E[q].",
+      "limit": "البوتستراب لا يمنح تلقائيًا احتمال الإنذار الاسمي؛ مع الإحصاء المتقطع قد لا تحقق المئينات مستوى دقيقًا. راجع تقدير المعلمات والرقابة.",
+      "lesson": "/ar/projects/bootqcc/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "codeanalyzer",
+      "status": "identity",
+      "statement": "Precision=TP/(TP+FP); Recall=TP/(TP+FN); F1=2TP/(2TP+FP+FN)",
+      "proof": "تعويض النسبتين في المتوسط التوافقي 2PR/(P+R) واختزال المقامات يعطي صيغة F1 عند تعريف النسب. مثال 18,2,4 يعطي 0.9، 18/22، 36/42.",
+      "limit": "المقامات الصفرية تحتاج اتفاقية معلنة؛ يلزم مرجع يدوي موثوق للمطابقة. لا يثبت التحليل النصي اكتمال تحليل C++.",
+      "lesson": "/ar/projects/codeanalyzer/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "cppdep",
+      "status": "conditional",
+      "statement": "Tₚ≥max(W/p,S)",
+      "proof": "أي تنفيذ يحترم التبعيات لا يمكن أن ينتهي قبل مدة أطول مسار متسلسل S، كما أن سعة p عمال خلال Tₚ لا تتجاوز pTₚ. تقاطع الشرطين يعطي الحد.",
+      "limit": "هذا حد أدنى وليس زمن جدولة قابلًا للتحقيق دائمًا؛ تكلفة الاتصال وتداخل العمل تحتاج نموذجًا منفصلًا.",
+      "lesson": "/ar/projects/cppdep/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "currency-calculator",
+      "status": "identity",
+      "statement": "y=xr; x=y/r (r>0)",
+      "proof": "الوحدات [B/A]×[A]=[B]. المعكوس يقسم على المعدل نفسه. إذا كان السعر معطى بوحدات محلية لكل وحدة أجنبية فالمبلغ الأجنبي=المحلي/السعر.",
+      "limit": "حدد اتجاه السعر والرسوم والتقريب وتاريخ المعدل. لا تُستخدم أمثلة افتراضية كعروض سعر.",
+      "lesson": "/ar/projects/currency-calculator/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "deepdistg",
+      "status": "correction",
+      "statement": "p̂=k/R; SÊ=√[p̂(1−p̂)/R], 0≤k≤R, R>0",
+      "proof": "مجموع مؤشرات IID برنولي ثنائي الحدين؛ تباين المتوسط p(1−p)/R. التعويض بـp̂ تقدير تقريبي لا حد ثقة. إذا k>R فالمدخل غير صالح، وليس الخطأ المعياري صفرًا.",
+      "limit": "في الصفحة الأصلية توجد صيغة cases تعيد صفرًا عندما success>reps؛ هذه الحالة يجب أن ترفض. وعند k=0 أو R لا يعني SÊ=0 انعدام عدم اليقين؛ استعمل فاصلًا ثنائيًا مناسبًا.",
+      "lesson": "/ar/projects/deepdistg/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "deepstatguard",
+      "status": "conditional",
+      "statement": "P(K=0|p)=(1−p)^n; U=1−δ^(1/n); n≥ceil(logδ/log(1−τ))",
+      "proof": "لعدد أخطاء IID برنولي، احتمال الصفر حاصل ضرب n عوامل. قلب اختبار الذيل يحدد U. شرط U≤τ مكافئ لنسبة اللوغاريتمات لأن log(1−τ)<0. مع m نهايات وδ=α/(2m)، حد الاتحاد يجمع 2m احتمالات ذيل لا تتجاوز δ.",
+      "limit": "حدود Beta عند k=0 أو k=n تُعرّف بالحدين 0 و1؛ الكود الأصلي يطبق ذلك. التصميم مجمد ومستقل. المراقبة المتتابعة تحتاج e-process، لا تكرار CP.",
+      "lesson": "/ar/projects/deepstatguard/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "else",
+      "status": "conditional",
+      "statement": "Var(aX+bY)=a²Var X+b²Var Y+2abCov(X,Y)",
+      "proof": "بتوسيع مربع المتغير المتمركز تظهر حدّان تربيعيان وحد تغاير. إذا كانت الأوزان عشوائية نستخدم E[Var(Z|W)]+Var(E[Z|W]).",
+      "limit": "ارتباط التنشيطات لا يكفي لحذف عصبون دون خطأ؛ تطابقهما أو حد خطأ موزون مطلوب.",
+      "lesson": "/ar/projects/else/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "fast-face-tracking",
+      "status": "identity",
+      "statement": "IoU=|A∩B|/(|A|+|B|−|A∩B|)",
+      "proof": "مبدأ الشمول والاستبعاد يعطي مساحة الاتحاد؛ التقاطع جزء منه فتكون النسبة ضمن [0,1] إذا الاتحاد موجب.",
+      "limit": "IoU ليس معدل إنذار كاذب أو جودة تتبع شاملة؛ النوافذ المتداخلة تحتاج معايرة مشتركة لا استقلالًا مفترضًا.",
+      "lesson": "/ar/projects/fast-face-tracking/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "fractional-delayed-fault-model",
+      "status": "conditional",
+      "statement": "D_C^α t=t^(1−α)/Γ(2−α), 0<α<1",
+      "proof": "تعريف Caputo يعطي 1/Γ(1−α)∫₀ᵗ(t−s)^−α ds. التكامل t^(1−α)/(1−α)، وعلاقة Γ(2−α)=(1−α)Γ(1−α) تعطي النتيجة.",
+      "limit": "هذا إثبات للتابع t لا لمعادلة الصدع الكسرية المتأخرة أو وجود حلها واستقراره أو دقة التنبؤ الزلزالي.",
+      "lesson": "/ar/projects/fractional-delayed-fault-model/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "fst-architecture-selection",
+      "status": "conditional",
+      "statement": "FWER≤α (ترتيب ثابت، إيقاف عند أول عدم رفض)",
+      "proof": "لتكن j أول فرضية صفرية صحيحة في الترتيب. وقوع أي رفض خاطئ يقتضي الوصول إلى j ورفضها؛ إذن الحدث محتوى في {pⱼ≤α}. صلاحية pⱼ تعطي الاحتمال ≤α دون استقلال الاختبارات.",
+      "limit": "في المستودع اختبار فروق seed×point يستخدم Satterthwaite، وهو تقريبي ما لم يثبت مستوى الاختبار الفردي. البرهان المجرد لا يثبت صلاحية هذا الاختبار بعينة منتهية.",
+      "lesson": "/ar/projects/fst-architecture-selection/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "fuzzymfd",
+      "status": "conditional",
+      "statement": "μ(x)=(x−a)/(c−a) أو (d−x)/(d−c)",
+      "proof": "الاستيفاء الخطي بين (a,0),(c,1),(d,0) يعطي الفرعين، والنطاق [0,1] عندما a<c<d. خارج الحامل صفر.",
+      "limit": "حالات الأكتاف أو عرض صفر تحتاج تعريفًا منفصلًا، والعضوية ليست احتمالًا.",
+      "lesson": "/ar/projects/fuzzymfd/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "fuzzyregkit",
+      "status": "conditional",
+      "statement": "Aα=[c−l(1−α),c+r(1−α)]",
+      "proof": "نحل μ(x)≥α على كل جانب؛ مع l,r>0 يعطي الطرفين. إذا 0<α≤β≤1 فالطرف الأيسر عند β أكبر والأيمن أصغر، فينتج التداخل.",
+      "limit": "عند α=0 نستخدم إغلاق الحامل، لا المجموعة {μ≥0} التي تشمل الكون كله. الانتشار الصفري يحتاج حدًا أو تعريفًا صريحًا. لا يثبت ذلك اتساق جميع مقدرات الحزمة.",
+      "lesson": "/ar/projects/fuzzyregkit/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "fuzzysample",
+      "status": "conditional",
+      "statement": "(C−L,C,C+R), L,R≥0; E[C]=shape×scale for Gamma",
+      "proof": "ترتيب الأطراف يتبع من عدم سلبية الانتشار. لتوزيع Gamma بمقياس b وشكل a، التعويض u=x/b في تكامل العزم يعطي bΓ(a+1)/Γ(a)=ab.",
+      "limit": "معلمة المعدل معكوس المقياس. لا يلزم استقلال C,L,R لترتيب الأطراف، لكنه مهم إذا استُعمل لتفكيك العزوم.",
+      "lesson": "/ar/projects/fuzzysample/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "github-colab-runner",
+      "status": "identity",
+      "statement": "|A∪B|=|A|+|B|−|A∩B|",
+      "proof": "عند جمع العدّين يُحصى التقاطع مرتين، فنطرحه مرة. التغطية يجب أن تكون |completed∩planned|/|planned| لمجموعة خطة غير فارغة.",
+      "limit": "لا تستخدم min(1, unique/planned) بدل التحقق من تطابق معرّفات الخطة؛ قد تعدّ أعمالًا خارج الخطة.",
+      "lesson": "/ar/projects/github-colab-runner/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "jamsml-templates",
+      "status": "definition",
+      "statement": "coverage=|verified∩expected|/|expected|",
+      "proof": "هي نسبة عناصر مطابقة لمجموعة المتطلبات؛ لأن البسط مجموعة جزئية فالنسبة ضمن [0,1].",
+      "limit": "قص العدد بـmin لا يضمن تطابق المعادلات أو الإحالات الفردية؛ تحقق من الهوية وصلاحية الإحالة.",
+      "lesson": "/ar/projects/jamsml-templates/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "kme",
+      "status": "conditional",
+      "statement": "R=P(X>Y)=∫F_Y(x)f_X(x)dx; Var(R̂)=R(1−R)/n",
+      "proof": "بالتوقع الشرطي P(X>Y)=E[P(Y<X|X)]. الاستقلال واستمرارية Y يعطيان F_Y(X). متوسط مؤشرات نجاح مستقلة له تباين برنولي مقسومًا على n.",
+      "limit": "إذا كانت Y ذات كتل نقطية فاستعمل F_Y(x−)، وإذا وجدت تبعية استخدم التوزيع الشرطي. إثبات عام لا تحقق خاص لجميع خصائص KM-exponential.",
+      "lesson": "/ar/projects/kme/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "kwlccharts",
+      "status": "conditional",
+      "statement": "P(T<Q(α/2) or T>Q(1−α/2))=α",
+      "proof": "إذا كانت F_T مستمرة والمئينات الدقيقة تحقق F_T(Q(p))=p، الحدثان متنافيان ومجموع احتماليهما α. عند دفعات مستقلة وحدود ثابتة ARL=1/α.",
+      "limit": "المعلمات المقدرة أو الإحصاء المتقطع أو محاكاة محدودة تغيّر الاحتمال الفعلي.",
+      "lesson": "/ar/projects/kwlccharts/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "latex2word",
+      "status": "definition",
+      "statement": "coverage=|verified editable expected elements|/|expected elements|",
+      "proof": "العد يخص عناصر محددة بالهوية؛ كونها جزءًا من المتطلبات يجعل النسبة محصورة بين 0 و1.",
+      "limit": "لا يكفي عدد المعادلات؛ يجب التأكد من تطابق المحتوى وإمكانية التحرير واتجاه النص.",
+      "lesson": "/ar/projects/latex2word/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "lgbootstrapcontrolchart",
+      "status": "conditional",
+      "statement": "SE(R̄)=s/√m; s²=Σ(Rᵢ−R̄)²/(m−1)",
+      "proof": "لأطوال تشغيل IID مكتملة ذات تباين منتهٍ، Var(R̄)=Var(R)/m. قسمة مجموع المربعات على m−1 تقدير غير متحيز للتباين.",
+      "limit": "قطع التشغيل عند حد أقصى يحوّل متوسطه إلى متوسط مقيّد؛ لا تسمه ARL غير المقيّد دون تقدير يعالج الرقابة.",
+      "lesson": "/ar/projects/lgbootstrapcontrolchart/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "lr-fuzzy-quantile",
+      "status": "conditional",
+      "statement": "Lα=c−lL⁻¹(α); Uα=c+rR⁻¹(α)",
+      "proof": "بحل شرط العضوية لكل جانب باستخدام دالتي شكل تناقصيتين ومعكوس مناسب نحصل على الأطراف. للمثلث المعكوس 1−α.",
+      "limit": "عند أشكال غير صارمة استخدم معكوسًا معمّمًا مع اتفاقية مناسبة. α=0 إغلاق الحامل؛ ليس كمية احتمالية.",
+      "lesson": "/ar/projects/lr-fuzzy-quantile/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "medsent",
+      "status": "identity",
+      "statement": "F1=2TP/(2TP+FP+FN)",
+      "proof": "المتوسط التوافقي لـprecision وrecall يعطي التعبير بالاختزال عند وجود المقامات. لكل فئة احسب TP,FP,FN على نفس التقييم.",
+      "limit": "macro-F1 متوسط F1 للفئات وليس F1 لمتوسط precision وrecall عمومًا. لا استنتاج سريري من التصنيف.",
+      "lesson": "/ar/projects/medsent/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "model-pruning",
+      "status": "identity",
+      "statement": "r=1−N₁/N₀, 0≤N₁≤N₀, N₀>0",
+      "proof": "عدد المحذوف N₀−N₁؛ القسمة على N₀ تعطي النسبة. لشبكة طبقة مخفية كثيفة بعرض h: (d+1)h+(h+1)o مع الانحيازات.",
+      "limit": "الأوزان الصفرية قد تبقى مخزّنة في مصفوفة كثيفة؛ عدد غير الأصفار لا يثبت السرعة أو خطر الفشل.",
+      "lesson": "/ar/projects/model-pruning/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "neural-distribution-transformation",
+      "status": "conditional",
+      "statement": "U=F_X(X)∼Unif(0,1); Y=Q_Y(U)",
+      "proof": "لدالة توزيع مستمرة، تحويل الاحتمال يعطي U منتظمًا؛ للمعكوس المعمّم Q_Y، الحدث Q_Y(U)≤y يكافئ U≤F_Y(y) تقريبًا مؤكدًا، فينتج F_Y.",
+      "limit": "إذا كان الأصل متقطعًا يلزم PIT عشوائي عند الكتل. الصلاحية النظرية للتحويل لا تثبت رتابة شبكة تقريبية أو تغطية نطاقها.",
+      "lesson": "/ar/projects/neural-distribution-transformation/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "nuclear-mass-peel-cqr",
+      "status": "conditional",
+      "statement": "k=ceil((m+1)(1−α)); c=S_(k); P(Y_new∈C)≥1−α",
+      "proof": "بعد تدريب مجمد مستقل عن المعايرة، تكون درجات المعايرة والجديدة قابلة للتبادل. رتبة الدرجة الجديدة منتظمة عند عدم التعادل، ومع التعادل الحد محافظ. اختر k من m درجة (أو +∞ إذا k=m+1) واضبط المجال [qL−c,qU+c].",
+      "limit": "الضمان ليس للـPeel-CQR بعد إعادة تدريب النموذج على بيانات المعايرة أو استقراء c خارج المسافات المدعومة. مثال مضاد: نموذج المعايرة qL=qU=0 وY=0 يعطي c=0، وبعد إعادة التدريب qL=qU=1 يفشل التغطية بالكامل. يلزم إثبات تبادل الدرجات الفعلية.",
+      "lesson": "/ar/projects/nuclear-mass-peel-cqr/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "rremotesensing",
+      "status": "conditional",
+      "statement": "A_ha=N·s²/10000; NDVI=(NIR−Red)/(NIR+Red)",
+      "proof": "لخلايا مربعة متساوية المساحة بالمتري نحسب مجموع مساحاتها ونحول m² إلى هكتار. وبانعكاس غير سالب ومقام موجب، |NIR−Red|≤NIR+Red.",
+      "limit": "الشبكة الجغرافية لا تعطي دائمًا مساحة متساوية. تغير نسبة الصنف يحتاج قناعًا مشتركًا ومرجع تحقق وتصحيح خطأ التصنيف.",
+      "lesson": "/ar/projects/rremotesensing/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "sbmmod",
+      "status": "conditional",
+      "statement": "B̂_ab=e_ab/(n_a n_b) for a≠b",
+      "proof": "في SBM برنولي موجّه مستقل للحواف بين كتلتين مختلفتين، logL=e log p+(N−e)log(1−p). مشتق الصفر يعطي p=e/N، مع حلول حدية عند e=0 أو N.",
+      "limit": "داخل كتلة بلا حلقات N=n_a(n_a−1). نموذج DAG أو تصحيح الدرجة له قيود وإمكان مختلفان؛ لا تعمم MLE البسيط.",
+      "lesson": "/ar/projects/sbmmod/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "seqgrow",
+      "status": "correction",
+      "statement": "FDR=E[V/max(R,1)]; under global null FDR=P(R>0)",
+      "proof": "عندما كل الفرضيات صحيحة V=R؛ لذا FDP يساوي مؤشر وجود رفض. لعتبات تعليمية α,α/3,2α/3 مع p مستقلة منتظمة يكون FDR=1−(1−α)(1−α/3)(1−2α/3)>α لكل 0<α<1.",
+      "limit": "هذه العتبات ليست LORD. تقسيم العينة لا يجعل اختبارًا تكيّفيًا على نفس holdout دقيقًا تلقائيًا. يجب التحقق من نسخة LORD وشروط p تحت تاريخ الاختيار؛ README يذكر قيود null-cleanliness.",
+      "lesson": "/ar/projects/seqgrow/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "shapenovelty",
+      "status": "conditional",
+      "statement": "d²=∫(Q₁*−Q₂*)²du=2(1−ρ)",
+      "proof": "للتوزيعات ذات العزوم الثانية المنتهية وانحراف معياري موجب، Q_i*=(Q_i−μ_i)/σ_i له تكامل صفر وتكامل مربع واحد. توسعة المربع تعطي 2−2∫Q₁*Q₂*.",
+      "limit": "صفر المسافة الدقيقة يعني تساوي الكميات المعيارية تقريبًا في كل مكان، أي علاقة موقع ومقياس موجب. صفر مسافة على شبكة محدودة لا يثبت التكافؤ أو الجدة.",
+      "lesson": "/ar/projects/shapenovelty/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "sismic-v1",
+      "status": "conditional",
+      "statement": "log10 N(M≥m)=a−bm; b=(log10 N₁−log10 N₂)/(m₂−m₁)",
+      "proof": "طرح معادلتي الخط يعطي الميل عندما النقطتان على العلاقة وN₁,N₂>0 وm₂>m₁. هذه هوية ميل وليست مقدرًا كاملًا لمعامل b أو Mc.",
+      "limit": "استخدام نقطتين لا يحدد الاكتمال؛ التغير الزمني في الرصد والتجمع واعتماد الأحداث يجب معالجته.",
+      "lesson": "/ar/projects/sismic-v1/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "srf-s2",
+      "status": "conditional",
+      "statement": "ρ̄=∫ρ(λ)S(λ)dλ/∫S(λ)dλ",
+      "proof": "إذا S غير سالب وتكامله موجب، فهو وزن مطبّع. عند شبكة متساوية خطوة التكامل تلغى في نسبة مجموعين. على شبكة غير منتظمة أضف أوزان التربيع العددي.",
+      "limit": "هذه متوسطات انعكاس وفق نموذج وزن محدد؛ المنتجات الإشعاعية قد تتطلب عوامل إضافية ووحدات متسقة.",
+      "lesson": "/ar/projects/srf-s2/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "statistical-repository",
+      "status": "conditional",
+      "statement": "MSE=Var(T)+(E[T]−θ)²",
+      "proof": "أضف واطرح E[T] داخل مربع الخطأ ثم وسّع؛ الحد المختلط صفر لأن E[T−E[T]]=0.",
+      "limit": "الهوية تتطلب عزمًا ثانيًا منتهيًا؛ المقارنة بين الحزم تتطلب هدفًا وبيانات وخسارة موحدة.",
+      "lesson": "/ar/projects/statistical-repository/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "stresssystems",
+      "status": "conditional",
+      "statement": "R_s:k=Σ_{j=s}^k C(k,j)rʲ(1−r)^(k−j)",
+      "proof": "عند نجاحات مستقلة متساوية الاحتمال، العدد ثنائي الحدين. نجمع احتمالات j≥s. إذا كان حمل Y مشتركًا، فإن شرط Y=y قد يعطي r(y)=P(X>y|Y=y)، فنكامل ذيل binomial الشرطي بدل استعمال المتوسط في القوة.",
+      "limit": "مثال: حمل مشترك يجعل كل العناصر تنجح معًا باحتمال 0.5؛ موثوقية سلسلة من عنصرين 0.5 لا 0.25. استقلال المتانات وحده لا يكفي.",
+      "lesson": "/ar/projects/stresssystems/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "sup-score-growth",
+      "status": "conditional",
+      "statement": "p_MC=(1+#{T_b≥T_obs})/(B+1)",
+      "proof": "إذا كانت T_obs وT_b قابلة للتبادل تحت الصفر، فالرتبة تعطي p محافظًا عند التعادل ودقيقًا على الشبكة دون تعادل. قاعدة +1 تمنع الصفر.",
+      "limit": "في multiplier bootstrap ليست قابلية التبادل التامة تلقائية؛ المعايرة غالبًا تقاربية وتحتاج شروطًا على الملاءمة والمقام وتغطية شبكة المرشحين. لا تُعلن FWER محدود العينة أو اختيار العدد الحقيقي دون برهان إضافي.",
+      "lesson": "/ar/projects/sup-score-growth/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "tpl-grl-ss-model",
+      "status": "conditional",
+      "statement": "R_k=E[F_Y(X)^k]",
+      "proof": "شرط X=x، للأحمال IID مستقلة عن X واحتمال النجاح F_Y(x) في الحالة المستمرة، احتمال نجاح الجميع حاصل ضرب k عوامل. ثم نأخذ التوقع.",
+      "limit": "الاستقلال الشرطي وحده لا يكفي لاستعمال F_Y غير الشرطية؛ إذا اعتمد الحمل على X استخدم F_{Y|X=x}. هذا لا يثبت خصائص TPL–GRL الخاصة.",
+      "lesson": "/ar/projects/tpl-grl-ss-model/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "uniti-python",
+      "status": "conditional",
+      "statement": "P(l<X≤u)=F(u)−F(l); μ=logit⁻¹(η)",
+      "proof": "فرق CDF من طرح الحدثين المتداخلين. exp(η)>0، ولذلك exp(η)/(1+exp(η)) بين صفر وواحد. للإمكان مع رقابة مجالية نستعمل كتلة المجال، لا كثافة نقطة.",
+      "limit": "الرقابة تحتاج آلية ملائمة؛ قيم الصفر والواحد تتطلب تعريفًا مناسبًا للنموذج، وليس قصّها تعسفيًا.",
+      "lesson": "/ar/projects/uniti-python/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "unittrans",
+      "status": "conditional",
+      "statement": "h(x)=1/(1+x); h⁻¹(y)=1/y−1; h′(x)=−1/(1+x)²",
+      "proof": "حل y(1+x)=1 يعزل x، والاشتقاق بقوة −1 يعطي الإشارة السالبة. تحويل آخر h₂=x/(1+x)=1−h له معكوس مختلف.",
+      "limit": "الموسوعة تستخدم h₂ بينما صفحة المنهجية تستخدم h؛ كلاهما صحيح لكن يجب تسمية كل منهما بوضوح وعدم تبديل اتجاه CDF.",
+      "lesson": "/ar/projects/unittrans/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "unittransformdist",
+      "status": "conditional",
+      "statement": "G(y)=1−F_X(1/y−1); g(y)=f_X(1/y−1)/y²",
+      "proof": "لـX موجب مستمر و0<y<1، التحويل تنازلي فيعكس المتباينة. اشتقاق G باستعمال السلسلة يعطي كثافة موجبة؛ بالتعويض x=1/y−1 يتكامل g إلى 1.",
+      "limit": "إذا كان X ذا ذرات، نستخدم حد CDF الأيسر عند نقطة المعكوس؛ لا نطبق كثافة مستمرة على الذرات.",
+      "lesson": "/ar/projects/unittransformdist/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "xgamma",
+      "status": "conditional",
+      "statement": "f=θ²/(1+θ)(1+θx²/2)e^(−θx); μ=(θ+3)/(θ(1+θ)); σ²=(θ²+8θ+3)/(θ²(1+θ)²)",
+      "proof": "نمزج Exp(rate θ) وGamma(shape 3, rate θ) بوزنين θ/(1+θ),1/(1+θ). جمع الكثافات يثبت الصيغة والتطبيع؛ متوسطا المكونين 1/θ و3/θ وعزماهما الثانيان 2/θ² و12/θ². بطرح مربع المتوسط نحصل على التباين.",
+      "limit": "هذا XGamma القياسي المعروف، لا يثبت تعميمات XGD ولا الجدة. AIC يتطلب نفس البيانات وإمكانات قابلة للمقارنة.",
+      "lesson": "/ar/projects/xgamma/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    },
+    {
+      "slug": "xgd",
+      "status": "correction",
+      "statement": "MSE_B=B⁻¹Σ(θ̂_b−θ)²=B⁻¹Σ(θ̂_b−θ̄)²+(θ̄−θ)²",
+      "proof": "نوسع مربع θ̂_b−θ̄+θ̄−θ؛ مجموع الانحرافات عن θ̄ صفر. المقام B في هذه الهوية، وليس B−1. RMSE جذر MSE.",
+      "limit": "في الدرس e_b يعني خطأ التقدير في البرهان لكنه يستخدم كقيمة تقدير في المثال. نميز θ̂_b عن e_b=θ̂_b−θ. لا نحسب θ مرتين من الخطأ، ولا نحذف حالات فشل التحسين.",
+      "lesson": "/ar/projects/xgd/method/",
+      "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
+    }
+  ]
+}
