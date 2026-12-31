@@ -1,0 +1,1462 @@
+{
+  "version": "3.4",
+  "reviewed_scope": "preliminary concept checks only, not independent certification",
+  "entries": [
+    {
+      "route": "/projects/aemt-oscp/",
+      "stage": "pending-full",
+      "topic": "aemt-oscp — مقدمة",
+      "review": "تخيل أنك تحسب متوسط كل عمود في مصفوفة كبيرة. إذا كانت الأعمدة مستقلة يمكن لعاملين حساب أعمدة مختلفة في الوقت نفسه. لكن فتح الخيوط وتبادل النتائج لهما تكلفة؛ لذلك لا نستنتج أن زيادة العمال تعني دائمًا تقليل الزمن. هذه الأرقام تعليمية؛ لا تثبت تسريع إطار AEMT-OSCP على جهاز بعينه. افصل زمن التهيئة عن الحساب وأبلغ عن المعالج والمترجم.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/aemt-oscp/method/",
+      "stage": "pending-full",
+      "topic": "aemt-oscp — منهجية",
+      "review": "T₁ زمن التنفيذ بعامل واحد، وTₚ زمن التنفيذ باستعمال p عاملًا. التسريع Sₚ يقيس كم مرة أصبح العمل أسرع، والكفاءة Eₚ تقيس نسبة التسريع إلى عدد العمال. هذه الأرقام تعليمية؛ لا تثبت تسريع إطار AEMT-OSCP على جهاز بعينه. افصل زمن التهيئة عن الحساب وأبلغ عن المعالج والمترجم.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/aemt-oscp/example/",
+      "stage": "pending-full",
+      "topic": "aemt-oscp — مثال",
+      "review": "قِس 12 ثانية بعامل و4 ثوان بأربعة عمال. التسريع 3، وليس 4. الزمن المثالي دون تكلفة إضافية كان 3 ثوان، والفرق ثانية واحدة في هذه المقارنة. هذه الأرقام تعليمية؛ لا تثبت تسريع إطار AEMT-OSCP على جهاز بعينه. افصل زمن التهيئة عن الحساب وأبلغ عن المعالج والمترجم.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/artificial-neural-network-analysis-using-statistical-approaches/",
+      "stage": "pending-full",
+      "topic": "artificial-neural-network-analysis-using-statistical-approaches — مقدمة",
+      "review": "الشبكة المدربة تعطي تنبؤًا لكل مدخل، لكن الباحث يريد معرفة أي الوحدات يمكن حذفها أو تعديلها دون إفساد الأداء. التدريب يجيب عن كيفية تقليل الخسارة، بينما التدقيق الإحصائي يقارن أثر تعديل محدد على بيانات لم تدخل في اختيار ذلك التعديل. المثال يشرح المقارنة المزدوجة عمومًا، وليس وصفًا لجميع اختبارات annstat أو إثباتًا لتفوقها. انظر المقال والكود الأصلي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/artificial-neural-network-analysis-using-statistical-approaches/method/",
+      "stage": "pending-full",
+      "topic": "artificial-neural-network-analysis-using-statistical-approaches — منهجية",
+      "review": "Lᵢ⁽⁰⁾ خسارة المرجع للمشاهدة i، وLᵢ⁽¹⁾ خسارتها بعد التعديل. الفرق المزدوج dᵢ يحتفظ بالمقارنة على الحالة نفسها، بدل مقارنة متوسطين على عينتين غير متطابقتين. المثال يشرح المقارنة المزدوجة عمومًا، وليس وصفًا لجميع اختبارات annstat أو إثباتًا لتفوقها. انظر المقال والكود الأصلي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/artificial-neural-network-analysis-using-statistical-approaches/example/",
+      "stage": "pending-full",
+      "topic": "artificial-neural-network-analysis-using-statistical-approaches — مثال",
+      "review": "إذا كانت خسائر المرجع [0.1,0.4,0.2,0.3] وخسائر التعديل [0.2,0.3,0.2,0.5]، فالفروق [0.1,−0.1,0,0.2] ومتوسطها 0.05. حالة تحسنت وأخرى تدهورت رغم المتوسط الصغير. المثال يشرح المقارنة المزدوجة عمومًا، وليس وصفًا لجميع اختبارات annstat أو إثباتًا لتفوقها. انظر المقال والكود الأصلي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/",
+      "stage": "pending-full",
+      "topic": "attention-based-multi-asset-forecasting-with-news-driven-criteria — مقدمة",
+      "review": "لدينا أسعار أو عوائد عدة أصول مع أخبار تظهر في أوقات مختلفة. المطلوب استخدام المعلومات المتاحة حتى لحظة التنبؤ فقط. إذا تسرب خبر نُشر بعد هذه اللحظة، قد يبدو النموذج دقيقًا في الماضي ويفشل عند تشغيله. لا تستخدم تقسيمًا عشوائيًا يخفي ترتيب الزمن. وزن الانتباه ليس دليلًا سببيًا، والمثال لا يمثل نتائج النموذج الأصلي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/method/",
+      "stage": "pending-full",
+      "topic": "attention-based-multi-asset-forecasting-with-news-driven-criteria — منهجية",
+      "review": "aᵢ وزن انتباه غير سالب مجموع الأوزان واحد؛ vᵢ تمثيل عددي للمعلومة. الجمع الموزون ينتج سياقًا، وليس بالضرورة تفسيرًا سببيًا لأهمية الخبر. لا تستخدم تقسيمًا عشوائيًا يخفي ترتيب الزمن. وزن الانتباه ليس دليلًا سببيًا، والمثال لا يمثل نتائج النموذج الأصلي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/attention-based-multi-asset-forecasting-with-news-driven-criteria/example/",
+      "stage": "pending-full",
+      "topic": "attention-based-multi-asset-forecasting-with-news-driven-criteria — مثال",
+      "review": "0.75×0.02=0.015، و0.25×(−0.01)=−0.0025. المجموع 0.0125. إذا عكسنا الوزنين فالناتج −0.0025. لا تستخدم تقسيمًا عشوائيًا يخفي ترتيب الزمن. وزن الانتباه ليس دليلًا سببيًا، والمثال لا يمثل نتائج النموذج الأصلي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bayesian-estimation-for-topp-leone-distribution/",
+      "stage": "pending-full",
+      "topic": "bayesian-estimation-for-topp-leone-distribution — مقدمة",
+      "review": "إذا كانت البيانات نسبًا بين صفر وواحد، فإن توزيعًا محدود الدعم قد يكون مناسبًا. في التحليل البايزي لا نكتفي بقيمة واحدة لمعلمة الشكل؛ نبدأ بتوزيع قبلي ونحدثه باستخدام مشاهدات فعلية، ثم نختار قرارًا يتفق مع دالة الخسارة. هذه حالة تعليمية مترافقة، وليست إعادة تنفيذ المقدرات الستة عشر. راجع تعريف التوزيع القبلي والخسارة في الدراسة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bayesian-estimation-for-topp-leone-distribution/method/",
+      "stage": "pending-full",
+      "topic": "bayesian-estimation-for-topp-leone-distribution — منهجية",
+      "review": "θ معلمة شكل موجبة، وπ(θ) كثافتها القبلية، وL(θ;x) دالة الإمكان. التوزيع البعدي يساوي حاصل ضرب القبلي والإمكان بعد التطبيع. هذه حالة تعليمية مترافقة، وليست إعادة تنفيذ المقدرات الستة عشر. راجع تعريف التوزيع القبلي والخسارة في الدراسة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bayesian-estimation-for-topp-leone-distribution/example/",
+      "stage": "pending-full",
+      "topic": "bayesian-estimation-for-topp-leone-distribution — مثال",
+      "review": "لـ x=0.5، وقبلي Gamma(2,1)، لدينا x(2−x)=0.75، والبعدي Gamma(3,1−log(0.75)). المتوسط البعدي تحت الخسارة التربيعية ≈2.33. هذه حالة تعليمية مترافقة، وليست إعادة تنفيذ المقدرات الستة عشر. راجع تعريف التوزيع القبلي والخسارة في الدراسة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bkwg/",
+      "stage": "pending-full",
+      "topic": "bkwg — مقدمة",
+      "review": "التوزيع الأساسي قد لا يصف التواءً أو ذيلًا أو شكل خطر معينًا. يمكن تركيب دوال توزيع رتيبة فوق G لإضافة معلمات شكل، لكن المرونة ليست ضمانًا للتحسن: كل معلمة إضافية تحتاج بيانات كافية وتقديرًا قابلًا للتحديد. لا تكفي أفضل قيمة إمكان لإثبات جدة العائلة أو تحديد معلماتها. المقارنة يجب أن تحترم نماذج الحدود والمتداخلات وتوثيق الحزمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bkwg/method/",
+      "stage": "pending-full",
+      "topic": "bkwg — منهجية",
+      "review": "G دالة التوزيع الأساسية، وa,b معاملا Kumaraswamy، وα,β معاملا Beta. نبدأ بتحويل G إلى H ثم نطبق دالة بيتا المنتظمة I. لا تكفي أفضل قيمة إمكان لإثبات جدة العائلة أو تحديد معلماتها. المقارنة يجب أن تحترم نماذج الحدود والمتداخلات وتوثيق الحزمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bkwg/example/",
+      "stage": "pending-full",
+      "topic": "bkwg — مثال",
+      "review": "إذا G(x)=0.5 وa=b=2، نحصل على H=1−(1−0.25)²=0.4375. إذا α=β=1 تصبح F=H. وإذا كانت المعلمات الأربع تساوي 1 نستعيد G. لا تكفي أفضل قيمة إمكان لإثبات جدة العائلة أو تحديد معلماتها. المقارنة يجب أن تحترم نماذج الحدود والمتداخلات وتوثيق الحزمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bootqcc/",
+      "stage": "pending-full",
+      "topic": "bootqcc — مقدمة",
+      "review": "في المصنع نريد اكتشاف تغير عملية مستقرة، لا إعلان إنذار لكل تذبذب عشوائي. نبني حدودًا من المرحلة الأولى ونطبقها على عينات جديدة في المرحلة الثانية. البوتستراب المعلمي يسمح بمحاكاة الإحصاء حتى عندما لا يكون توزيعه النظري بسيطًا. الحدود المقدرة لا تضمن α نظريًا دون تحقق. هذه مبادئ تعليمية، وتفاصيل الكميات والطرائق في حزمة bootqcc.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bootqcc/method/",
+      "stage": "pending-full",
+      "topic": "bootqcc — منهجية",
+      "review": "T إحصاء العينة، وqα كمية توزيع T تحت العملية المرجعية. متوسط طول التشغيل ARL هو متوسط عدد الدفعات حتى أول إنذار. الحدود المقدرة لا تضمن α نظريًا دون تحقق. هذه مبادئ تعليمية، وتفاصيل الكميات والطرائق في حزمة bootqcc.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bootqcc/example/",
+      "stage": "pending-full",
+      "topic": "bootqcc — مثال",
+      "review": "إذا كان احتمال الإنذار لكل دفعة مستقلة 0.01، فمتوسط طول التشغيل تحت الاستقرار 100 دفعة. إذا كانت الحدود [4,8] وظهر T=9 نسجل أول إنذار. الحدود المقدرة لا تضمن α نظريًا دون تحقق. هذه مبادئ تعليمية، وتفاصيل الكميات والطرائق في حزمة bootqcc.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/bootqcc/phase-one/",
+      "stage": "preliminary-concept",
+      "topic": "1. Phase I — bootstrap limits",
+      "review": "ثبّت تعريف الإحصاء وحجم الدفعة، وأعد المحاكاة مع تقدير المعلمات في حلقة خارجية. عدد الذيل ليس خطأً معياريًا لقيمة المئين نفسها.",
+      "calculation": "B=2000; α=0.02; Bα/2=20; SD=√(2000·0.01·0.99)≈4.45",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/bootqcc/phase-two/",
+      "stage": "preliminary-concept",
+      "topic": "2. Phase II — run length",
+      "review": "العلاقة تفترض إشارات مستقلة باحتمال ثابت وحدودًا ثابتة. ادرس الرقابة الزمنية والاعتماد بين الدفعات بدل حذف التجارب التي لم تطلق إنذارًا.",
+      "calculation": "p=0.02; g=50; P(T≤50)=1−0.98^50≈0.636; E[T]=50",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/codeanalyzer/",
+      "stage": "pending-full",
+      "topic": "codeanalyzer — مقدمة",
+      "review": "وجود صنف C++ كبير لا يعني أنه بطيء. التحليل الساكن يقرأ التعريفات والبنية دون تشغيل، أما التوقيت فيتطلب برنامجًا قابلًا للتنفيذ ومدخلات محددة. نحتاج الفصل بين ما استخرجناه من النص وما قسناه فعليًا. لا تفترض أن مسح التعبيرات النصية يعادل محلل C++ كاملًا، ولا تخلط زمن التحليل بزمن التطبيق.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/codeanalyzer/method/",
+      "stage": "pending-full",
+      "topic": "codeanalyzer — منهجية",
+      "review": "tᵢ زمن التكرار i، ووسيط الأزمنة أقل تأثرًا بقيمة شاذة من المتوسط. تعريف الصنف لا يكشف عدد مرات استدعاء دواله أثناء التشغيل. لا تفترض أن مسح التعبيرات النصية يعادل محلل C++ كاملًا، ولا تخلط زمن التحليل بزمن التطبيق.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/codeanalyzer/example/",
+      "stage": "pending-full",
+      "topic": "codeanalyzer — مثال",
+      "review": "افصل ملف C++ يحتوي صنفين ودالة رئيسية، وسجل قائمة التعريفات التي اكتشفها الماسح؛ ثم شغّل برنامج توقيت مستقل على نفس المدخل أربع مرات وسجل النتائج. لا تفترض أن مسح التعبيرات النصية يعادل محلل C++ كاملًا، ولا تخلط زمن التحليل بزمن التطبيق.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/cppdep/",
+      "stage": "pending-full",
+      "topic": "cppdep — مقدمة",
+      "review": "عندما يعتمد ملف على عدة ملفات أخرى، قد يؤثر تغيير ملف واحد في البناء أو تصميم الوحدات. نمثل كل ملف بعقدة وكل علاقة اعتماد بسهم. نستخدم الرسم لتلخيص بنية المشروع بدل قراءة كل الملفات يدويًا. تطبيع الاعتماد نموذج مبسط، وليس إثباتًا أن التنفيذ يتبع سلسلة ماركوف. راجع تعريفات الحزمة قبل التقدير.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/cppdep/method/",
+      "stage": "pending-full",
+      "topic": "cppdep — منهجية",
+      "review": "Aᵢⱼ=1 إذا كان i يعتمد مباشرة على j. إذا طبعنا كل صف بقسمة عناصره على مجموع الصف نحصل، للصفوف غير الصفرية، على مصفوفة انتقال بسيطة. تطبيع الاعتماد نموذج مبسط، وليس إثباتًا أن التنفيذ يتبع سلسلة ماركوف. راجع تعريفات الحزمة قبل التقدير.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/cppdep/example/",
+      "stage": "pending-full",
+      "topic": "cppdep — مثال",
+      "review": "ارسم A→B، A→C، B→C. عدد الأسهم 3، وصف A هو [0,0.5,0.5] بترتيب A,B,C. العقدة C بلا مخرج فتحتاج قاعدة خاصة إذا استعملنا سلسلة ماركوف. تطبيع الاعتماد نموذج مبسط، وليس إثباتًا أن التنفيذ يتبع سلسلة ماركوف. راجع تعريفات الحزمة قبل التقدير.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/currency-calculator/",
+      "stage": "pending-full",
+      "topic": "currency-calculator — مقدمة",
+      "review": "الهدف التعليمي هو تجنب خلط عدد الوحدات بقيمتها. عند ضرب مبلغ بسعر تحويل نحتاج معرفة اتجاه السعر ووحدته وتاريخ صلاحيته؛ إذا عكسنا الاتجاه نستعمل القسمة بدل الضرب. المعدل هنا افتراضي، ولا توجد معلومة عن سعر الصرف الفعلي أو سياسة نقدية حالية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/currency-calculator/method/",
+      "stage": "pending-full",
+      "topic": "currency-calculator — منهجية",
+      "review": "x مبلغ بالوحدة الأولى، وr عدد وحدات الثانية لكل وحدة أولى. الناتج y=xr. سياسة التقريب تتحدد وفق التطبيق. المعدل هنا افتراضي، ولا توجد معلومة عن سعر الصرف الفعلي أو سياسة نقدية حالية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/currency-calculator/example/",
+      "stage": "pending-full",
+      "topic": "currency-calculator — مثال",
+      "review": "اختبر إدخال 25 ومعدل 4، ثم 0 ومعدل 4، ثم معدل صفر في التحويل العكسي (غير معرف). احتفظ بالقيمة قبل التقريب. المعدل هنا افتراضي، ولا توجد معلومة عن سعر الصرف الفعلي أو سياسة نقدية حالية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/deepdistg/",
+      "stage": "pending-full",
+      "topic": "deepdistg — مقدمة",
+      "review": "نعرف في المحاكاة آلية توليد البيانات، ولذلك نستطيع قياس سلوك طريقة التمييز عند تغير حجم العينة أو تشابه النماذج. في البيانات الحقيقية لا نعرف التوزيع الصحيح؛ المحاكاة تختبر سيناريوهات محددة ولا تحسم كل الحالات. الأرقام تعليمية، ولا تمثل نتائج DeepDistG. اذكر آليات التوليد والبذور والتكرارات.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/deepdistg/method/",
+      "stage": "pending-full",
+      "topic": "deepdistg — منهجية",
+      "review": "R عدد التكرارات المستقلة، وIᵣ مؤشر اختيار النموذج الصحيح في تكرار تحت مولد معلوم. متوسط المؤشرات يقدر احتمال نجاح قاعدة الاختيار. الأرقام تعليمية، ولا تمثل نتائج DeepDistG. اذكر آليات التوليد والبذور والتكرارات.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/deepdistg/example/",
+      "stage": "pending-full",
+      "topic": "deepdistg — مثال",
+      "review": "قارن سيناريوهين لهما 80/100 و800/1000 نجاح؛ كلاهما 80%، لكن الخطأ التقريبي 0.04 و0.01265. الأرقام تعليمية، ولا تمثل نتائج DeepDistG. اذكر آليات التوليد والبذور والتكرارات.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/deepstatguard/",
+      "stage": "pending-full",
+      "topic": "deepstatguard — مقدمة",
+      "review": "عندما نختبر مصنفًا على عينة محدودة، لا تكفي الدقة المشاهدة لتأكيد حد الخطر الحقيقي. نحتاج تصميمًا مستقلًا وعتبة محددة مسبقًا وحدودًا صالحة تحت الافتراضات. هذه حالة صفر أخطاء في اختبار مستقل ثابت الحجم؛ ليست ضمانًا للسلامة العامة أو طريقة للتوقف الاختياري. عند وجود أخطاء نحتاج حدود ثنائي الحدين المناسبة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/deepstatguard/method/",
+      "stage": "pending-full",
+      "topic": "deepstatguard — منهجية",
+      "review": "n عدد المشاهدات المستقلة، وp احتمال الخطأ الحقيقي، وU الحد الأعلى الدقيق في حالة صفر أخطاء، وδ احتمال الذيل المخصص. هذه حالة صفر أخطاء في اختبار مستقل ثابت الحجم؛ ليست ضمانًا للسلامة العامة أو طريقة للتوقف الاختياري. عند وجود أخطاء نحتاج حدود ثنائي الحدين المناسبة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/deepstatguard/example/",
+      "stage": "pending-full",
+      "topic": "deepstatguard — مثال",
+      "review": "عند n=100 وδ=0.025 نحصل على U≈0.0362. عند n=10 نحصل على U≈0.3085، رغم أن الدقة المشاهدة في الحالتين 100%. هذه حالة صفر أخطاء في اختبار مستقل ثابت الحجم؛ ليست ضمانًا للسلامة العامة أو طريقة للتوقف الاختياري. عند وجود أخطاء نحتاج حدود ثنائي الحدين المناسبة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/else/",
+      "stage": "pending-full",
+      "topic": "else — مقدمة",
+      "review": "الوحدة المخفية تحوّل المدخل إلى قيمة جديدة ثم تساهم في المخرج. يمكن اختبار أثر حذف وحدة، أو فحص خصائص مجموع موزون من متغيرات عشوائية. هاتان مسألتان مختلفتان رغم أن كليهما مرتبط بالشبكات. الحذف قد يغير تفاعلات الوحدات. راجع افتراضات كل دفتر من الدفترين، ولا تستعمل صيغة الأوزان الثابتة عشوائيًا.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/else/method/",
+      "stage": "pending-full",
+      "topic": "else — منهجية",
+      "review": "إذا كان X وY مستقلين بمتوسط صفر وتباين واحد، فإن Z=aX+bY له متوسط صفر وتباين a²+b² عندما يكون الوزنان ثابتين. الحذف قد يغير تفاعلات الوحدات. راجع افتراضات كل دفتر من الدفترين، ولا تستعمل صيغة الأوزان الثابتة عشوائيًا.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/else/example/",
+      "stage": "pending-full",
+      "topic": "else — مثال",
+      "review": "إذا a=2 وb=3، فالتباين 4+9=13. في حال حذف Y يصبح التباين 4. هذه مقارنة رياضية مبسطة، لا خسارة شبكة فعلية. الحذف قد يغير تفاعلات الوحدات. راجع افتراضات كل دفتر من الدفترين، ولا تستعمل صيغة الأوزان الثابتة عشوائيًا.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/else/dle1/",
+      "stage": "preliminary-concept",
+      "topic": "3. DLE1 — hidden unit merging",
+      "review": "المثال يبيّن أن الارتباط العالي لا يضمن المساواة. اختبر توزيع الفروق عبر مدخلات مستقلة وكل مخارج الشبكة قبل اعتبار الدمج مكافئًا.",
+      "calculation": "v₁=2; v₂=−0.5; h₁=3; h₂=2.8; old=4.6; merged=4.5; Δ=−0.1",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/else/weighted-normal/",
+      "stage": "preliminary-concept",
+      "topic": "4. Randomly weighted normals",
+      "review": "التوزيع غير الشرطي مزيج طبيعي وقد لا يكون طبيعيًا. إذا لم يكن المتوسط الشرطي صفرًا، أضف تباين المتوسط الشرطي وفق قانون التباين الكلي.",
+      "calculation": "P(W=0)=P(W=1/2)=1/2; Var(X)=Var(Y)=1; E[Var(Z|W)]=(1+0.5)/2=0.75",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fast-face-tracking/",
+      "stage": "pending-full",
+      "topic": "fast-face-tracking — مقدمة",
+      "review": "الفيديو سلسلة من صور. الكشف يحدد مكان وجه أو جسم في إطار، والتتبع يربط المشاهدات عبر الزمن، والتصنيف يحدد الفئة. النجاح في إحدى المهام لا يضمن نجاح الأخريين؛ قد نكتشف صندوقًا جيدًا لكن نربط الهوية الخطأ. المثال لا يثبت أداء الكشف أو التتبع. استخدم فيديوهات مصرحًا بها، واحترم خصوصية الأشخاص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fast-face-tracking/method/",
+      "stage": "pending-full",
+      "topic": "fast-face-tracking — منهجية",
+      "review": "مقياس IoU يقارن مساحة تقاطع صندوقين بمساحة اتحادهما. لا يساوي نسبة الدقة الإجمالية ولا مقياس إنذار كاذب. المثال لا يثبت أداء الكشف أو التتبع. استخدم فيديوهات مصرحًا بها، واحترم خصوصية الأشخاص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fast-face-tracking/example/",
+      "stage": "pending-full",
+      "topic": "fast-face-tracking — مثال",
+      "review": "احسب IoU لتقاطع 60 ثم 80 مع نفس المساحتين: 0.429 ثم 0.667. عند عتبة 0.5 يتغير قرار المطابقة الهندسية. المثال لا يثبت أداء الكشف أو التتبع. استخدم فيديوهات مصرحًا بها، واحترم خصوصية الأشخاص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fast-face-tracking/swift-mo/",
+      "stage": "preliminary-concept",
+      "topic": "5. SWIFT-MO — scan calibration",
+      "review": "النوافذ الفعلية متداخلة وتابعة؛ المثال مستقل للتوضيح فقط. استخدم خلفيات منفصلة لمعايرة عملية المسح كاملة، ثم اختبرها على فيديوهات مصرح بها.",
+      "calculation": "m=10; p=0.01; P(any)=1−0.99^10≈0.0956",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fractional-delayed-fault-model/",
+      "stage": "pending-full",
+      "topic": "fractional-delayed-fault-model — مقدمة",
+      "review": "النموذج البسيط قد يجعل معدل تغير الحالة تابعًا لقيمتها الحالية وحدها. لكن نموذجًا بحثيًا للفوالق المتفاعلة يمكن أن يمثل تأثير تاريخ الإجهاد وتأخر انتقاله وتمزقات تغير الحالة. هذه خيارات نمذجة يجب اختبارها لا قوانين تنبؤ مؤكدة بالزلازل. المثال الرياضي ليس معادلة الفالق الكاملة. لا يستعمل النموذج كتنبؤ زلزالي تشغيلي دون تحقق خارجي صارم.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fractional-delayed-fault-model/method/",
+      "stage": "pending-full",
+      "topic": "fractional-delayed-fault-model — منهجية",
+      "review": "Dᵅ_C مشتقة Caputo لرتبة 0<α<1. تكاملها يزن مشتقة الحالة السابقة بنواة زمنية؛ τ تأخر موجب يحدد وقت القيمة المتأخرة. المثال الرياضي ليس معادلة الفالق الكاملة. لا يستعمل النموذج كتنبؤ زلزالي تشغيلي دون تحقق خارجي صارم.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fractional-delayed-fault-model/example/",
+      "stage": "pending-full",
+      "topic": "fractional-delayed-fault-model — مثال",
+      "review": "قارن حساب المشتقة الكسرية عند t=1 وt=4: نحو 1.1284 و2.2568. هذه ذاكرة للمسار، وليست نتيجة فالق حقيقي. المثال الرياضي ليس معادلة الفالق الكاملة. لا يستعمل النموذج كتنبؤ زلزالي تشغيلي دون تحقق خارجي صارم.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fst-architecture-selection/",
+      "stage": "pending-full",
+      "topic": "fst-architecture-selection — مقدمة",
+      "review": "إذا أضفنا وحدات حتى نحصل على تحسين عشوائي، فقد نختار بنية أعقد بلا دليل حقيقي. الاختبار التسلسلي بترتيب ثابت يحدد ترتيب الفرضيات مسبقًا وقاعدة توقف، بدل اختبار عدد غير محدود ثم عرض الناجح فقط. لا تتساوى FST مع اختبار كل المرشحين عند 5% دون توقف. المثال ليس نتائج مشروع اختيار البنية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fst-architecture-selection/method/",
+      "stage": "pending-full",
+      "topic": "fst-architecture-selection — منهجية",
+      "review": "H₁,H₂,... فرضيات مرتبة مسبقًا، وpⱼ قيمة الاختبار الصحيحة عند المرحلة j. قاعدة FST التعليمية تستمر فقط ما دام الاختبار السابق قد رفض. لا تتساوى FST مع اختبار كل المرشحين عند 5% دون توقف. المثال ليس نتائج مشروع اختيار البنية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fst-architecture-selection/example/",
+      "stage": "pending-full",
+      "topic": "fst-architecture-selection — مثال",
+      "review": "عند α=0.05 وقيم [0.01,0.03,0.12,0.001]، نرفض الأول والثاني ونتوقف عند الثالث. لا نستخدم الرابع رغم قيمته الصغيرة. لا تتساوى FST مع اختبار كل المرشحين عند 5% دون توقف. المثال ليس نتائج مشروع اختيار البنية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzymfd/",
+      "stage": "pending-full",
+      "topic": "fuzzymfd — مقدمة",
+      "review": "في اللغة اليومية نقول إن درجة حرارة ما دافئة بدرجات مختلفة. المجموعة الضبابية تعطي لكل قيمة درجة توافق بين صفر وواحد. هذه الدرجة لا تعني تلقائيًا احتمال وقوع القيمة؛ إنها وصف لعضوية محددة بحسب تعريف الباحث. درجة الانتماء ليست احتمالًا. تختلف دوال الانتماء وقواعد إزالة الضبابية، ويجب تسجيل اختيارك.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzymfd/method/",
+      "stage": "pending-full",
+      "topic": "fuzzymfd — منهجية",
+      "review": "في الانتماء المثلثي تحدد a,c,d الطرف الأيسر والقمة والطرف الأيمن، حيث a<c<d. الدرجة ترتفع خطيًا إلى واحد ثم تهبط إلى صفر. درجة الانتماء ليست احتمالًا. تختلف دوال الانتماء وقواعد إزالة الضبابية، ويجب تسجيل اختيارك.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzymfd/example/",
+      "stage": "pending-full",
+      "topic": "fuzzymfd — مثال",
+      "review": "احسب درجات x=5,10,15,20,25,30,35. الناتج [0,0,0.5,1,0.5,0,0]. رسمها ينتج مثلثًا. درجة الانتماء ليست احتمالًا. تختلف دوال الانتماء وقواعد إزالة الضبابية، ويجب تسجيل اختيارك.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzyregkit/",
+      "stage": "pending-full",
+      "topic": "fuzzyregkit — مقدمة",
+      "review": "أحيانًا يوصف القياس بمجال وقيمة مركزية، مثل تقدير 20 مع حدود 18 و25. الانحدار التقليدي يتنبأ برقم، بينما الانحدار الضبابي قد يتنبأ بمركز وانتشار أو بمجموعة α-cuts. المهم ألا تتحول الحدود إلى قيم متقاطعة أو انتشار سالب. المقياس المبسط ليس جميع مقاييس الحزمة. لا تخلط α-cut مع فاصل تنبؤ أو ثقة، ولا تنسب أداءً لم يُقَس.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzyregkit/method/",
+      "stage": "pending-full",
+      "topic": "fuzzyregkit — منهجية",
+      "review": "للعدد الضبابي المثلثي (l,c,u)، مقطع مستوى α هو المجال [l+α(c−l),u−α(u−c)]. α درجة انتماء وليست مستوى ثقة إحصائي. المقياس المبسط ليس جميع مقاييس الحزمة. لا تخلط α-cut مع فاصل تنبؤ أو ثقة، ولا تنسب أداءً لم يُقَس.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzyregkit/example/",
+      "stage": "pending-full",
+      "topic": "fuzzyregkit — مثال",
+      "review": "قارن تنبؤًا مثلثيًا (17,21,26) بالحقيقة (18,20,25): أخطاء الأطراف [−1,1,1] ومتوسط مربعاتها 1 في مقياس تعليمي متساوي الأوزان. المقياس المبسط ليس جميع مقاييس الحزمة. لا تخلط α-cut مع فاصل تنبؤ أو ثقة، ولا تنسب أداءً لم يُقَس.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzyregkit/data/",
+      "stage": "preliminary-concept",
+      "topic": "6. Fuzzy observations and α-cuts",
+      "review": "الانتشار الأيسر 2 والأيمن 4. لا تفسر α كاحتمال أو مستوى ثقة. ارفض البيانات التي تحتوي أطرافًا غير مرتبة قبل الملاءمة.",
+      "calculation": "(l,c,u)=(4,6,10); A₀.₂₅=[4.5,9]; A₀.₇₅=[5.5,7]",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/",
+      "stage": "preliminary-concept",
+      "topic": "7. Model family selection",
+      "review": "استخدم تقسيمًا موحدًا، وقيّم صلاحية المقاطع والاحتواء. لا يُختار النموذج النهائي باستخدام الاختبار النهائي.",
+      "calculation": "A: RMSE=1.0, width=8; B: RMSE=1.2, width=3; neither dominates",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/metrics/",
+      "stage": "preliminary-concept",
+      "topic": "8. Fuzzy interval metrics",
+      "review": "إذا كان الاتحاد صفري العرض فالنسبة غير معرفة دون اصطلاح صريح. قارن أيضًا العرض والاحتواء على مستويات عضوية متعددة.",
+      "calculation": "A=[2,8]; B=[5,10]; intersection=3; union=8; IoU=3/8=0.375",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/comparison/",
+      "stage": "preliminary-concept",
+      "topic": "9. Cross-validation design",
+      "review": "اختيار المعلمات داخل طيات التدريب يحتاج تحققًا داخليًا. لا تعامل نتائج الطيات المتداخلة كعينات مستقلة دون تبرير.",
+      "calculation": "n=103; k=5; fold sizes=(21,21,21,20,20); smallest training=82",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/r/",
+      "stage": "preliminary-concept",
+      "topic": "10. R — reproducible holdout",
+      "review": "لا يفيد التقسيم العشوائي عند وجود مجموعات مترابطة أو زمن. تحقق من إصدار R والحزمة وواجهاتها الموثقة بدل افتراض أسماء دوال.",
+      "calculation": "n=150; floor(0.2n)=30; train=120; test=30",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/additive/",
+      "stage": "preliminary-concept",
+      "topic": "11. AdditiveFuzzy",
+      "review": "المثال لا يتضمن تفاعلات. قد يحتاج النموذج قيود تمركز لتحديد الدوال، واختيار عقوبة النعومة بالتحقق الداخلي.",
+      "calculation": "f(x,z)=1+2x+0.5z²; f(3,2)=1+6+2=9; f(4,2)=11",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/beta/",
+      "stage": "preliminary-concept",
+      "topic": "12. BetaFuzzy",
+      "review": "توزيع بيتا القياسي على (0,1) لا يشمل قيم الصفر والواحد. يجب معالجة الطرفين بنموذج مناسب، ولا تساوِ دقة بيتا بعرض العدد الضبابي.",
+      "calculation": "μ=0.4; φ=10; a=4; b=6; Var(Y)=0.4·0.6/11≈0.02182",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/diamond/",
+      "stage": "preliminary-concept",
+      "topic": "13. DiamondLS",
+      "review": "هذه خسارة تعليمية متساوية الأوزان، وليست تعريفًا كاملًا لكل مسافة Diamond. تحقّق من ترتيب الأطراف ومن التعريف الفعلي في الحزمة.",
+      "calculation": "truth=(2,4,7); pred=(1,5,8); sum squared=1+1+1=3",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/gbm/",
+      "stage": "preliminary-concept",
+      "topic": "14. GBMFuzzy",
+      "review": "الافتراض هنا أن المتعلم يطابق المتبقي تمامًا في نقطة واحدة. التدريب الحقيقي يحتاج اختيار عدد الأشجار والتحقق من المقاطع الضبابية.",
+      "calculation": "y=10; f₀=6; residual=4; η=0.25; f₁=6+0.25·4=7; loss:16→9",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/glm/",
+      "stage": "preliminary-concept",
+      "topic": "15. GLMFuzzy",
+      "review": "البيانات العدّية قد تكون مفرطة التشتت؛ افحص التباين قبل الاستدلال. لا يمثل هذا المثال نموذج GLM ضبابيًا كاملًا.",
+      "calculation": "η=ln(4); μ=exp(η)=4; y=7; Pearson=(7−4)/√4=1.5",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/gp/",
+      "stage": "preliminary-concept",
+      "topic": "16. GPFuzzy",
+      "review": "تباين مشاهدة مستقبلية يضيف ضوضاء الرصد: 0.45 في المثال. لا تفسر تباين GP بوصفه انتشارًا ضبابيًا دون تعريف رابط.",
+      "calculation": "k(x,x)=1; noise variance=0.25; y=2; posterior mean=2/1.25=1.6; latent variance=1−1/1.25=0.2",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/kernel/",
+      "stage": "preliminary-concept",
+      "topic": "17. KernelFuzzy",
+      "review": "عرض الحزمة الصغير يزيد المحلية وقد يرفع التباين. وحّد مقاييس المتنبئات من التدريب فقط واختر h بالتحقق.",
+      "calculation": "d=(0,1); h=1; w=(1,e^(−1/2)); y=(2,8); prediction≈4.265",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/knn/",
+      "stage": "preliminary-concept",
+      "topic": "18. KNNFuzzy",
+      "review": "المثال يفترض ترتيب المسافات معروفًا. في التطبيق حدد مقياس المسافة وطريقة معالجة التعادل، ولا تستعمل قيم الاختبار في اختيار k.",
+      "calculation": "sorted neighbor responses=(3,5,10); k=2→4; k=3→6",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/kriging/",
+      "stage": "preliminary-concept",
+      "topic": "19. KrigingFuzzy",
+      "review": "الأوزان المعطاة تعليمية؛ لا نستنتج تباين kriging منها وحدها. استخدم variogram مناسبًا وتحققًا مكانيًا يمنع تسرب الجيران.",
+      "calculation": "w=(0.7,0.3); z=(10,20); ẑ=13; Σw=1",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/lasso/",
+      "stage": "preliminary-concept",
+      "topic": "20. LassoFuzzy",
+      "review": "في التصميم غير المتعامد لا نطبق الحل مستقلًا على جميع المعاملات. معيارية المتنبئات واختيار λ مهمان عند تفسير الاختيار.",
+      "calculation": "z=−3; λ=1; w=1; β̂=sign(z)·max(|z|−λw,0)=−2; λ=4→0",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/lms/",
+      "stage": "preliminary-concept",
+      "topic": "21. LMSFuzzy",
+      "review": "معلمة الانحدار الحقيقية تحتاج تحسين الوسيط عبر جميع المشاهدات. افحص نقاط الرافعة العالية وكفاءة التقدير، لا المتبقيات وحدها.",
+      "calculation": "residuals=(0,1,2,30); squared=(0,1,4,900); median=2.5; mean=226.25",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/local/",
+      "stage": "preliminary-concept",
+      "topic": "22. LocalFuzzy",
+      "review": "المعاملات هنا معطاة؛ عند الانتقال إلى نقطة بعيدة أعد التقدير بأوزان جديدة. افحص الانحياز عند الحواف.",
+      "calculation": "x₀=2; local fit=5+1.5(x−2); f(2)=5; f(2.2)=5.3",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/logistic/",
+      "stage": "preliminary-concept",
+      "topic": "23. LogisticFuzzy",
+      "review": "الاحتمالات المتناسبة odds ليست نسبة مخاطر. لا تجعل طرفي عدد ضبابي مستقلين دون ضمان ترتيبهما.",
+      "calculation": "η=ln(3); μ=3/4; odds=3; dμ/dη=0.75·0.25=0.1875",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/neural/",
+      "stage": "preliminary-concept",
+      "topic": "24. NeuralFuzzy",
+      "review": "هذه عملية أمامية واحدة لا تدريب. في الخرج الضبابي استخدم تمثيلًا يضمن انتشارًا غير سالب وراجع الأداء على اختبار منفصل.",
+      "calculation": "x=(2,−1); w=(1,3); b=0.5; z=−0.5; ReLU(z)=0",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/nonlinear/",
+      "stage": "preliminary-concept",
+      "topic": "25. NonlinearFuzzy",
+      "review": "اللوغاريتم على y يغير مقياس الخطأ، فلا يكافئ دائمًا المربعات على المقياس الأصلي. افحص بدايات متعددة وقيود المعلمات.",
+      "calculation": "f(x)=2e^(0.5x); f(0)=2; f(2)=2e≈5.437; y(2)=6; error²≈0.317",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/panel/",
+      "stage": "preliminary-concept",
+      "topic": "26. PanelFuzzy",
+      "review": "في المثال لا يوجد سوى وحدة واحدة وفترتين. النموذج الفعلي يحتاج عدد وحدات مناسبًا ومعالجة اعتماد الأخطاء داخل الوحدات.",
+      "calculation": "unit A: (x,y)=(1,4),(3,8); x̄=2; ȳ=6; slope=4/2=2",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/pcr/",
+      "stage": "preliminary-concept",
+      "topic": "27. PCRFuzzy",
+      "review": "التباين العالي في X لا يضمن أهمية المكون لتوقع y. تعلم المعيارية وPCA على التدريب ثم حدد عدد المكونات بالتحقق.",
+      "calculation": "ρ=0.8; eigenvalues=(1.8,0.2); first PC explains=1.8/2=90%",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/pls/",
+      "stage": "preliminary-concept",
+      "topic": "28. PLSFuzzy",
+      "review": "هذا اتجاه PLS مبسّط لمخرج واحد؛ لا يغطي مراحل deflation أو تعدد المخرجات. احسب الاتجاهات على التدريب فقط.",
+      "calculation": "cov(X,y)=(3,4); norm=5; w=(0.6,0.8); wᵀcov=5",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/polynomial/",
+      "stage": "preliminary-concept",
+      "topic": "29. PolynomialFuzzy",
+      "review": "الدرجات العالية قد تفرط في الملاءمة وتنفجر عند الاستقراء. وحّد المقاييس واختر الدرجة على بيانات تحقق.",
+      "calculation": "f(x)=1+2x−0.5x²; f(2)=3; f′(2)=0; f(3)=2.5",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/quantile/",
+      "stage": "preliminary-concept",
+      "topic": "30. QuantileFuzzy",
+      "review": "لا تخلط τ بمستوى عضوية ضبابية. عند تقدير عدة كميات افحص التقاطع، والتغطية على بيانات لم تدخل في الاختيار.",
+      "calculation": "τ=0.8; u=+5→ρ=4; u=−5→ρ=1",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/ridge/",
+      "stage": "preliminary-concept",
+      "topic": "31. RidgeFuzzy",
+      "review": "الصيغة لمتنبئ متمركز واحد وباصطلاح خسارة محدد. في عدة متنبئات نحل نظامًا خطيًا، ولا نعاقب الثابت عادة.",
+      "calculation": "XᵀX=4; Xᵀy=8; βOLS=2; λ=4; βridge=8/(4+4)=1",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/robust_m/",
+      "stage": "preliminary-concept",
+      "topic": "32. RobustMFuzzy",
+      "review": "المتانة ضد المتبقي الكبير لا تعالج كل نقاط الرافعة العالية. اضبط مقياس المتبقي وδ باستخدام إجراءات مناسبة للتدريب.",
+      "calculation": "δ=2; u=1→H=0.5; u=5→H=2·(5−1)=8; ψ(5)=2",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/spline/",
+      "stage": "preliminary-concept",
+      "topic": "33. SplineFuzzy",
+      "review": "قيم الأساس هنا معطاة وتعطي مجموعًا واحدًا في المثال. درجات الشرائح والعقد والعقوبة تحدد النموذج الفعلي ويجب توثيقها.",
+      "calculation": "B(x)=(0.2,0.5,0.3); β=(1,4,7); f(x)=0.2+2+2.1=4.3",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/svr/",
+      "stage": "preliminary-concept",
+      "topic": "34. SVRFuzzy",
+      "review": "هذا مجموع جزء الخسارة فقط وليس هدف SVR الكامل. اختيار النواة وC وε يحتاج تحققًا داخليًا وتوحيد المقياس.",
+      "calculation": "ε=0.5; residuals=(0.2,−1.5); losses=(0,1); C=3→3",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/tanaka/",
+      "stage": "preliminary-concept",
+      "topic": "35. TanakaLP",
+      "review": "عند h=1 لا يمكن احتواء مشاهدة بعيدة عن المركز بانتشار محدود. النموذج الفعلي يحل مسألة خطية مشتركة لعدة مشاهدات.",
+      "calculation": "center=10; y=13; h=0.4; s_min=|13−10|/0.6=5",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/theilsen/",
+      "stage": "preliminary-concept",
+      "topic": "36. Theil–Sen",
+      "review": "تجاهل الأزواج ذات فرق x صفر وفق تعريف المقدر. قارن على عينات أكبر وافحص حدود المتانة بدل تعميم المثال.",
+      "calculation": "x=(0,1,2); y=(1,3,20); slopes=(2,9.5,17); median=9.5",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/timeseries/",
+      "stage": "preliminary-concept",
+      "topic": "37. TimeSeriesFuzzy",
+      "review": "هذه تنبؤات نقطية دون عدم يقين. استخدم تقسيمًا زمنيًا وتحققًا متعدد الآفاق، وافصل عدم اليقين الاحتمالي عن الضبابية.",
+      "calculation": "a=1; φ=0.5; y_t=8; forecast₁=5; forecast₂=3.5; stationary mean=2",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/tls/",
+      "stage": "preliminary-concept",
+      "topic": "38. TLSFuzzy",
+      "review": "تفترض المسافة الإقليدية وحدات قابلة للمقارنة أو نموذج أخطاء مناسبًا. اختلاف المقاييس أو تباين أخطاء القياس يتطلب وزنًا مبررًا.",
+      "calculation": "β=2; (x,y)=(1,5); vertical error=3; perpendicular squared=9/(1+4)=1.8",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/tsk/",
+      "stage": "preliminary-concept",
+      "topic": "39. TSKFuzzy",
+      "review": "إن كان مجموع التنشيط صفرًا فلا تعرف القسمة؛ يجب تحديد قاعدة احتياطية. تحقق من صلاحية الأطراف في المخرجات الضبابية.",
+      "calculation": "activation=(2,1); consequents=(3,9); prediction=(2·3+1·9)/3=5",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/models/wls/",
+      "stage": "preliminary-concept",
+      "topic": "40. WLSFuzzy",
+      "review": "إذا كانت الأوزان معكوس التباين فهذا يحتاج نموذج تباين مبررًا. الأوزان المقدرة تؤثر في الاستدلال ولا تعالج الانحياز تلقائيًا.",
+      "calculation": "y=(2,8); w=(4,1); μ̂=(4·2+8)/5=3.2; unweighted=5",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzyregkit/gnc-pfsqr/",
+      "stage": "preliminary-concept",
+      "topic": "41. GNC-PFSQR — research prototype",
+      "review": "قبل ادعاء الأصالة حدد العقوبة الفعلية والقيود الضبابية والافتراضات، وقارن بالانحدار الكمي المعاقب وإعادة الترتيب. لا تنسب المثال إلى نتائج البحث.",
+      "calculation": "τ=0.75; u=4; β=−2; λ=0.5; check+L1=3+1=4",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/fuzzysample/",
+      "stage": "pending-full",
+      "topic": "fuzzysample — مقدمة",
+      "review": "يمكن أن يختلف القياس الضبابي من تجربة إلى أخرى. في هذه الحالة توجد عشوائية في عملية أخذ العينة، وضبابية داخل القيمة الممثلة نفسها. يجب الحفاظ على الفرق بين المستويين عند المحاكاة والاستدلال. المحاكاة توضح بنية ممكنة، لا تعرّف كل مولدات fuzzysample أو قوانين الترتيب والاستدلال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzysample/method/",
+      "stage": "pending-full",
+      "topic": "fuzzysample — منهجية",
+      "review": "C مركز عشوائي، وL,R انتشاران غير سالبين. مثال تعليمي للعدد المثلثي العشوائي هو (C−L,C,C+R). المحاكاة توضح بنية ممكنة، لا تعرّف كل مولدات fuzzysample أو قوانين الترتيب والاستدلال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/fuzzysample/example/",
+      "stage": "pending-full",
+      "topic": "fuzzysample — مثال",
+      "review": "ولد ثلاثة مراكز [10,12,9] وانتشارين ثابتين 2 و3؛ القيم [(8,10,13),(10,12,15),(7,9,12)]. متوسط المراكز 31/3≈10.33. المحاكاة توضح بنية ممكنة، لا تعرّف كل مولدات fuzzysample أو قوانين الترتيب والاستدلال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/github-colab-runner/",
+      "stage": "pending-full",
+      "topic": "github-colab-runner — مقدمة",
+      "review": "المشكلة ليست مجرد ضغط Run: نريد تسجيل نسخة الكود، والمدخلات، والبذرة، وحالة التنفيذ والمخرجات. GitHub Actions ينسق مهامًا آلية، أما Colab فبيئة تنفيذ لها حدود وتحتاج آلية وصول مصرحًا بها. لا يفترض المشروع حقًا غير محدود في موارد Colab. تجنب تخزين الأسرار في المستودع أو التحايل على الحصص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/github-colab-runner/method/",
+      "stage": "pending-full",
+      "topic": "github-colab-runner — منهجية",
+      "review": "Run ID يميز التجربة، وcommit SHA يحدد نسخة الكود. النجاح هو تحقق مخرجات مطلوبة بعد انتهاء التنفيذ، لا مجرد بدء المهمة. لا يفترض المشروع حقًا غير محدود في موارد Colab. تجنب تخزين الأسرار في المستودع أو التحايل على الحصص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/github-colab-runner/example/",
+      "stage": "pending-full",
+      "topic": "github-colab-runner — مثال",
+      "review": "صمم تجربة تكتب seed وmetric وstatus في ملف. أوقف التنفيذ عمدًا قبل الكتابة النهائية، وتحقق من أن الحالة ليست success. لا يفترض المشروع حقًا غير محدود في موارد Colab. تجنب تخزين الأسرار في المستودع أو التحايل على الحصص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/jamsml-templates/",
+      "stage": "pending-full",
+      "topic": "jamsml-templates — مقدمة",
+      "review": "يحتاج المقال إلى عنوان وملخص ومعادلات وجداول ومراجع، لكن شكل عرضها يختلف باختلاف اللغة والمنصة. القالب يضبط الأسلوب والترقيم، بينما الباحث مسؤول عن صحة المنهج والنتائج. في العربية والفارسية يجب الانتباه إلى RTL مع المعادلات LTR. القالب لا يضمن قبول المجلة أو صحة المقال. تحقق من متطلبات المجلة الفعلية وقت الإرسال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/jamsml-templates/method/",
+      "stage": "pending-full",
+      "topic": "jamsml-templates — منهجية",
+      "review": "المفتاح المرجعي يربط الاستشهاد بسجل مرجع، وlabel يربط المعادلة بترقيمها. لا تكتب الأرقام يدويًا عندما يستطيع النظام توليدها. القالب لا يضمن قبول المجلة أو صحة المقال. تحقق من متطلبات المجلة الفعلية وقت الإرسال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/jamsml-templates/example/",
+      "stage": "pending-full",
+      "topic": "jamsml-templates — مثال",
+      "review": "انقل المعادلة إلى قسم آخر وأعد البناء. يجب أن يتغير الرقم تلقائيًا ويبقى الربط سليمًا. جرّب جملة عربية مع معادلة ورمز إنجليزي. القالب لا يضمن قبول المجلة أو صحة المقال. تحقق من متطلبات المجلة الفعلية وقت الإرسال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/kme/",
+      "stage": "pending-full",
+      "topic": "kme — مقدمة",
+      "review": "إذا تعرض مكوّن لمقدار إجهاد Y وله متانة X، يفشل عندما يتجاوز الإجهاد المتانة وفق هذا التعريف. لأن كليهما متغير عشوائي، فإننا نريد احتمال نجاح لا مجرد مقارنة متوسطين. الاشتقاق الأسي توضيحي وليس الصيغة الخاصة بكل نموذج KME. الاعتماد بين الإجهاد والمتانة يغير صيغة التكامل.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/kme/method/",
+      "stage": "pending-full",
+      "topic": "kme — منهجية",
+      "review": "R=P(X>Y). عند استقلال X وY واستمرار التوزيعات، يمكن تثبيت X=x ثم حساب احتمال Y<x ودمجه على توزيع X. الاشتقاق الأسي توضيحي وليس الصيغة الخاصة بكل نموذج KME. الاعتماد بين الإجهاد والمتانة يغير صيغة التكامل.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/kme/example/",
+      "stage": "pending-full",
+      "topic": "kme — مثال",
+      "review": "عند λX=1 وλY=2 يكون R=2/3. إذا رفعنا معدل الإجهاد إلى 4 ينخفض متوسطه ويزداد R إلى 4/5، وفق معلمة المعدل لا المقياس. الاشتقاق الأسي توضيحي وليس الصيغة الخاصة بكل نموذج KME. الاعتماد بين الإجهاد والمتانة يغير صيغة التكامل.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/kwlccharts/",
+      "stage": "pending-full",
+      "topic": "kwlccharts — مقدمة",
+      "review": "في عملية صناعية قد تكون القياسات موجبة وملتوية، ولذلك قد لا تعطي حدود المتوسط ±3 انحرافات احتمال إنذار مقصودًا. المئين هو القيمة التي يقع تحتها جزء معلوم من التوزيع. مخطط المئينات يستعمل كميات التوزيع المرجعي أو توزيع الإحصاء المختار. المثال الأسي لا يمثل حدود KwLccharts الفعلية. يجب تحديد الإحصاء ومعلمات المرحلة الأولى.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/kwlccharts/method/",
+      "stage": "pending-full",
+      "topic": "kwlccharts — منهجية",
+      "review": "Q(p)=F⁻¹(p)، أي القيمة التي يساوي عندها الاحتمال التراكمي p. إذا كانت المراقبة لمشاهدة منفردة نستخدم توزيع المشاهدة، وإذا كانت لإحصاء دفعة نحتاج توزيعه. المثال الأسي لا يمثل حدود KwLccharts الفعلية. يجب تحديد الإحصاء ومعلمات المرحلة الأولى.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/kwlccharts/example/",
+      "stage": "pending-full",
+      "topic": "kwlccharts — مثال",
+      "review": "اختبر قياسات [0.02,0.6,1.9,3.2]: الأولى والأخيرة خارج الحدود، والوسطيتان داخلها. هذه حالات افتراضية وليست سلسلة مراقبة فعلية. المثال الأسي لا يمثل حدود KwLccharts الفعلية. يجب تحديد الإحصاء ومعلمات المرحلة الأولى.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/latex2word/",
+      "stage": "pending-full",
+      "topic": "latex2word — مقدمة",
+      "review": "ملف PDF يحفظ مظهر الصفحة، وقد لا يحتفظ بالترتيب المنطقي للفقرات أو بنية المعادلات. مشروع LaTeX يحتفظ بالكود والمراجع والجداول، لذلك يكون المصدر المنظم غالبًا أفضل نقطة لإعادة بناء مستند قابل للتحرير. بعض عناصر LaTeX المتقدمة تحتاج معالجة يدوية. هذه خطة اختبار تعليمية وليست ضمان تطابق كامل.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/latex2word/method/",
+      "stage": "pending-full",
+      "topic": "latex2word — منهجية",
+      "review": "نميز بين تغطية العناصر المتوقعة وقابليتها للتحرير. يمكن تعريف نسبة تحقق تعليمية بعد فحص كل عنصر، ولا تقاس بمجرد تشابه الصور. بعض عناصر LaTeX المتقدمة تحتاج معالجة يدوية. هذه خطة اختبار تعليمية وليست ضمان تطابق كامل.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/latex2word/example/",
+      "stage": "pending-full",
+      "topic": "latex2word — مثال",
+      "review": "أنشئ مستندًا صغيرًا يتضمن عنوانًا وجدولًا ومعادلتين وإحالة مرجعية، وحوّله. افتح Word وحاول تعديل خلية ومعادلة، ثم تحقق من المرجع. بعض عناصر LaTeX المتقدمة تحتاج معالجة يدوية. هذه خطة اختبار تعليمية وليست ضمان تطابق كامل.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/lgbootstrapcontrolchart/",
+      "stage": "pending-full",
+      "topic": "lgbootstrapcontrolchart — مقدمة",
+      "review": "قد تكون أزمنة الانتظار أو الأعطال موجبة وذات شكل غير متماثل. عندما يكون الإحصاء المستخدم للمراقبة معقدًا، يمكن تقريب توزيعه بمحاكاة عينات من النموذج المرجعي بدل افتراض طبيعي غير مبرر. الأرقام توضيحية ولا تمثل أداء المخطط. الحدود المبنية من المعلمات المقدرة تحتاج تحققًا خارج المحاكاة الداخلية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/lgbootstrapcontrolchart/method/",
+      "stage": "pending-full",
+      "topic": "lgbootstrapcontrolchart — منهجية",
+      "review": "T* إحصاء محسوب من عينة مولدة تحت معلمات مرجعية مقدرة، وB عدد عينات البوتستراب. نستخدم الكميات التجريبية لتعيين الحدود. الأرقام توضيحية ولا تمثل أداء المخطط. الحدود المبنية من المعلمات المقدرة تحتاج تحققًا خارج المحاكاة الداخلية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/lgbootstrapcontrolchart/example/",
+      "stage": "pending-full",
+      "topic": "lgbootstrapcontrolchart — مثال",
+      "review": "احسب دالة التوزيع التجريبية عند 2 و5: 0.4 و0.8. ثم زد B من مئة إلى عشرة آلاف في محاكاة فعلية وقارن استقرار المئين. الأرقام توضيحية ولا تمثل أداء المخطط. الحدود المبنية من المعلمات المقدرة تحتاج تحققًا خارج المحاكاة الداخلية.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/lr-fuzzy-quantile/",
+      "stage": "pending-full",
+      "topic": "lr-fuzzy-quantile — مقدمة",
+      "review": "قد تكون درجات الانتماء على يسار المركز مختلفة عن يمينه. تمثيل LR يسمح بشكلين للجانبين وانتشارين مختلفين. وصف كل مقطع مستوى بمجال يوضح المعلومات التي تبقى مع رفع درجة الانتماء. المثال للحالة المثلثية الخاصة. لا تخلط مستويات الانتماء مع الكميات الاحتمالية الخاصة بالمولد العشوائي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/lr-fuzzy-quantile/method/",
+      "stage": "pending-full",
+      "topic": "lr-fuzzy-quantile — منهجية",
+      "review": "عند مركز c وانتشارين ℓ,r ودالتي شكل L,R قابلتين للعكس بصورة مناسبة، تكون الأطراف c−ℓL⁻¹(α) وc+rR⁻¹(α). المثال للحالة المثلثية الخاصة. لا تخلط مستويات الانتماء مع الكميات الاحتمالية الخاصة بالمولد العشوائي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/lr-fuzzy-quantile/example/",
+      "stage": "pending-full",
+      "topic": "lr-fuzzy-quantile — مثال",
+      "review": "احسب نفس المقطع عند 0.75: [9.5,11]. لاحظ أن المجال الجديد محتوى في السابق؛ هذه خاصية مهمة لصحة العدد الضبابي. المثال للحالة المثلثية الخاصة. لا تخلط مستويات الانتماء مع الكميات الاحتمالية الخاصة بالمولد العشوائي.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/medsent/",
+      "stage": "pending-full",
+      "topic": "medsent — مقدمة",
+      "review": "نحول المراجعة النصية إلى تمثيل ثم يتوقع المصنف فئة شعور. قد يخلط النموذج رأي الشخص في السعر مع أثر الدواء أو يفشل في فهم النفي. نص المراجعة ليس دليلًا طبيًا موثوقًا، بل موضوع تصنيف نصي. لا تستخدم النتائج لاتخاذ قرار علاجي. البيانات والإعدادات الأصلية ضرورية لإعادة إنتاج الدراسة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/medsent/method/",
+      "stage": "pending-full",
+      "topic": "medsent — منهجية",
+      "review": "TP عدد الحالات الإيجابية المصنفة إيجابية، وFP الحالات الأخرى المصنفة إيجابية، وFN الإيجابيات التي فاتت. Precision وRecall يقيسان جانبين مختلفين. لا تستخدم النتائج لاتخاذ قرار علاجي. البيانات والإعدادات الأصلية ضرورية لإعادة إنتاج الدراسة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/medsent/example/",
+      "stage": "pending-full",
+      "topic": "medsent — مثال",
+      "review": "اختبر الجملة التعليمية «ليس سيئًا لكنه مرتفع السعر» وانظر إلى اختلاف تعريف الشعور بين المراجعين. قارن مصنفًا بسيطًا وآخر متحولًا على التقسيم نفسه. لا تستخدم النتائج لاتخاذ قرار علاجي. البيانات والإعدادات الأصلية ضرورية لإعادة إنتاج الدراسة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/model-pruning/",
+      "stage": "pending-full",
+      "topic": "model-pruning — مقدمة",
+      "review": "التقليم يقلل عدد المعلمات أو الوحدات المستخدمة في النموذج. الهدف ليس أقل عدد فقط بل مقايضة الأداء والموارد. قد تصبح الأوزان صفرًا في تمثيل كثيف دون تسارع فعلي، لذلك نميز بين الندرة النظرية والتنفيذ الفعلي. هذا مدخل تعليمي لروابط المشروع المرجعية، وليس نتائج تنفيذ DeepParamReduce أو طريقة تقليم جديدة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/model-pruning/method/",
+      "stage": "pending-full",
+      "topic": "model-pruning — منهجية",
+      "review": "N₀ عدد المعلمات المرجعية وN₁ عدد الباقية. نسبة التقليم 1−N₁/N₀. ينبغي أيضًا قياس تغير الخسارة أو الدقة على بيانات مستقلة. هذا مدخل تعليمي لروابط المشروع المرجعية، وليس نتائج تنفيذ DeepParamReduce أو طريقة تقليم جديدة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/model-pruning/example/",
+      "stage": "pending-full",
+      "topic": "model-pruning — مثال",
+      "review": "قارن طريقتين تبقيان 600 معلمة، إحداهما بخسارة 0.25 وأخرى 0.22. تحت نفس الاختبار تكون الثانية أقل خسارة؛ تحقق من الزمن والذاكرة أيضًا. هذا مدخل تعليمي لروابط المشروع المرجعية، وليس نتائج تنفيذ DeepParamReduce أو طريقة تقليم جديدة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/neural-distribution-transformation/",
+      "stage": "pending-full",
+      "topic": "neural-distribution-transformation — مقدمة",
+      "review": "دالة الكمية تحول احتمالًا u إلى قيمة على مقياس البيانات. إذا كان U منتظمًا بين صفر وواحد فإن Q(U) يتبع التوزيع المطلوب عندما تكون Q دالة الكمية الصحيحة. نموذج عصبي تقريبي يجب أن يحترم الرتابة لتجنب كميات متناقضة. الرتابة على شبكة لا تضمنها بين النقاط إلا ببنية أو برهان مناسب. لا تخلط الخطأ التقريبي مع ضمان تغطية الأشرطة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/neural-distribution-transformation/method/",
+      "stage": "pending-full",
+      "topic": "neural-distribution-transformation — منهجية",
+      "review": "Q(u)=F⁻¹(u)، والشرط الأساسي u₁<u₂ ⇒ Q(u₁)≤Q(u₂). يمكن مراقبة الانتهاكات على شبكة مستويات. الرتابة على شبكة لا تضمنها بين النقاط إلا ببنية أو برهان مناسب. لا تخلط الخطأ التقريبي مع ضمان تغطية الأشرطة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/neural-distribution-transformation/example/",
+      "stage": "pending-full",
+      "topic": "neural-distribution-transformation — مثال",
+      "review": "قِس خطأ تقريب Q على شبكة [0.1,0.5,0.9] وقارن بالمرجع [0.1054,0.6931,2.3026]. احسب أكبر انتهاك للرتابة إلى جانب الخطأ. الرتابة على شبكة لا تضمنها بين النقاط إلا ببنية أو برهان مناسب. لا تخلط الخطأ التقريبي مع ضمان تغطية الأشرطة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/nuclear-mass-peel-cqr/",
+      "stage": "pending-full",
+      "topic": "nuclear-mass-peel-cqr — مقدمة",
+      "review": "نموذج الكتل قد يكون دقيقًا قرب نوى مقاسة ويزداد عدم يقينه عند الاستقراء بعيدًا عنها. المجال يعرض مجموعة قيم ممكنة للكتلة بدل رقم وحيد. التحقق الزمني يختبر التنبؤ بقياسات لم تكن متاحة عند التدريب. هذا أساس CQR لا الصيغة الكاملة لـPeel-CQR. ضمان التغطية التقليدي يحتاج قابلية التبادل؛ الاستقراء والتحقق الانتقائي يحتاجان تبريرًا منفصلًا.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/nuclear-mass-peel-cqr/method/",
+      "stage": "pending-full",
+      "topic": "nuclear-mass-peel-cqr — منهجية",
+      "review": "في CQR نبني حدين أوليين qL,qU ونحسب درجة عدم المطابقة على المعايرة sᵢ=max(qL−y,y−qU). نستخدم كمية معايرة مناسبة لتوسيع أو تعديل المجال. هذا أساس CQR لا الصيغة الكاملة لـPeel-CQR. ضمان التغطية التقليدي يحتاج قابلية التبادل؛ الاستقراء والتحقق الانتقائي يحتاجان تبريرًا منفصلًا.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/nuclear-mass-peel-cqr/example/",
+      "stage": "pending-full",
+      "topic": "nuclear-mass-peel-cqr — مثال",
+      "review": "احسب التغطية لعشر قيم إن وقع 9 داخل مجالاتها: 90%. قارن متوسط عرض المجالات مع التغطية؛ المجال الأوسع قد يغطي أكثر على حساب الدقة. هذا أساس CQR لا الصيغة الكاملة لـPeel-CQR. ضمان التغطية التقليدي يحتاج قابلية التبادل؛ الاستقراء والتحقق الانتقائي يحتاجان تبريرًا منفصلًا.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/rremotesensing/",
+      "stage": "pending-full",
+      "topic": "rremotesensing — مقدمة",
+      "review": "الصورة متعددة الأطياف لا تخزن الألوان المرئية فقط؛ كل بكسل يحمل قياسات في نطاقات طيفية. يمكن بناء مؤشر نباتي أو تصنيف الغطاء ثم مقارنة خرائط من تاريخين. يجب توحيد المرجع المكاني وجودة البيانات قبل المقارنة. تغير المؤشر لا يثبت سببًا بعينه. لكل منهج من المشاريع الفرعية مدخلاته وإجراءاته الموثقة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/rremotesensing/method/",
+      "stage": "pending-full",
+      "topic": "rremotesensing — منهجية",
+      "review": "NDVI مؤشر يدمج انعكاس الأشعة تحت الحمراء القريبة NIR والأحمر Red. عند قيم موجبة يكون في [−1,1]، مع عدم تعريفه إذا كان المقام صفرًا. تغير المؤشر لا يثبت سببًا بعينه. لكل منهج من المشاريع الفرعية مدخلاته وإجراءاته الموثقة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/rremotesensing/example/",
+      "stage": "pending-full",
+      "topic": "rremotesensing — مثال",
+      "review": "احسب الفرق بين مؤشر 0.5 في تاريخ أول و0.2 في تاريخ ثان: −0.3. افحص السحب والموسم قبل اعتبار الفرق تغيرًا فعليًا. تغير المؤشر لا يثبت سببًا بعينه. لكل منهج من المشاريع الفرعية مدخلاته وإجراءاته الموثقة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/rremotesensing/geedownload/",
+      "stage": "preliminary-concept",
+      "topic": "42. Earth Engine export",
+      "review": "في التصدير الحقيقي يحدد CRS والمحاذاة والتقسيم وعدد النطاقات الحجم. لا تعتبر هذا الحجم فاتورة أو حصة خدمة فعلية.",
+      "calculation": "extent=1050m×610m; pixel=30m; ceil(1050/30)=35; ceil(610/30)=21; cells=735; 4·735=2940 bytes/band",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/rremotesensing/jableh-ca-markov/",
+      "stage": "preliminary-concept",
+      "topic": "43. CA–Markov scenarios",
+      "review": "التخصيص المكاني يحتاج CA والملاءمة وقواعد الجوار. ثبات الانتقال افتراض يجب اختباره زمنيًا؛ هذا ليس توقعًا حقيقيًا لجبلة.",
+      "calculation": "n=(80,20); P=[[0.9,0.1],[0.2,0.8]]; nP=(76,24)",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/rremotesensing/lulc-toolkit/",
+      "stage": "preliminary-concept",
+      "topic": "44. Land-cover area",
+      "review": "إذا كانت الخلايا متفاوتة المساحة استخدم مساحاتها الفعلية. طبّق قناع جودة مشتركًا بين السنوات، وافحص خطأ التصنيف.",
+      "calculation": "30m pixels; valid=1000; class=200; area=200·900m²=0.18km²; share=20%",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/rremotesensing/usgs-splib07/",
+      "stage": "preliminary-concept",
+      "topic": "45. USGS spectral angle",
+      "review": "طابق النطاقات والأطوال الموجية قبل المقارنة، ولا تتجاهل القيم المفقودة. التشابه الطيفي ليس إثباتًا لهوية المادة.",
+      "calculation": "a=(1,0); b=(1,1); cos=1/√2; angle=π/4=45°",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/sbmmod/",
+      "stage": "pending-full",
+      "topic": "sbmmod — مقدمة",
+      "review": "المطور قد يضع ملفات مرتبطة في وحدة واحدة، لكن البنية الفعلية للاعتمادات قد تختلف. نماذج الكتل العشوائية تصف احتمال وجود روابط بحسب مجموعات العقد، مع تصحيح الدرجة لتجنب اعتبار العقدة كثيرة الروابط مجموعةً مستقلة تلقائيًا. هذا SBM تمهيدي غير مصحح للدرجة، وليس كامل نموذج sbmmod. راجع قيود الرسم الموجه وغير الدوري في التنفيذ.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sbmmod/method/",
+      "stage": "pending-full",
+      "topic": "sbmmod — منهجية",
+      "review": "في SBM موجّه مبسط، B_ab يمثل احتمال سهم من عقدة في المجموعة a إلى عقدة في b. نقدر النسبة من عدد الروابط الممكنة والمشاهدة. هذا SBM تمهيدي غير مصحح للدرجة، وليس كامل نموذج sbmmod. راجع قيود الرسم الموجه وغير الدوري في التنفيذ.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sbmmod/example/",
+      "stage": "pending-full",
+      "topic": "sbmmod — مثال",
+      "review": "قارن e_AB=2 وe_BA=1، فنحصل على 1/3 و1/6. الرسم الموجه لا يشترط تساويهما. هذا SBM تمهيدي غير مصحح للدرجة، وليس كامل نموذج sbmmod. راجع قيود الرسم الموجه وغير الدوري في التنفيذ.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/seqgrow/",
+      "stage": "pending-full",
+      "topic": "seqgrow — مقدمة",
+      "review": "إضافة وحدة مخفية قد تحسن التدريب حتى لو كان التحسن مجرد ملاءمة للضوضاء. عندما نختبر مرشحين متتابعين، تتراكم احتمالات القرارات الخاطئة؛ لذلك نحتاج قاعدة إنفاق لمستويات الاختبار عبر الزمن. لا يضمن ضبط FDR أن كل وحدة مضافة مفيدة أو أن FWER مضبوط. شروط اعتماد قيم p والاختيار مهمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/seqgrow/method/",
+      "stage": "pending-full",
+      "topic": "seqgrow — منهجية",
+      "review": "R عدد الاكتشافات وV عدد الاكتشافات الخاطئة بينها. FDR هو توقع V/max(R,1)، وليس احتمال ارتكاب خطأ واحد على الأقل. لا يضمن ضبط FDR أن كل وحدة مضافة مفيدة أو أن FWER مضبوط. شروط اعتماد قيم p والاختيار مهمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/seqgrow/example/",
+      "stage": "pending-full",
+      "topic": "seqgrow — مثال",
+      "review": "في أربع تجارب نسبها 0، 0.2، 0.4، 0.2 يكون متوسطها 0.2. عندما لا يوجد رفض نأخذ النسبة صفرًا. لا يضمن ضبط FDR أن كل وحدة مضافة مفيدة أو أن FWER مضبوط. شروط اعتماد قيم p والاختيار مهمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/shapenovelty/",
+      "stage": "pending-full",
+      "topic": "shapenovelty — مقدمة",
+      "review": "يمكن لعائلتين مختلفتي الاسم تمثيل أشكال متقاربة أو متطابقة بعد تغيير المعلمات. لكي نبحث عن جدة شكلية نحتاج مقياس اختلاف ومقارنة عبر فضاء معلمات واسع، لا رسم كثافتين مختارتين يدويًا فقط. مسافة صغيرة لا تثبت تطابق العائلتين، ومسافة كبيرة في مثال واحد لا تثبت الجدة. هذا مقياس توضيحي لا كامل منهج shapenovelty.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/shapenovelty/method/",
+      "stage": "pending-full",
+      "topic": "shapenovelty — منهجية",
+      "review": "مسافة Kolmogorov بين دالتي توزيع F وG هي أكبر فرق مطلق بينهما؛ يمكن تقريبها على شبكة، لكن الشبكة المحدودة قد تفوت الفرق الأكبر. مسافة صغيرة لا تثبت تطابق العائلتين، ومسافة كبيرة في مثال واحد لا تثبت الجدة. هذا مقياس توضيحي لا كامل منهج shapenovelty.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/shapenovelty/example/",
+      "stage": "pending-full",
+      "topic": "shapenovelty — مثال",
+      "review": "غيّر معلمات G للحصول على [0.19,0.49,0.91]. أكبر فرق على الشبكة يصبح 0.01؛ هذا يدل على تشابه عددي في النقاط فقط. مسافة صغيرة لا تثبت تطابق العائلتين، ومسافة كبيرة في مثال واحد لا تثبت الجدة. هذا مقياس توضيحي لا كامل منهج shapenovelty.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sismic-v1/",
+      "stage": "pending-full",
+      "topic": "sismic-v1 — مقدمة",
+      "review": "قد لا تسجل أجهزة الرصد الزلازل الصغيرة بنفس احتمال تسجيل الكبيرة. إذا حسبنا الترددات دون دراسة الاكتمال، قد نفسر نقص التسجيل كتغير في النشاط. نحتاج فصل خصائص الرصد عن خصائص الظاهرة. لا يستعمل سجل قصير لإطلاق تنبؤ حتمي بزلزال. الأرقام ليست بيانات فهرس المشروع.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sismic-v1/method/",
+      "stage": "pending-full",
+      "topic": "sismic-v1 — منهجية",
+      "review": "مقدار الاكتمال Mc عتبة تقريبية فوقها يعد الفهرس كاملًا بدرجة مقبولة وفق إجراء محدد. علاقة Gutenberg–Richter تصف تردد الأحداث المتجاوزة لمقدار M في نموذج شائع. لا يستعمل سجل قصير لإطلاق تنبؤ حتمي بزلزال. الأرقام ليست بيانات فهرس المشروع.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sismic-v1/example/",
+      "stage": "pending-full",
+      "topic": "sismic-v1 — مثال",
+      "review": "إذا فقدنا نصف الأحداث ذات المقادير الصغيرة سيتغير التردد الظاهر وقد يتغير تقدير الميل. اختبر تقديرك بعد تغيير عتبة الاكتمال. لا يستعمل سجل قصير لإطلاق تنبؤ حتمي بزلزال. الأرقام ليست بيانات فهرس المشروع.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sismic-v1/completeness/",
+      "stage": "preliminary-concept",
+      "topic": "46. Magnitude completeness",
+      "review": "لا تستنتج مقدار الاكتمال من نقطتين وحدهما. افحص نافذة الزمن وتغير الرصد واستقرار التقدير مع عتبات متعددة.",
+      "calculation": "N(M≥3)=500; N(M≥4)=50; b=(log₁₀500−log₁₀50)/1=1",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/sismic-v1/st-jurp/",
+      "stage": "preliminary-concept",
+      "topic": "47. Regional records and censoring",
+      "review": "المثال أسي تعليمي وليس نموذج ST-JURP الكامل. تعريف بداية المتابعة وتبعيات الأحداث وآلية الرقابة ضرورية للاستدلال.",
+      "calculation": "Exp(rate λ=0.2); event t=3: f=0.2e^−0.6≈0.1098; censored t=3: S=e^−0.6≈0.5488",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/srf-s2/",
+      "stage": "pending-full",
+      "topic": "srf-s2 — مقدمة",
+      "review": "مستشعر Sentinel-2 لا يقيس طولًا موجيًا واحدًا تمامًا؛ يستجيب لمجال من الأطوال الموجية بدرجات مختلفة. عند مقارنة طيف مختبري بقياس القمر نحتاج محاكاة هذه الاستجابة بدل أخذ قيمة واحدة عند مركز الحزمة. النقطتان تعليميتان، وليستا منحنى استجابة فعليًا. قد تتطلب مقارنة الإشعاع عوامل طيفية إضافية وفق تعريف المنتج.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/srf-s2/method/",
+      "stage": "pending-full",
+      "topic": "srf-s2 — منهجية",
+      "review": "ρ(λ) انعكاس الطيف، وS(λ) استجابة الحزمة. متوسط الانعكاس الموزون تقريبًا هو تكامل حاصل الضرب مقسومًا على تكامل الاستجابة. النقطتان تعليميتان، وليستا منحنى استجابة فعليًا. قد تتطلب مقارنة الإشعاع عوامل طيفية إضافية وفق تعريف المنتج.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/srf-s2/example/",
+      "stage": "pending-full",
+      "topic": "srf-s2 — مثال",
+      "review": "غيّر الوزن الثاني من 3 إلى 1 في هذا المثال؛ يصبح الناتج 0.4. في البيانات الفعلية استعمل التكامل العددي ووحدات طول موجي متسقة. النقطتان تعليميتان، وليستا منحنى استجابة فعليًا. قد تتطلب مقارنة الإشعاع عوامل طيفية إضافية وفق تعريف المنتج.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/statistical-repository/",
+      "stage": "pending-full",
+      "topic": "statistical-repository — مقدمة",
+      "review": "المستودع يجمع أدوات لمشكلات مختلفة. ابدأ بتحديد نوع المتغير وهدفك: هل تريد توزيعًا احتماليًا، موثوقية، نموذجًا ضبابيًا، أم مخطط ضبط؟ معرفة نوع السؤال تقلل خطر استعمال دالة صحيحة في مشكلة خاطئة. المستودع فهرس لمشروعات متعددة؛ لا تنطبق صيغة واحدة على جميع المسائل. الأمثلة لا تثبت أفضلية حزمة معينة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/statistical-repository/method/",
+      "stage": "pending-full",
+      "topic": "statistical-repository — منهجية",
+      "review": "إذا كان T مقدرًا لمعلمة θ، فالانحياز هو E[T]−θ، ومتوسط مربع الخطأ يجمع التباين ومربع الانحياز. هذه مقاييس عامة لمقارنة مقدرات في المحاكاة. المستودع فهرس لمشروعات متعددة؛ لا تنطبق صيغة واحدة على جميع المسائل. الأمثلة لا تثبت أفضلية حزمة معينة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/statistical-repository/example/",
+      "stage": "pending-full",
+      "topic": "statistical-repository — مثال",
+      "review": "قارن تقديرات طريقة ثانية [2.4,2.4,2.4]؛ الانحياز 0.4 وMSE=0.16، رغم عدم وجود تباين في هذا المثال الاصطناعي. المستودع فهرس لمشروعات متعددة؛ لا تنطبق صيغة واحدة على جميع المسائل. الأمثلة لا تثبت أفضلية حزمة معينة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/stresssystems/",
+      "stage": "pending-full",
+      "topic": "stresssystems — مقدمة",
+      "review": "نجاح النظام لا يعني نجاح مكون واحد فقط. في نظام متسلسل يجب أن تنجح جميع المكونات، وفي نظام s-out-of-k يكفي نجاح s على الأقل. الإجهاد المشترك قد يجعل نجاح المكونات تابعًا لبعضه، حتى لو كانت المتانات مستقلة. الصيغة مستقلة فقط، وليست بديلًا عن نماذج الإجهاد المشترك أو الأنظمة المرتبة في StressSystems.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/stresssystems/method/",
+      "stage": "pending-full",
+      "topic": "stresssystems — منهجية",
+      "review": "في مثال نجاحات مستقلة متماثلة باحتمال R، احتمال نجاح s على الأقل من k يساوي ذيل ثنائي الحدين. الصيغة مستقلة فقط، وليست بديلًا عن نماذج الإجهاد المشترك أو الأنظمة المرتبة في StressSystems.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/stresssystems/example/",
+      "stage": "pending-full",
+      "topic": "stresssystems — مثال",
+      "review": "قارن النظام المتسلسل 0.512 بنظام نجاح مكون واحد على الأقل: 1−0.2³=0.992. تختلف الهندسة رغم نفس موثوقية المكونات. الصيغة مستقلة فقط، وليست بديلًا عن نماذج الإجهاد المشترك أو الأنظمة المرتبة في StressSystems.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sup-score-growth/",
+      "stage": "pending-full",
+      "topic": "sup-score-growth — مقدمة",
+      "review": "إذا كان لدينا عدد كبير من اتجاهات الوحدات المحتملة واختبرنا كل اتجاه ثم اخترنا الأعلى، فإن قيمة الاختبار المختارة ليست كاختبار اتجاه واحد محدد مسبقًا. إحصاء supremum يلخص البحث الكامل، ويحتاج معايرة تأخذ الاختيار في الاعتبار. المثال المستقل للتوضيح فقط؛ ترابط درجات score وبنية النموذج قد يغيران التوزيع والعتبة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sup-score-growth/method/",
+      "stage": "pending-full",
+      "topic": "sup-score-growth — منهجية",
+      "review": "S(γ) إحصاء score عند اتجاه مرشح γ، وT هو أكبر قيمة مطلقة معيارية عبر المرشحين. التوزيع الصفري يعتمد على الترابط بين الاتجاهات. المثال المستقل للتوضيح فقط؛ ترابط درجات score وبنية النموذج قد يغيران التوزيع والعتبة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/sup-score-growth/example/",
+      "stage": "pending-full",
+      "topic": "sup-score-growth — مثال",
+      "review": "حاكِ في تجربة مبسطة ثلاثة متغيرات طبيعية معيارية مستقلة واحسب أقصاها المطلق لكل تكرار، ثم قارن مئينه 95% بمئين |Z| المفرد. المثال المستقل للتوضيح فقط؛ ترابط درجات score وبنية النموذج قد يغيران التوزيع والعتبة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/tpl-grl-ss-model/",
+      "stage": "pending-full",
+      "topic": "tpl-grl-ss-model — مقدمة",
+      "review": "يمكن أن تكون المتانة محدودة على (0,1) في نموذج Topp–Leone بينما يتبع الإجهاد نموذجًا موجبًا آخر. يجب أن يكونا على مقياس قابل للمقارنة؛ ثم ندمج احتمالات الإجهاد الأقل من المتانة على كل قيمها. المثال المنتظم والأسي ليس صيغة TPL–GRL. انتبه إلى الوحدات والدعم وافتراض الاستقلال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/tpl-grl-ss-model/method/",
+      "stage": "pending-full",
+      "topic": "tpl-grl-ss-model — منهجية",
+      "review": "إذا كانت X متانة مستقلة ذات كثافة fX ودعم (0,1)، وY إجهادًا بدالة توزيع FY، فإن موثوقية مكون واحد هي التكامل المحدد. المثال المنتظم والأسي ليس صيغة TPL–GRL. انتبه إلى الوحدات والدعم وافتراض الاستقلال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/tpl-grl-ss-model/example/",
+      "stage": "pending-full",
+      "topic": "tpl-grl-ss-model — مثال",
+      "review": "حاكِ 10000 زوج افتراضيًا من التوزيعين واحسب متوسط X>Y. قارن التقدير بالتكامل، ثم استبدل التوزيعين بالتعريفات الأصلية للدراسة. المثال المنتظم والأسي ليس صيغة TPL–GRL. انتبه إلى الوحدات والدعم وافتراض الاستقلال.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/uniti-python/",
+      "stage": "pending-full",
+      "topic": "uniti-python — مقدمة",
+      "review": "نسبة الرطوبة أو الكفاءة قد تكون بين صفر وواحد. الانحدار الخطي العادي قد يتنبأ بنسبة سالبة أو أكبر من واحد. يمكن استعمال نماذج محدودة أو ربط غير خطي يحفظ المجال، مع اختيار توزيع ملائم لنوع البيانات. التحويل لا يحدد وحده توزيع الاستجابة. تختلف إمكانات الوحدة والانحدار والمزائج حسب واجهات الحزمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/uniti-python/method/",
+      "stage": "pending-full",
+      "topic": "uniti-python — منهجية",
+      "review": "تحويل logit للمتوسط μ في (0,1) هو log(μ/(1−μ))، ومعكوسه الدالة اللوجستية. لا يعرف logit عند الطرفين 0 و1. التحويل لا يحدد وحده توزيع الاستجابة. تختلف إمكانات الوحدة والانحدار والمزائج حسب واجهات الحزمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/uniti-python/example/",
+      "stage": "pending-full",
+      "topic": "uniti-python — مثال",
+      "review": "قارن تنبؤين خطيين −0.2 و1.3 بتطبيق تحويل لوجستي على نفس القيم كمتنبئات خطية؛ الناتجان ≈0.4502 و0.7858. هذا ليس تعديلًا احتماليًا للبيانات الأصلية. التحويل لا يحدد وحده توزيع الاستجابة. تختلف إمكانات الوحدة والانحدار والمزائج حسب واجهات الحزمة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/unittrans/",
+      "stage": "pending-full",
+      "topic": "unittrans — مقدمة",
+      "review": "لدينا متغير موجب X ونريد متغيرًا Y بين صفر وواحد. نستطيع اختيار دالة رتيبة قابلة للعكس؛ عندئذ نستعمل نظرية تحويل المتغيرات للحصول على التوزيع والكثافة دون إعادة اختراع نموذج من الصفر. هذا مثال تحويل رتيب؛ راجع قائمة التحويلات الفعلية في UnitTrans، وانتبه لانعكاس المتباينة في التحويل المتناقص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/unittrans/method/",
+      "stage": "pending-full",
+      "topic": "unittrans — منهجية",
+      "review": "إذا h متزايدة وقابلة للعكس، فإن F_Y(y)=F_X(h⁻¹(y))، والكثافة تضرب كثافة X بمطلق مشتقة الدالة العكسية. هذا مثال تحويل رتيب؛ راجع قائمة التحويلات الفعلية في UnitTrans، وانتبه لانعكاس المتباينة في التحويل المتناقص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/unittrans/example/",
+      "stage": "pending-full",
+      "topic": "unittrans — مثال",
+      "review": "عند y=0.5 يقابل x=1؛ قيمة F_Y(0.5)=1−e⁻¹≈0.6321. احسب نفس القيمة عبر محاكاة X ثم تحويله. هذا مثال تحويل رتيب؛ راجع قائمة التحويلات الفعلية في UnitTrans، وانتبه لانعكاس المتباينة في التحويل المتناقص.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/unittransformdist/",
+      "stage": "pending-full",
+      "topic": "unittransformdist — مقدمة",
+      "review": "في المشروع نستخدم Y=1/(1+X) لمتغير X موجب. عندما يزداد X ينخفض Y، لذلك عند تحويل حدث Y≤y يجب عكس المتباينة. هذه خطوة صغيرة لكنها تغير دالة التوزيع بالكامل. مثال أسي تعليمي؛ لا يختبر جميع التوزيعات الأساسية أو الفترات المصححة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/unittransformdist/method/",
+      "stage": "pending-full",
+      "topic": "unittransformdist — منهجية",
+      "review": "المعكوس x=(1−y)/y. بما أن التحويل متناقص ومستمر، تكون F_Y(y)=1−F_X((1−y)/y). مشتقة المعكوس المطلقة 1/y². مثال أسي تعليمي؛ لا يختبر جميع التوزيعات الأساسية أو الفترات المصححة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/unittransformdist/example/",
+      "stage": "pending-full",
+      "topic": "unittransformdist — مثال",
+      "review": "احسب F_Y(0.25)=e⁻⁶≈0.00248 وF_Y(0.75)=e⁻²/³≈0.5134. تزايد القيم يتحقق رغم أن تحويل X نفسه متناقص. مثال أسي تعليمي؛ لا يختبر جميع التوزيعات الأساسية أو الفترات المصححة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/xgamma/",
+      "stage": "pending-full",
+      "topic": "xgamma — مقدمة",
+      "review": "التوزيعات الموجبة تستخدم لوصف أزمنة انتظار أو أعطال. يمكن بناء توزيع من مزيج مكونين معروفين؛ التفسير يساعد في المحاكاة والتحقق من الكثافة. ينبغي التأكد من معلمة المعدل المستخدمة في كل مكون. الشرح للتوزيع القياسي، لا جميع تعميمات xgamma. لا تخلط rate وscale عند البرمجة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/xgamma/method/",
+      "stage": "pending-full",
+      "topic": "xgamma — منهجية",
+      "review": "لتوزيع Xgamma القياسي بمعلمة θ>0، أحد التمثيلات هو مزيج Exp(θ) وGamma(shape=3, rate=θ)، بوزنين θ/(1+θ) و1/(1+θ). الشرح للتوزيع القياسي، لا جميع تعميمات xgamma. لا تخلط rate وscale عند البرمجة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/xgamma/example/",
+      "stage": "pending-full",
+      "topic": "xgamma — مثال",
+      "review": "إذا θ=2 فالوزنان 2/3 و1/3. المتوسط الموزون (2/3)×(1/2)+(1/3)×(3/2)=5/6≈0.8333. الشرح للتوزيع القياسي، لا جميع تعميمات xgamma. لا تخلط rate وscale عند البرمجة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/xgd/",
+      "stage": "pending-full",
+      "topic": "xgd — مقدمة",
+      "review": "عندما نوسع عائلة توزيعات بمعلمات جديدة، يمكن أن تتحسن الملاءمة لكن يصعب التقدير أو التمييز بين المعلمات. نحتاج اختبار المولد والكثافة ودالة الإمكان، ثم مقارنة التقدير العددي أو العصبي تحت سيناريوهات مستقلة. AIC ليس إثبات جدة أو تطابق نظري. الأرقام افتراضية، والتعميمات تحتاج صيغها الموثقة الخاصة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/xgd/method/",
+      "stage": "pending-full",
+      "topic": "xgd — منهجية",
+      "review": "لبيانات IID من كثافة f(x;θ)، لوغاريتم الإمكان هو مجموع log f. تعظيمه يحدد MLE عند وجود حل صالح. يمكن استعمال AIC لمقارنة نماذج ملائمة لنفس البيانات. AIC ليس إثبات جدة أو تطابق نظري. الأرقام افتراضية، والتعميمات تحتاج صيغها الموثقة الخاصة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/xgd/example/",
+      "stage": "pending-full",
+      "topic": "xgd — مثال",
+      "review": "غيّر لوغاريتم الإمكان للنموذج B إلى −47؛ يصبح AIC=100. افحص أيضًا ملاءمة الكثافة والذيل وعدم يقين المعلمات. AIC ليس إثبات جدة أو تطابق نظري. الأرقام افتراضية، والتعميمات تحتاج صيغها الموثقة الخاصة.",
+      "calculation": "",
+      "source_scope": "Review target derived from V3 foundation chapter; full original lesson not individually scientifically verified."
+    },
+    {
+      "route": "/projects/xgd/eqxgd/",
+      "stage": "preliminary-concept",
+      "topic": "48. EQXGD — parameter learning",
+      "review": "هذه قيم افتراضية وليست نتائج EQXGD. يجب فصل بذور التدريب والمحاكاة والاختبار، وفحص قابلية تحديد المعلمات قبل تدريب مقدر.",
+      "calculation": "truth=2; estimates=(1.5,2,2.5); bias=0; MSE=0.5/3≈0.1667; RMSE≈0.4082",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/xgd/gxgd/",
+      "stage": "preliminary-concept",
+      "topic": "49. GXGD — convergence reporting",
+      "review": "لا تعتبر كل قيمة أعادها المحسن نجاحًا. ضع شروطًا للتقارب وصلاحية المعلمات، واحتفظ بسجل الفشل منفصلًا دون اختلاق قيم.",
+      "calculation": "attempts=100; successes=80; sum squared successful error=24; convergence=80%; conditional MSE=0.3",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    },
+    {
+      "route": "/projects/xgd/qxgd/",
+      "stage": "preliminary-concept",
+      "topic": "50. QXGD — quantile diagnostics",
+      "review": "لا تستخدم نسبة الخطأ عندما يكون المقام صفرًا. افحص مستويات متعددة وعدم يقين الكمية التجريبية ولا تدّعِ ملاءمة QXGD من نقطة واحدة.",
+      "calculation": "p=0.9; sample Q=8; model Q=10; signed error=2; relative=2/8=25%",
+      "source_scope": "Arabic introduction sampled; supplementary calculation and limitation reviewed, original derivations and implementation not fully checked."
+    }
+  ]
+}
