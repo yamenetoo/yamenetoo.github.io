@@ -1,0 +1,42 @@
+name: Build advanced tutorial laboratories
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build_tutorial_depth.py'
+      - 'translations/academy/labs-projects.json'
+      - 'translations/academy/labs-chapters.json'
+      - '.github/workflows/tutorial-depth.yml'
+permissions:
+  contents: write
+concurrency:
+  group: tutorial-depth
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4
+      - name: Generate and compare Python/JavaScript numerical results
+        run: |
+          python scripts/build_tutorial_depth.py
+          node --check assets/tutorial-calculations.js
+          node --check assets/tutorial-labs.js
+          python scripts/quality-content.py
+      - name: Stage validated generated pages
+        run: |
+          git config user.name "tutorial-depth[bot]"
+          git config user.email "tutorial-depth[bot]@users.noreply.github.com"
+          git add projects ar/projects fa/projects ru/projects assets/tutorial-labs assets/tutorial-calculations.js translations/academy/tutorial-depth-report.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish 94 mathematical laboratories in four languages and deepen all tutorials"
+          git push origin HEAD:refs/heads/tutorial-depth/generated-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tutorial-depth-report
+          path: translations/academy/tutorial-depth-report.json
