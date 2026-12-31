@@ -1,0 +1,343 @@
+[
+  [
+    "jamsml-templates",
+    "Text RTL; equations LTR",
+    [
+      "Multilingual scientific manuscript preparation",
+      "A scientific document must preserve semantic structure, mathematical notation and references while handling different writing directions. These are manuscript templates, not a scientific review or an IEEE endorsement.",
+      "Choose the correct language and Word or LaTeX source;Apply paragraph and equation styles rather than manual spacing;Compile and inspect the PDF, checking references, captions and column widths",
+      "In an Arabic paragraph insert y=β₀+β₁x, add a numbered table and cross-reference, then verify that the formula remains left-to-right after PDF export.",
+      "The English template uses pdfLaTeX and Arabic/Persian templates use LuaLaTeX according to the source. A template cannot verify scientific correctness or current submission rules.",
+      "Why should equation symbols not be reversed in an RTL paragraph?",
+      "Their mathematical order carries meaning."
+    ],
+    [
+      "آماده‌سازی مقاله علمی چندزبانه",
+      "سند علمی باید ساختار، نمادهای ریاضی و ارجاعات را در جهت‌های نوشتاری متفاوت حفظ کند. این‌ها قالب مقاله‌اند، نه داوری علمی یا تأیید IEEE.",
+      "زبان و فایل Word یا LaTeX مناسب را انتخاب کنید؛از سبک پاراگراف و فرمول به جای فاصله‌گذاری دستی استفاده کنید؛PDF را از نظر ارجاع، عنوان شکل و عرض ستون بررسی کنید",
+      "در پاراگراف فارسی y=β₀+β₁x و جدول شماره‌دار درج کنید؛ پس از خروجی، جهت چپ‌به‌راست فرمول را بررسی کنید.",
+      "طبق منبع انگلیسی با pdfLaTeX و عربی/فارسی با LuaLaTeX کامپایل می‌شوند. قالب صحت علمی یا مقررات فعلی ارسال را تضمین نمی‌کند.",
+      "چرا نباید نمادهای فرمول را در پاراگراف راست‌به‌چپ معکوس کرد؟",
+      "ترتیب ریاضی معنا دارد."
+    ],
+    [
+      "Подготовка многоязычной научной рукописи",
+      "Документ должен сохранять структуру, формулы и ссылки при разных направлениях письма. Это шаблоны рукописей, не научная экспертиза и не одобрение IEEE.",
+      "Выберите язык и источник Word или LaTeX;Используйте стили абзацев и формул;Соберите PDF и проверьте ссылки, подписи и ширину колонок",
+      "В арабский абзац вставьте y=β₀+β₁x, нумерованную таблицу и ссылку; после экспорта проверьте направление формулы слева направо.",
+      "По документации для английского используется pdfLaTeX, для арабского и персидского — LuaLaTeX. Шаблон не гарантирует научную корректность или соответствие текущим правилам.",
+      "Почему нельзя менять порядок символов формулы?",
+      "Математический порядок определяет смысл."
+    ]
+  ],
+  [
+    "statistical-repository",
+    "Scientific target → data domain → model → validation",
+    [
+      "Choosing the statistical method before the software",
+      "The repository collects independent statistical packages and studies. A bounded proportion, a system-reliability event and a monitored process percentile are different estimands with different data assumptions.",
+      "Define the estimand and observation mechanism;Select the relevant branch and verify its parameter conventions;Run a known reference case, then fit data and quantify uncertainty",
+      "For a proportion in (0,1), investigate UnitTrans; for a stress–strength success event, StressSystems; for a changing process percentile, bootqcc.",
+      "Branches are not interchangeable. Read their actual documentation and distinguish package implementation from proposed research or simulation evidence.",
+      "Which branch is relevant to monitoring a percentile over time?",
+      "bootqcc, subject to its control-chart assumptions."
+    ],
+    [
+      "انتخاب روش آماری پیش از نرم‌افزار",
+      "مخزن مجموعه‌ای از بسته‌ها و مطالعات مستقل است. نسبت محدود، رویداد قابلیت اطمینان و چندک فرایند اهداف متفاوت با فرض‌های متفاوت‌اند.",
+      "کمیت هدف و سازوکار مشاهده را تعریف کنید؛شاخه مناسب و پارامتردهی را بررسی کنید؛حالت مرجع معلوم را اجرا و سپس داده و عدم قطعیت را تحلیل کنید",
+      "برای نسبت در (0,1) به UnitTrans، برای موفقیت تنش–مقاومت به StressSystems و برای پایش چندک به bootqcc مراجعه کنید.",
+      "شاخه‌ها جایگزین یکدیگر نیستند. مستندات واقعی و تفاوت پیاده‌سازی با طرح پژوهشی و شبیه‌سازی را بررسی کنید.",
+      "کدام شاخه برای پایش چندک مناسب است؟",
+      "bootqcc با فرض‌های نمودار کنترل."
+    ],
+    [
+      "Выбор статистического метода до выбора программы",
+      "Репозиторий объединяет независимые пакеты и исследования. Ограниченная доля, надёжность системы и контролируемый квантиль — разные целевые величины с разными предположениями.",
+      "Определите целевую величину и механизм наблюдения;Выберите ветвь и проверьте параметризацию;Выполните известный эталон, затем оцените данные и неопределённость",
+      "Для доли в (0,1) изучите UnitTrans; для события прочность–нагрузка — StressSystems; для контроля квантиля — bootqcc.",
+      "Ветви не взаимозаменяемы. Читайте документацию и различайте реализацию, исследовательское предложение и симуляционные свидетельства.",
+      "Какая ветвь подходит для мониторинга квантиля?",
+      "bootqcc при подходящих предположениях."
+    ]
+  ],
+  [
+    "stresssystems",
+    "R=P(X>Y); R_series=∏R_i (independent)",
+    [
+      "Stress–strength reliability for systems",
+      "A component succeeds when its random strength X exceeds stress Y. A system may require all components, at least s of k, or an ordered chain. The event must be specified before estimating its probability.",
+      "Define strength, stress, units and success rule;Fit marginal distributions and justify dependence assumptions;Compute reliability by integration or simulation and quantify estimation uncertainty",
+      "Two independent components each have reliability 0.9; a series system requires both, so R=0.9×0.9=0.81.",
+      "Shared loads can make component successes dependent; the product rule then fails. Compare estimation bias, coverage and interval length, not only a point estimate.",
+      "Three independent series components have reliability 0.8 each. Find R.",
+      "0.8³=0.512."
+    ],
+    [
+      "قابلیت اطمینان سامانه‌های تنش–مقاومت",
+      "مؤلفه وقتی موفق است که مقاومت تصادفی X از تنش Y بیشتر باشد. سامانه ممکن است موفقیت همه، دست‌کم s از k یا زنجیره مرتب را بخواهد. رویداد باید پیش از برآورد مشخص شود.",
+      "مقاومت، تنش، واحد و قاعده موفقیت را تعریف کنید؛توزیع‌های حاشیه‌ای و فرض وابستگی را بررسی کنید؛احتمال را با انتگرال یا شبیه‌سازی و عدم قطعیت برآورد کنید",
+      "دو مؤلفه مستقل هر کدام قابلیت اطمینان 0.9 دارند؛ سامانه سری به هر دو نیاز دارد، پس R=0.81.",
+      "بار مشترک می‌تواند وابستگی ایجاد کند؛ حاصل‌ضرب فقط تحت استقلال معتبر است. اریبی، پوشش و طول بازه را مقایسه کنید.",
+      "سه مؤلفه مستقل سری با قابلیت 0.8؟",
+      "0.8³=0.512."
+    ],
+    [
+      "Надёжность систем прочность–нагрузка",
+      "Компонент работает, когда случайная прочность X превышает нагрузку Y. Система может требовать все, не менее s из k или упорядоченную цепочку. Событие задаётся до оценки вероятности.",
+      "Определите прочность, нагрузку, единицы и правило успеха;Оцените маргинальные законы и обоснуйте зависимость;Вычислите надёжность интегрированием или симуляцией и оцените неопределённость",
+      "Два независимых компонента надёжны с вероятностью 0.9 каждый; последовательная система требует оба, R=0.81.",
+      "Общая нагрузка может создавать зависимость, нарушая правило произведения. Сравнивайте смещение, покрытие и длину интервала.",
+      "Три независимых последовательных компонента по 0.8?",
+      "0.8³=0.512."
+    ]
+  ],
+  [
+    "bootqcc",
+    "Signal if T<LCL or T>UCL",
+    [
+      "Parametric bootstrap control charts",
+      "A stable mean does not ensure stable extreme quantiles. Bootstrap control charts estimate limits for a chosen statistic using subgroups generated under a fitted reference law, then freeze the limits for monitoring.",
+      "Choose subgroup size, statistic, baseline distribution and false-alarm target;Fit the reference law and bootstrap the statistic in Phase I;Freeze limits and assess signals and run lengths on new Phase II subgroups",
+      "For illustrative LCL=8.1,UCL=12.4 and T=12.8, the statistic exceeds the upper limit by 0.4.",
+      "A signal is a reason to investigate, not proof of a defect. Serial dependence, re-estimation and subgroup size affect false alarms; evaluate run-length distributions.",
+      "Does T=11.5 signal with the same limits?",
+      "No, it is between the limits."
+    ],
+    [
+      "نمودار کنترل بوت‌استرپ پارامتری",
+      "پایداری میانگین، پایداری چندک‌های انتهایی را تضمین نمی‌کند. نمودار بوت‌استرپ با زیرگروه‌های تولیدشده از توزیع مرجع برازش‌شده، حدود آماره را تخمین می‌زند و برای پایش ثابت می‌کند.",
+      "حجم زیرگروه، آماره، قانون پایه و نرخ هشدار کاذب هدف را تعیین کنید؛در فاز اول توزیع را برازش و آماره را بوت‌استرپ کنید؛حدود ثابت را در فاز دوم روی داده تازه و طول دنباله ارزیابی کنید",
+      "با حدود آموزشی 8.1 و12.4، مقدار 12.8 به اندازه 0.4 از حد بالا می‌گذرد.",
+      "هشدار نیاز به بررسی دارد، نه اثبات عیب. وابستگی سریالی، برآورد مجدد و حجم زیرگروه بر هشدار کاذب اثر دارند؛ توزیع طول دنباله را بررسی کنید.",
+      "آیا T=11.5 هشدار می‌دهد؟",
+      "خیر؛ بین دو حد است."
+    ],
+    [
+      "Параметрические бутстрэп-карты контроля",
+      "Стабильное среднее не гарантирует стабильность крайних квантилей. Бутстрэп оценивает границы статистики по подгруппам из подобранного эталонного закона, затем фиксирует их.",
+      "Задайте объём подгруппы, статистику, закон и уровень ложных тревог;В фазе I оцените закон и бутстрэп-распределение;В фазе II примените фиксированные границы к новым подгруппам и оцените длины серий",
+      "При учебных LCL=8.1,UCL=12.4 и T=12.8 верхняя граница превышена на 0.4.",
+      "Сигнал требует расследования, но не доказывает дефект. Зависимость, переоценка и размеры подгрупп влияют на ложные тревоги; изучайте распределение длины серии.",
+      "Сигнализирует ли T=11.5?",
+      "Нет, значение между границами."
+    ]
+  ],
+  [
+    "bkwg",
+    "H(x)=I_{1−(1−F(x)^a)^b}(c,d)",
+    [
+      "Beta Kumaraswamy-G distribution construction",
+      "A flexible distribution can be formed by transforming baseline probabilities rather than directly guessing a density. The BKwG package implements the published family, nested submodels and several estimators.",
+      "Choose a baseline with appropriate support and positive shape parameters;Apply the Kumaraswamy CDF to F then the beta CDF;Fit on identical observations and compare likelihood, spacing and distance methods",
+      "If F(x)=0.4 and a=b=c=d=1, the Kumaraswamy step gives 0.4 and the uniform beta CDF returns 0.4.",
+      "This identity is an implementation check, not a novelty proof. Near nested families different parameter combinations can generate similar shapes; inspect identifiability and uncertainty.",
+      "What model is recovered when all four shapes equal one?",
+      "The baseline F."
+    ],
+    [
+      "ساخت خانواده توزیع Beta Kumaraswamy-G",
+      "به جای حدس مستقیم چگالی، می‌توان احتمال‌های توزیع پایه را تبدیل کرد. BKwG خانواده منتشرشده، زیرمدل‌ها و روش‌های مختلف برآورد را پیاده می‌کند.",
+      "توزیع پایه با تکیه‌گاه مناسب و پارامترهای شکل مثبت انتخاب کنید؛تابع توزیع Kumaraswamy و سپس Beta را روی F اعمال کنید؛روی مشاهدات یکسان برازش و روش‌ها را مقایسه کنید",
+      "اگر F(x)=0.4 و a=b=c=d=1، تبدیل اول 0.4 و تابع توزیع Beta یکنواخت نیز 0.4 می‌دهد.",
+      "این همانی آزمون پیاده‌سازی است، نه اثبات نوآوری. نزدیک زیرمدل‌ها ترکیب‌های مختلف پارامتر ممکن است شکل مشابه بسازند؛ شناسایی‌پذیری را بررسی کنید.",
+      "اگر همه شکل‌ها یک باشند؟",
+      "توزیع پایه F."
+    ],
+    [
+      "Построение семейства Beta Kumaraswamy-G",
+      "Гибкий закон можно получить преобразованием вероятностей базового CDF. BKwG реализует опубликованное семейство, вложенные модели и несколько оценивателей.",
+      "Выберите базовый закон с подходящим носителем и положительные формы;Примените CDF Кумарасвами к F, затем бета-CDF;Оцените на одинаковых данных и сравните методы",
+      "Если F(x)=0.4 и a=b=c=d=1, первый шаг даёт 0.4, равномерная бета-CDF также 0.4.",
+      "Это проверка реализации, не доказательство новизны. Вблизи вложенных моделей разные параметры могут давать сходные формы; проверяйте идентифицируемость.",
+      "Что получается при четырёх единичных формах?",
+      "Базовый F."
+    ]
+  ],
+  [
+    "unittrans",
+    "Y=1/(1+X); X=1/Y−1",
+    [
+      "Model construction on the unit interval",
+      "A proportion strictly between zero and one needs a model with compatible support. Monotone transformations of suitable baseline variables create bounded distributions; the likelihood must account for the Jacobian.",
+      "Choose a compatible baseline and monotone map;Derive inverse, CDF direction and Jacobian;Fit candidates on identical data and inspect quantiles and uncertainty",
+      "X=1 gives Y=0.5; X=3 gives Y=0.25. Larger X maps to smaller Y.",
+      "A decreasing map reverses inequalities. Exact zero and one require a boundary model or justified handling; never ignore the observation mechanism.",
+      "Find X when Y=0.2.",
+      "4."
+    ],
+    [
+      "ساخت توزیع روی بازه واحد",
+      "نسبت بین صفر و یک به توزیعی با تکیه‌گاه سازگار نیاز دارد. تبدیل یکنواخت متغیر پایه توزیع محدود ایجاد می‌کند؛ ژاکوبین باید در درستنمایی لحاظ شود.",
+      "قانون پایه و تبدیل مناسب را انتخاب کنید؛معکوس، جهت CDF و ژاکوبین را به دست آورید؛مدل‌ها را روی داده یکسان برازش و چندک و عدم قطعیت را بررسی کنید",
+      "X=1 به Y=0.5 و X=3 به Y=0.25 تبدیل می‌شود. افزایش X مقدار Y را کاهش می‌دهد.",
+      "تبدیل نزولی نامساوی را معکوس می‌کند. صفر و یک دقیق نیازمند مدل مرزی یا توجیه‌اند.",
+      "اگر Y=0.2 باشد X چیست؟",
+      "4."
+    ],
+    [
+      "Построение распределений на единичном интервале",
+      "Доля строго между нулём и единицей требует совместимого носителя. Монотонные преобразования базовой величины дают ограниченные законы; правдоподобие учитывает якобиан.",
+      "Выберите совместимый базовый закон и отображение;Выведите обратное отображение, направление CDF и якобиан;Оцените модели на одинаковых данных и проверьте квантили",
+      "X=1 даёт Y=0.5, X=3 — Y=0.25. Рост X уменьшает Y.",
+      "Убывающее отображение обращает неравенство. Точные нули и единицы требуют отдельной модели или обоснования.",
+      "Найдите X при Y=0.2.",
+      "4."
+    ]
+  ],
+  [
+    "unittransformdist",
+    "G(y)=1−F(1/y−1); g(y)=f(1/y−1)/y²",
+    [
+      "Deriving the distribution and its density",
+      "For positive continuous X, Y=1/(1+X) belongs to (0,1). Because the transformation decreases, the new CDF is a survival probability of the original variable, and the new density uses the absolute derivative.",
+      "Invert y to obtain x=1/y−1;Reverse the CDF inequality and multiply the density by the Jacobian;Fit the transformed model and compare ordinary and corrected profile intervals in simulation",
+      "At y=0.25, x=3. If F(3)=0.8 then G(0.25)=1−0.8=0.2.",
+      "Check normalization, monotonicity and endpoint limits. Simulation coverage of corrected intervals is design-specific; record failed optimizations.",
+      "If F(1)=0.6, what is G(0.5)?",
+      "0.4."
+    ],
+    [
+      "استخراج تابع توزیع و چگالی تبدیل‌شده",
+      "برای X مثبت پیوسته، Y=1/(1+X) در (0,1) است. چون تبدیل نزولی است، CDF جدید احتمال بقای X و چگالی حاصل مشتق مطلق است.",
+      "معکوس x=1/y−1 را به دست آورید؛جهت نامساوی CDF را معکوس و چگالی را در ژاکوبین ضرب کنید؛مدل و بازه‌های درستنمایی پروفایل عادی و اصلاح‌شده را مقایسه کنید",
+      "در y=0.25 معکوس ۳ است. اگر F(3)=0.8، مقدار G برابر 0.2 است.",
+      "نرمال‌سازی، یکنوایی و حدود انتهایی را بررسی کنید. پوشش شبیه‌سازی به طرح وابسته است؛ شکست بهینه‌سازی را ثبت کنید.",
+      "اگر F(1)=0.6، G(0.5)؟",
+      "0.4."
+    ],
+    [
+      "Вывод CDF и плотности преобразования",
+      "Для положительной непрерывной X величина Y=1/(1+X) лежит в (0,1). Поскольку отображение убывает, новая CDF равна вероятности выживания исходной величины; плотность использует абсолютную производную.",
+      "Получите обратное x=1/y−1;Обратите неравенство CDF и умножьте плотность на якобиан;Оцените модель и сравните обычные и исправленные профильные интервалы",
+      "При y=0.25 обратное значение 3. Если F(3)=0.8, то G=0.2.",
+      "Проверьте нормировку, монотонность и границы. Покрытие в симуляции зависит от дизайна; регистрируйте неудачи оптимизации.",
+      "При F(1)=0.6 чему равно G(0.5)?",
+      "0.4."
+    ]
+  ],
+  [
+    "uniti-python",
+    "L_left=F(c); L_right=1−F(c); L_exact=f(y)",
+    [
+      "Bounded data and censoring in Python",
+      "An exact proportion and a value known only to be below a detection threshold carry different information. UnitI provides bounded distributions and fitting workflows including regression, mixtures and censoring.",
+      "Choose a compatible transformed distribution and define censoring;Construct the likelihood contributions for the observation mechanism;Fit candidates and check held-out quantiles, residuals and boundary behaviour",
+      "If only Y<0.2 is observed and F(0.2)=0.15, its likelihood contribution is 0.15, not a density at 0.2.",
+      "Do not replace censored observations by the threshold without justification. Mixtures can have poorly identified parameters even when likelihood is high.",
+      "For right censoring at 0.8 with F(0.8)=0.9?",
+      "0.1."
+    ],
+    [
+      "داده محدود و سانسورشده در Python",
+      "نسبت دقیق و مقداری که فقط می‌دانیم کمتر از حد تشخیص است اطلاعات متفاوت دارند. UnitI مدل‌های محدود، رگرسیون، آمیخته و قواعد سانسور ارائه می‌دهد.",
+      "توزیع سازگار و سانسور را تعریف کنید؛سهم درستنمایی سازوکار مشاهده را بنویسید؛مدل‌ها را برازش و چندک و رفتار مرز را بررسی کنید",
+      "اگر فقط Y<0.2 معلوم و F(0.2)=0.15 باشد، سهم درستنمایی 0.15 است، نه چگالی در 0.2.",
+      "داده سانسورشده را بدون توجیه با آستانه جایگزین نکنید. مدل آمیخته ممکن است پارامترهای کم‌شناسایی‌پذیر داشته باشد.",
+      "سانسور راست در 0.8 با F(0.8)=0.9؟",
+      "0.1."
+    ],
+    [
+      "Ограниченные и цензурированные данные в Python",
+      "Точная доля и значение, известное только как ниже порога обнаружения, содержат разную информацию. UnitI предоставляет ограниченные модели, регрессию, смеси и цензурирование.",
+      "Выберите совместимый закон и механизм цензурирования;Запишите вклады в правдоподобие;Оцените кандидатов и проверьте квантили, остатки и границы",
+      "Если известно лишь Y<0.2 и F(0.2)=0.15, вклад равен 0.15, а не плотности в 0.2.",
+      "Не заменяйте цензурированное значение порогом без обоснования. Параметры смеси могут быть слабо идентифицируемыми.",
+      "Правое цензурирование в 0.8 при F(0.8)=0.9?",
+      "0.1."
+    ]
+  ],
+  [
+    "kwlccharts",
+    "ARL=1/p (independent constant signal probability)",
+    [
+      "Monitoring Kumaraswamy–Lindley percentiles",
+      "A high lifetime percentile can reveal deterioration that a mean conceals. The project calibrates control limits using a Kumaraswamy–Lindley baseline and bootstrap samples under its parameter constraints.",
+      "Declare fixed and fitted shape parameters and percentile;Simulate reference subgroups and bootstrap the estimator;Freeze limits and validate signal rates and run lengths on new data",
+      "If independent subgroups signal with constant probability 0.01, ideal geometric average run length is 1/0.01=100.",
+      "Estimated limits and serial dependence can alter the geometric reference. This is a theoretical check, not a recorded package result.",
+      "What if the constant signal probability is 0.02?",
+      "ARL=50."
+    ],
+    [
+      "پایش چندک‌های Kumaraswamy–Lindley",
+      "چندک بالای عمر می‌تواند افتی را نشان دهد که میانگین پنهان می‌کند. پروژه با توزیع پایه و نمونه‌های بوت‌استرپ تحت قیود پارامتر، حدود کنترل را کالیبره می‌کند.",
+      "پارامتر ثابت و برآوردی و چندک را مشخص کنید؛زیرگروه مرجع و توزیع بوت‌استرپ برآوردگر را بسازید؛حدود را ثابت و نرخ هشدار و طول دنباله را روی داده تازه بررسی کنید",
+      "با احتمال ثابت هشدار 0.01 و زیرگروه مستقل، میانگین طول هندسی ۱۰۰ است.",
+      "حدود برآوردشده و وابستگی سریالی می‌توانند مرجع هندسی را تغییر دهند. این آزمون نظری است نه نتیجه ثبت‌شده بسته.",
+      "اگر احتمال 0.02 شود؟",
+      "ARL=50."
+    ],
+    [
+      "Контроль квантилей Kumaraswamy–Lindley",
+      "Высокий квантиль времени жизни может выявлять ухудшение, незаметное в среднем. Проект калибрует границы по базовому закону и бутстрэп-выборкам при заданных ограничениях.",
+      "Задайте фиксированные и оцениваемые параметры и квантиль;Сгенерируйте эталонные подгруппы и бутстрэп оценивателя;Зафиксируйте границы и проверьте тревоги и длины серий",
+      "При независимых подгруппах и постоянной вероятности тревоги 0.01 идеальная средняя длина геометрической серии равна 100.",
+      "Оценённые границы и зависимость меняют геометрический эталон. Это теоретическая проверка, не архивный результат пакета.",
+      "Если вероятность 0.02?",
+      "ARL=50."
+    ]
+  ],
+  [
+    "lgbootstrapcontrolchart",
+    "ARL_hat=(Σ R_b)/B",
+    [
+      "Bootstrap monitoring of Lindley-geometric percentiles",
+      "Run length is the number of future subgroups until the first control signal. This research separates bootstrap limit estimation from repeated Monte Carlo evaluation of run lengths.",
+      "Choose baseline parameters, percentile and simulation budgets;Construct bootstrap control limits using reference samples;Simulate independent monitoring runs and summarize limits and run lengths",
+      "Four illustrative run lengths 8,10,14,20 sum to 52; divide by four to obtain 13.",
+      "Do not discard censored runs without reporting the censoring rule. Separate the variability of estimated limits from variability of run length.",
+      "Add a fifth run length 23. New average?",
+      "75/5=15."
+    ],
+    [
+      "پایش چندک Lindley-geometric با بوت‌استرپ",
+      "طول دنباله تعداد زیرگروه‌های آینده تا نخستین هشدار کنترل است. پژوهش برآورد حدود بوت‌استرپ را از ارزیابی تکراری مونت‌کارلو جدا می‌کند.",
+      "پارامتر پایه، چندک و بودجه شبیه‌سازی را تعیین کنید؛حدود کنترل را از نمونه مرجع بسازید؛دنباله‌های مستقل را شبیه‌سازی و حدود و طول‌ها را خلاصه کنید",
+      "طول‌های آموزشی 8،10،14،20 مجموع 52 دارند؛ میانگین 13 است.",
+      "دنباله سانسورشده را بدون گزارش قاعده حذف نکنید. تغییرپذیری حدود را از تغییرپذیری طول دنباله جدا کنید.",
+      "با افزودن طول 23؟",
+      "75/5=15."
+    ],
+    [
+      "Бутстрэп-контроль квантилей Lindley-geometric",
+      "Длина серии — число будущих подгрупп до первой тревоги. Исследование отделяет оценивание бутстрэп-границ от повторной проверки Монте-Карло.",
+      "Задайте базовые параметры, квантиль и бюджеты;Постройте границы по эталонным выборкам;Симулируйте независимые серии и обобщите границы и длины",
+      "Учебные длины 8,10,14,20 суммируются до 52; среднее 13.",
+      "Не исключайте цензурированные серии без указания правила. Различайте вариацию оценённых границ и длин серий.",
+      "При добавлении длины 23?",
+      "75/5=15."
+    ]
+  ],
+  [
+    "tpl-grl-ss-model",
+    "R_k=E[F_Y(X)^k] (conditionally independent loads)",
+    [
+      "Reliability under repeated stress",
+      "A bounded Topp–Leone strength and positive generalized-Rayleigh stress require compatible physical units. Repeated loads share the same random strength, so conditional success and marginal reliability are different.",
+      "Define supports, units and the exact success event;Estimate both distributions under the documented parameter convention;For conditionally independent loads, integrate F_Y(x)^k over the strength law",
+      "At a fixed strength x with F_Y(x)=0.8, two independent loads both fall below x with probability 0.64. This is conditional, not marginal.",
+      "Conditional independence of loads does not imply independence of marginal successes sharing X. Distinguish repeated loads, ordered events and cascade models.",
+      "For three such loads at the same x?",
+      "0.8³=0.512."
+    ],
+    [
+      "قابلیت اطمینان تحت تنش‌های تکراری",
+      "مقاومت محدود Topp–Leone و تنش مثبت Rayleigh تعمیم‌یافته باید واحد سازگار داشته باشند. بارهای تکراری مقاومت تصادفی مشترک دارند؛ موفقیت شرطی و قابلیت حاشیه‌ای متفاوت‌اند.",
+      "تکیه‌گاه، واحد و رویداد موفقیت را تعریف کنید؛دو توزیع را با پارامتردهی مستند برآورد کنید؛برای بارهای مستقل شرطی F_Y(x)^k را روی قانون مقاومت انتگرال بگیرید",
+      "در مقاومت ثابت x با F_Y(x)=0.8، احتمال کمتر بودن هر دو بار مستقل 0.64 است. این احتمال شرطی است.",
+      "استقلال شرطی بارها به معنی استقلال موفقیت‌های حاشیه‌ای با X مشترک نیست. بار تکراری، زنجیره و آبشار را جدا کنید.",
+      "برای سه بار در همان x؟",
+      "0.8³=0.512."
+    ],
+    [
+      "Надёжность при повторных нагрузках",
+      "Ограниченная прочность Topp–Leone и положительная обобщённая нагрузка Рэлея требуют согласованных единиц. Повторные нагрузки делят случайную прочность, поэтому условный и маргинальный успех различаются.",
+      "Задайте носители, единицы и событие;Оцените законы в документированной параметризации;Для условно независимых нагрузок интегрируйте F_Y(x)^k по закону прочности",
+      "При фиксированном x с F_Y(x)=0.8 вероятность двух нагрузок ниже x равна 0.64. Это условная вероятность.",
+      "Условная независимость не означает независимость маргинальных успехов с общей X. Различайте повторные нагрузки, цепочки и каскады.",
+      "Для трёх нагрузок при том же x?",
+      "0.8³=0.512."
+    ]
+  ]
+]
