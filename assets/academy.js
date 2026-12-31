@@ -1,0 +1,55 @@
+(()=>{"use strict";
+const lang=document.documentElement.lang||"en";
+const storeKey="mya-academy-v1";
+let memory={read:{},solved:{}};
+const root=document.documentElement;
+function load(){try{const x=JSON.parse(localStorage.getItem(storeKey)||"{}");return {read:x.read&&typeof x.read==="object"?x.read:{},solved:x.solved&&typeof x.solved==="object"?x.solved:{}}}catch{return memory}}
+function save(s){memory=s;try{localStorage.setItem(storeKey,JSON.stringify(s))}catch{}}
+const all=(s,ctx=document)=>Array.from(ctx.querySelectorAll(s));
+fetch("/assets/academy-manifest.json",{credentials:"same-origin"}).then(r=>{if(!r.ok)throw Error("manifest "+r.status);return r.json()}).then(data=>{
+const labels=data.labels[lang]||data.labels.en;const routeList=Object.values(data.routes).flat();const routeSet=new Set(routeList);
+let state=load();
+const readCount=slug=>(slug==="all"?routeList:(data.routes[slug]||[])).filter(r=>state.read[r]===true).length;
+function sync(){
+  for(const el of all("[data-academy-progress]")){
+    const n=readCount(el.dataset.academyProgress),total=Number(el.dataset.total);
+    const count=el.querySelector("[data-academy-count]"),p=el.querySelector("progress");
+    if(count)count.textContent=n+" / "+total;if(p)p.value=n;
+  }
+  for(const el of all("[data-academy-complete]")){
+    const done=state.read[el.dataset.academyComplete]===true;
+    el.setAttribute("aria-pressed",String(done));el.textContent=done?labels.undo:labels.done;
+  }
+  for(const el of all("[data-academy-lesson-link]")){
+    const tick=el.querySelector(".academy-tick");if(tick)tick.textContent=state.read[el.dataset.academyLessonLink]===true?"✓":"";
+  }
+  for(const el of all("[data-academy-solved]"))el.textContent=state.solved[el.dataset.academySolved]===true?labels.saved:labels.unsolved;
+}
+for(const btn of all("[data-academy-complete]"))btn.addEventListener("click",()=>{
+  const key=btn.dataset.academyComplete;if(!routeSet.has(key))return;
+  state=load();state.read[key]=!state.read[key];save(state);sync();
+});
+for(const form of all("[data-academy-quiz]")){
+  const status=form.querySelector(".academy-feedback"),solution=form.querySelector(".academy-solution");
+  form.addEventListener("submit",e=>{
+    e.preventDefault();const selected=form.querySelector('input[name="academy-answer"]:checked');
+    if(!selected){status.textContent=labels.choose;return}
+    const correct=Number(selected.value)===Number(form.dataset.correct);
+    status.textContent=correct?labels.correct:labels.wrong;
+    if(solution)solution.open=true;
+    if(correct){state=load();state.solved[form.dataset.academyQuiz]=true;save(state);sync()}
+  });
+  form.addEventListener("reset",()=>{status.textContent="";if(solution)solution.open=false});
+}
+for(const el of all("[data-academy-reset]"))el.addEventListener("click",()=>{if(confirm(labels.resetConfirm)){state={read:{},solved:{}};save(state);sync()}});
+const input=document.getElementById("academy-search"),category=document.getElementById("academy-category");
+if(input&&category){
+  const cards=all("[data-academy-card]"),count=document.getElementById("academy-filter-count"),empty=document.getElementById("academy-empty");
+  const normalize=s=>s.normalize("NFKC").toLocaleLowerCase().replace(/[يى]/g,"ی").replace(/ك/g,"ک").trim();
+  const filter=()=>{let n=0;const q=normalize(input.value);for(const card of cards){const show=(!category.value||card.dataset.category===category.value)&&(!q||normalize(card.textContent).includes(q));card.hidden=!show;if(show)n++}if(count)count.textContent=n+" / "+cards.length;if(empty)empty.hidden=n!==0};
+  input.addEventListener("input",filter);category.addEventListener("change",filter);filter();
+}
+window.addEventListener("storage",e=>{if(e.key===storeKey){state=load();sync()}});
+sync();
+}).catch(()=>{/* Static navigation, questions and expandable solutions remain available. */});
+})();

@@ -1,0 +1,44 @@
+name: Build research academy
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/build_academy.py'
+      - 'translations/academy/cases.json'
+      - '.github/workflows/academy-build.yml'
+permissions:
+  contents: write
+concurrency:
+  group: academy-build
+  cancel-in-progress: true
+jobs:
+  academy:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install parser
+        run: pip install beautifulsoup4==4.13.4
+      - name: Generate and validate learning platform
+        run: |
+          python scripts/build_academy.py
+          node --check assets/academy.js
+          python scripts/quality-content.py
+          git diff --stat
+      - name: Commit validated generated site to review branch
+        run: |
+          git config user.name "research-academy[bot]"
+          git config user.email "research-academy[bot]@users.noreply.github.com"
+          git add academy ar fa ru projects index.html sitemap.xml assets/academy-manifest.json translations/academy/report.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Build multilingual research academy and practical learning paths"
+          git push origin HEAD:refs/heads/academy/generated-${{ github.run_id }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: academy-validation
+          path: |
+            translations/academy/report.json
+            quality-reports/static/editorial-report.json
