@@ -1,10 +1,5 @@
 name: Build editorial research edition
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'scripts/rebuild_editorial.py'
-      - '.github/workflows/editorial-build.yml'
   workflow_dispatch:
 permissions:
   contents: write

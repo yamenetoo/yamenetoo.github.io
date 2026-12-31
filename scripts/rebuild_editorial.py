@@ -107,7 +107,11 @@ def source_appendix(s):
     m=s.find("main");nodes=[]
     for n in list(m.children):
         if isinstance(n,Tag) and ("crumbs" in n.get("class",[]) or "branch-hero" in n.get("class",[])):continue
-        if isinstance(n,Tag):nodes.append(deepcopy(n))
+        if isinstance(n,Tag):
+            copy=deepcopy(n)
+            if copy.name=="h1":copy.name="h3"
+            for heading in copy.find_all("h1"):heading.name="h3"
+            nodes.append(copy)
     # Keep original figures, tables, archived results, examples, and scripts.
     # Prefix IDs only when they collide with the edu- prefix (none in original pages).
     return ''.join(str(x) for x in nodes)
