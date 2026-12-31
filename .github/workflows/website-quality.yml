@@ -40,6 +40,8 @@ jobs:
           node-version: '22'
       - run: pip install 'beautifulsoup4==4.13.4' 'requests==2.32.5'
       - run: python scripts/quality-static.py
+      - name: Validate scientific editorial structure and detect corrupt translation text
+        run: python scripts/quality-content.py
       - if: always()
         uses: actions/upload-artifact@v4
         with:
