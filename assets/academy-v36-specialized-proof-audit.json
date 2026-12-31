@@ -1,0 +1,352 @@
+[
+  {
+    "route": "/projects/bootqcc/phase-one/",
+    "statement": "N_tail∼Bin(B,α/2)",
+    "proof": "عند سحوبات مستقلة وعتبة ذيل ثابتة، نجمع مؤشرات برنولي؛ التوقع Bα/2 والتباين B(α/2)(1−α/2).",
+    "limit": "لا يساوي SD لعدد الذيل خطأ المئين؛ العتبة التجريبية نفسها ليست ثابتة.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/bootqcc/phase-two/",
+    "statement": "P(R≤g)=1−(1−p)^g",
+    "proof": "متمم الحدث هو عدم الإشارة في جميع الدفعات؛ الاستقلال يعطي حاصل الضرب.",
+    "limit": "p ثابت وموجب؛ حدود Phase I العشوائية تستلزم الشرط عليها.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/else/dle1/",
+    "statement": "v₁h₁+v₂h₂−(v₁+v₂)h₁=v₂(h₂−h₁)",
+    "proof": "بتوزيع الضرب وإلغاء v₁h₁ نحصل على الفرق؛ ينعدم عند التطابق.",
+    "limit": "لكل مخرج وزن مختلف؛ ارتباط عالٍ ليس تطابقًا.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/else/weighted-normal/",
+    "statement": "Var(Z)=E[Var(Z|W)]+Var(E[Z|W])",
+    "proof": "نكتب Z−EZ=(Z−E[Z|W])+(E[Z|W]−EZ)، والتوقع الشرطي للحد المختلط صفر.",
+    "limit": "صيغة w²+(1−w)² تفترض استقلال ومتغيرين معياريين؛ المزيج غير الشرطي ليس طبيعيًا بالضرورة.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fast-face-tracking/swift-mo/",
+    "statement": "P(max T_j>c)≤ΣP(T_j>c)",
+    "proof": "حدث تجاوز الأعظم اتحاد أحداث التجاوز؛ حد الاتحاد لا يحتاج استقلالًا.",
+    "limit": "معايرة أقصى المسح تختلف عن معايرة نافذة، ومعايرة الفيديو المتتابع مسألة إضافية.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/data/",
+    "statement": "Lα=a+α(m−a), Uα=b−α(b−m)",
+    "proof": "حل معادلة العضوية الخطية لكل جانب؛ L يصعد وU يهبط مع α.",
+    "limit": "عند الصفر إغلاق الحامل؛ الانتشار الصفري يحتاج اتفاقية.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/",
+    "statement": "هيمنة Pareto: A أفضل أو مساوٍ بكل معيار وأفضل في واحد",
+    "proof": "إذا كان A أقل خطأ وأعرض من B فلا يهيمن أحدهما؛ تعريف الترتيب الجزئي لا يفرض وزنًا.",
+    "limit": "اختيار النموذج يحتاج هدفًا واختبارًا خارجيًا.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/metrics/",
+    "statement": "I=max(0,min(b,d)−max(a,c)); U=(b−a)+(d−c)−I",
+    "proof": "تقاطع مجالين يبدأ بأكبر الحدين الأدنيين وينتهي بأصغر العلويين؛ الاتحاد بالشمول والاستبعاد.",
+    "limit": "IoU=I/U عندما U>0؛ نقطتان صفريتا العرض تحتاجان تعريفًا.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/comparison/",
+    "statement": "n=kq+r; 0≤r<k",
+    "proof": "قسمة إقليدية؛ r طيات بحجم q+1 والبقية q؛ مجموع الأحجام n.",
+    "limit": "2≤k≤n؛ الطيات ليست مستقلة للاستدلال من نتائجها.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/r/",
+    "statement": "n_test=floor(np), n_train=n−n_test",
+    "proof": "تعريف التقسيم العددي يعطي مجموعًا n.",
+    "limit": "يجب ألا تكون إحدى المجموعتين فارغة؛ التقسيم لا يضمن استقلال البيانات الزمنية.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/additive/",
+    "statement": "f(x)=β₀+Σf_j(x_j)",
+    "proof": "إذا أضفنا ثابتًا c إلى f_j وطرحناه من β₀ يبقى التنبؤ نفسه؛ لذا نحتاج قيود تمركز للتحديد.",
+    "limit": "تمثيل spline لا يثبت الاتساق أو اختيار العقوبة.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/beta/",
+    "statement": "a=μφ,b=(1−μ)φ; Var=μ(1−μ)/(1+φ)",
+    "proof": "E[Y]=a/(a+b) وE[Y²]=a(a+1)/[(a+b)(a+b+1)] من نسب Beta؛ اطرح مربع المتوسط.",
+    "limit": "0<μ<1، φ>0؛ لا يشمل النهايتين.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/diamond/",
+    "statement": "d²=Σ_j(a_j−b_j)²",
+    "proof": "مربع معيار إقليدي لمتجه الثلاثية؛ غير سالب وينعدم عند تطابق المتجهين.",
+    "limit": "المربع ليس مسافة مترية (مثل 0،1،2)؛ لا يُساوى بمسافة Diamond الأصلية دون توثيق.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/gbm/",
+    "statement": "∂[(y−f)²/2]/∂f=f−y",
+    "proof": "السالب هو المتبقي؛ إذا طابق المتعلم المتبقي تمامًا تصبح الخسارة (1−η)² من الأصل.",
+    "limit": "لا يضمن ذلك نزول الخسارة لكل نقطة مع شجرة تقريبية.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/glm/",
+    "statement": "Y∼Pois(μ): E[Y]=Var(Y)=μ",
+    "proof": "من دالة توليد الاحتمال exp(μ(z−1)) نستخرج E[Y] وE[Y(Y−1)]، ثم التباين.",
+    "limit": "الرابط يضمن متوسطًا موجبًا؛ افحص فرط التشتت.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/gp/",
+    "statement": "E[f|y]=v y/(v+s²); Var(f|y)=v−v²/(v+s²)",
+    "proof": "f∼N(0,v)، y=f+ε، ε مستقل N(0,s²). إكمال المربع في الكثافة المشتركة يعطي الصيغ.",
+    "limit": "s² تباين لا انحراف معياري؛ التنبؤ بمشاهدة جديدة يضيف الضوضاء.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/kernel/",
+    "statement": "m̂=Σwᵢyᵢ/Σwᵢ",
+    "proof": "مشتقة Σwᵢ(yᵢ−m)² تساوي صفرًا عند المتوسط الموزون؛ المشتقة الثانية موجبة إذا مجموع الأوزان موجب.",
+    "limit": "عرض الحزمة h>0؛ أوزان غاوسية قد تتلاشى عدديًا.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/knn/",
+    "statement": "m̂=k⁻¹Σ_{i∈N_k}yᵢ",
+    "proof": "تقليل مجموع مربعات المتبقيات على مجموعة الجيران المختارة يعطي متوسطها.",
+    "limit": "k عدد صحيح بين 1 وn؛ تعادل المسافات يحتاج سياسة.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/kriging/",
+    "statement": "Σwᵢ=1 ⇒ E[Ẑ]=m",
+    "proof": "إذا المتوسط الثابت m مجهول، E[ΣwᵢZᵢ]=mΣwᵢ؛ شرط عدم التحيز لكل m يفرض المجموع واحدًا.",
+    "limit": "هذا لا يثبت اختيار الأوزان المثلى؛ نحتاج التغاير وحل نظام kriging.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/lasso/",
+    "statement": "β̂=sign(z)max(|z|−λw,0)",
+    "proof": "في الهدف ½(β−z)²+λw|β|، المشتقة على كل جانب β−z±λw، وعند الصفر دون التدرج يحتوي صفرًا إذا |z|≤λw.",
+    "limit": "λw≥0؛ الحل وحيد بسبب الجزء التربيعي؛ لا ينطبق مستقلًا على تصميم غير متعامد.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/lms/",
+    "statement": "median(0,1,4,M²)=2.5 if |M|≥2",
+    "proof": "ترتيب المربعات يجعل الوسطيْن 1 و4؛ المتوسط يتزايد مع M².",
+    "limit": "هذه خاصية المثال لا برهان نقطة الانهيار للمقدر الكامل.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/local/",
+    "statement": "f(x₀)=a for f(x)=a+b(x−x₀)",
+    "proof": "بالتعويض ينعدم الحد الخطي؛ في كل هدف تتغير أوزان الملاءمة.",
+    "limit": "لا تعمم معاملات نقطة واحدة بعيدًا عنها؛ يلزم رتبة تصميم محلي كافية.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/logistic/",
+    "statement": "dμ/dη=μ(1−μ), odds=e^η",
+    "proof": "اشتقاق μ=e^η/(1+e^η) بقاعدة القسمة؛ قسمة μ على 1−μ تعطي e^η.",
+    "limit": "odds ليست احتمالًا؛ لا تساوي نسبة مخاطر.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/neural/",
+    "statement": "ReLU(z)=max(0,z)",
+    "proof": "فرع موجب بمشتقة 1 وسالب بمشتقة 0؛ عند الصفر غير قابل للاشتقاق تقليديًا.",
+    "limit": "التدريب يحتاج اصطلاح تدرج عند الصفر؛ خرج ضبابي صالح يحتاج قيود انتشار.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/nonlinear/",
+    "statement": "∂f/∂a=e^(bx), ∂f/∂b=ax e^(bx)",
+    "proof": "قاعدة السلسلة تعطي مشتقات الدالة؛ تدرج المربعات −2Σ(y−f)∂f/∂θ.",
+    "limit": "شروط التوقف ليست ضمانًا لأمثلية عالمية؛ تحويل log يغير نموذج الخطأ.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/panel/",
+    "statement": "y_it−ȳ_i=β(x_it−x̄_i)+(ε_it−ε̄_i)",
+    "proof": "طرح متوسط الزمن يلغي الأثر الثابت للوحدة؛ لفترتين وفرق x غير صفر الميل التعليمي Δy/Δx.",
+    "limit": "الاستدلال يتطلب افتراضات خارجية وتبعية ضمن الوحدة؛ مثال وحدة واحدة لا يكفي.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/pcr/",
+    "statement": "λ±=1±ρ; largest=1+|ρ|",
+    "proof": "ضرب المصفوفة [[1,ρ],[ρ,1]] في (1,±1) يعطي القيمتين. الأكبر 1+|ρ|، ومجموعهما 2.",
+    "limit": "إذا ρ<0 يصبح اتجاه الفرق هو المكون الأول؛ لا تسمِّ 1+ρ الأكبر بلا شرط.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/pls/",
+    "statement": "max_{||w||=1}wᵀc=||c||",
+    "proof": "Cauchy–Schwarz يعطي الحد ويبلغه w=c/||c|| إذا c≠0.",
+    "limit": "إذا c=0 لا اتجاه وحيد؛ ليس كامل خوارزمية PLS متعددة المكونات.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/polynomial/",
+    "statement": "f′(x)=b₁+2b₂x",
+    "proof": "مشتقة كثير الحدود بالقوة؛ النموذج خطي في المعاملات عند ثبات الميزات.",
+    "limit": "درجة عالية لا تثبت قدرة استقراء أو معنى سببي.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/quantile/",
+    "statement": "q minimizes E[ρτ(Y−q)] iff F(q−)≤τ≤F(q)",
+    "proof": "المشتقات الجانبية للخسارة المتوقعة هي F(q−)−τ وF(q)−τ؛ شرط احتواء الصفر في دون التدرج يعطي الكمية.",
+    "limit": "مع E|Y|<∞ و0<τ<1؛ قد لا تكون الكمية وحيدة. لا تخلط τ مع عضوية α.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/ridge/",
+    "statement": "β̂=(XᵀX+λI)⁻¹Xᵀy",
+    "proof": "تدرج ||y−Xβ||²+λ||β||² يساوي 2(XᵀX+λI)β−2Xᵀy. λ>0 يجعل المصفوفة موجبة التحديد.",
+    "limit": "الثابت عادة غير معاقب؛ تغيير مقياس الخسارة يغير تعريف λ.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/robust_m/",
+    "statement": "ψδ(u)=clip(u,−δ,δ)",
+    "proof": "اشتق الفرعين؛ عند ±δ تتطابق قيمة الخسارة والمشتقة، فتكون دالة محدبة قابلة للاشتقاق.",
+    "limit": "δ>0؛ محدودية ψ لا تضمن مقاومة نقاط الرافعة لأن score قد يضرب في x.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/spline/",
+    "statement": "f=Bβ; penalty=λ||Dβ||²",
+    "proof": "تدرج مجموع المربعات مع العقوبة يعطي (BᵀB+λDᵀD)β=Bᵀy.",
+    "limit": "عقوبة ||β||² ليست دائمًا عقوبة خشونة؛ التحديد يتوقف على الرتبة وفضاء العدم.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/svr/",
+    "statement": "Lε(u)=max(0,|u|−ε)",
+    "proof": "أكبر دالتين محدبتين محدب؛ داخل الأنبوب صفر وخارجه خطي.",
+    "limit": "ε≥0 وC≥0؛ هذه خسارة لا الهدف الكامل ولا برهان جودة خارج العينة.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/tanaka/",
+    "statement": "s≥|y−c|/(1−h)",
+    "proof": "الاحتواء يكافئ |y−c|≤(1−h)s؛ القسمة مشروعة إذا h<1.",
+    "limit": "عند h=1 لا حل إلا إذا y=c؛ الحامل المتماثل افتراض.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/theilsen/",
+    "statement": "s_ij=(y_j−y_i)/(x_j−x_i), median slopes",
+    "proof": "في ثلاث ميول، مجموعها ناقص أصغرها وأكبرها يعطي الوسط؛ صحيح مع التعادل أيضًا.",
+    "limit": "الأزواج ذات x متساوٍ تستثنى؛ المتانة الكاملة تحتاج برهانًا مستقلًا.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/timeseries/",
+    "statement": "m_h=μ+φ^h(y_t−μ), μ=a/(1−φ)",
+    "proof": "من تكرار العلاقة m_h=a+φm_{h−1} نجمع المتسلسلة الهندسية؛ |φ|<1 يضمن التقارب إلى μ.",
+    "limit": "التنبؤ يفترض متوسط ابتكار شرطي صفر؛ فاصل التنبؤ يحتاج قانون الابتكارات.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/tls/",
+    "statement": "distance²=(y−βx)²/(1+β²)",
+    "proof": "المتجه العمودي على الخط هو (−β,1)؛ إسقاط النقطة على متجه الوحدة يعطي المسافة.",
+    "limit": "المقياس الإقليدي يفترض وحدات/تباينات متوافقة؛ TLS العام يحتاج معالجة خطوط رأسية.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/tsk/",
+    "statement": "f=Σwᵢfᵢ/Σwᵢ",
+    "proof": "بعد التطبيع الأوزان غير سالبة مجموعها واحد؛ التنبؤ داخل المجال بين أصغر وأكبر نتيجة قاعدة.",
+    "limit": "إذا مجموع التنشيط صفر فالتنبؤ غير معرف؛ عالج ذلك صراحة.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/models/wls/",
+    "statement": "μ̂=Σwᵢyᵢ/Σwᵢ",
+    "proof": "من تدرج Σwᵢ(yᵢ−μ)²؛ المشتقة الثانية 2Σwᵢ موجبة إذا مجموع الوزن موجب.",
+    "limit": "وزن معكوس التباين يتطلب نموذج تباين، وليس أي وزن دليلًا على كفاءة.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/fuzzyregkit/gnc-pfsqr/",
+    "statement": "ρτ(u)+λ|β| ≥0",
+    "proof": "كلا الحدين غير سالب عند 0<τ<1 وλ≥0، ومحدبان في u,β؛ هذه الصيغة ليست غير محدبة.",
+    "limit": "لا تثبت خصائص العقوبة غير المحدبة الفعلية أو الاتساق/المعدلات. النص الأصلي للبحث غير مراجع هنا.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/rremotesensing/geedownload/",
+    "statement": "N=ceil(W/s)ceil(H/s)",
+    "proof": "أصغر عدد خلايا يغطي طول W هو ceil(W/s)، ومثله الارتفاع؛ حاصل الضرب عدد مستطيل الشبكة.",
+    "limit": "s>0؛ المحاذاة وCRS والتقطيع قد تغير الحجم الفعلي.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/rremotesensing/jableh-ca-markov/",
+    "statement": "E[N_ab]=n_a p_ab",
+    "proof": "عدد الانتقالات مجموع مؤشرات؛ خطية التوقع لا تتطلب استقلال الخلايا إذا احتمالاتها متساوية.",
+    "limit": "التغاير يؤثر في التباين؛ لا يحدد Markov وحده المواقع.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/rremotesensing/lulc-toolkit/",
+    "statement": "A=N s²/10⁶ km²",
+    "proof": "مساحة كل خلية s² متر²، ومليون متر² لكل كيلومتر².",
+    "limit": "مساحة متساوية؛ النسبة العددية لا تكافئ نسبة المساحة على شبكة غير متساوية.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/rremotesensing/usgs-splib07/",
+    "statement": "cosθ=(uᵀv)/(||u||||v||)",
+    "proof": "Cauchy–Schwarz يضمن النسبة في [−1,1]. في بعدين det²+dot²=||u||²||v||²، لذا atan2(|det|,dot) يعطي الزاوية.",
+    "limit": "المتجهان غير صفريين. يجب وضع حاصل ضرب الطولين كله في المقام؛ العرض الأصلي قد يضع العامل الثاني خارج الكسر.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/sismic-v1/completeness/",
+    "statement": "b=−log10(r)/Δm",
+    "proof": "إذا N₂/N₁=r من النموذج اللوغاريتمي، طرح الخطين يعطي −bΔm=log10 r.",
+    "limit": "r>0 وΔm>0؛ لا يثبت Mc من نقطتين.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/sismic-v1/st-jurp/",
+    "statement": "L_i=f(t)^δ S(t)^(1−δ)",
+    "proof": "δ=1 عند الحدث فتدخل كثافة زمنه، وδ=0 عند الرقابة فيدخل احتمال تجاوزه t، مع آلية رقابة مستقلة مناسبة.",
+    "limit": "رقابة معلوماتية أو اقتطاع يتطلب نموذجًا مختلفًا؛ ليس إثبات ST-JURP كاملًا.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/xgd/eqxgd/",
+    "statement": "RMSE=√MSE ≥|Bias|",
+    "proof": "من Jensen أو تفكيك MSE إلى تباين تجريبي ومربع التحيز؛ التباين غير سالب.",
+    "limit": "مخرجات التقدير هي θ̂ لا الأخطاء؛ تجربتان ليستا تقييمًا كافيًا.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/xgd/gxgd/",
+    "statement": "MSE_success=Σ_success e²/N_success",
+    "proof": "هذا متوسط مشروط بالنجاح؛ مقامه عدد الناجحة وليس المحاولات.",
+    "limit": "عند صفر نجاح غير معرف؛ لا يجوز تقريره صفرًا. اعرض معدل الفشل بجانبه.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  },
+  {
+    "route": "/projects/xgd/qxgd/",
+    "statement": "relative error=100(Q_fit−Q_emp)/Q_emp",
+    "proof": "نقسم الفرق الموقع على مرجع العينة؛ يساوي صفرًا عند التطابق إذا المقام غير صفر.",
+    "limit": "للكميات السالبة تختلف دلالة الإشارة؛ قد يُفضّل |Q_emp| حسب تعريف المقياس، ولا تستخدم عند صفر.",
+    "scope": "One selected mathematical relationship from original Arabic specialized lesson; not full method verification"
+  }
+]
