@@ -1,0 +1,1234 @@
+[
+  {
+    "slug": "fuzzyregkit",
+    "formula": "Lα=c−l(1−α); Uα=c+r(1−α)",
+    "question": {
+      "en": "A fitted triangular response has c=20, l=4, r=6. Find its cut at α=0.75.",
+      "ar": "استجابة مثلثية متنبأ بها: المركز 20، والانتشار الأيسر 4 والأيمن 6. احسب مقطع الانتماء عند 0.75.",
+      "fa": "پاسخ مثلثی برازش‌شده c=20، l=4 و r=6 است. برش عضویت در α=0.75 را بیابید.",
+      "ru": "Треугольный прогноз: c=20, l=4, r=6. Найдите срез при α=0.75."
+    },
+    "choices": [
+      "[17,24.5]",
+      "[19,21.5]",
+      "[16,26]"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Multiply both spreads by 0.25, then subtract 1 and add 1.5. A membership cut is not a confidence interval.",
+      "ar": "نضرب الانتشارين في 0.25؛ نطرح 1 ونضيف 1.5 إلى المركز. مقطع الانتماء ليس فترة ثقة.",
+      "fa": "هر گستردگی در 0.25 ضرب می‌شود؛ 1 کم و 1.5 اضافه کنید. برش عضویت بازه اطمینان نیست.",
+      "ru": "Умножьте разбросы на 0.25: вычтите 1 и прибавьте 1.5. Срез не доверительный интервал."
+    },
+    "practicum": {
+      "en": "Generate a fixed synthetic sample; compare DiamondLS and a nonlinear family on identical held-out folds. Report centre error, width and containment separately.",
+      "ar": "ولّد عينة ضبابية ببذرة ثابتة؛ قارن DiamondLS ونموذجًا غير خطي على الطيات نفسها، وأبلغ عن خطأ المركز والعرض والاحتواء منفصلة.",
+      "fa": "نمونه فازی با بذر ثابت بسازید؛ DiamondLS و مدل غیرخطی را روی چین‌های یکسان مقایسه و خطای مرکز، پهنا و دربرگیری را جدا گزارش کنید.",
+      "ru": "Сгенерируйте фиксированную нечёткую выборку; сравните DiamondLS и нелинейную модель на одинаковых разбиениях, отдельно оценив центр, ширину и включение."
+    }
+  },
+  {
+    "slug": "fuzzysample",
+    "formula": "E[X]=shape×scale; width=(l+r)(1−α)",
+    "question": {
+      "en": "A Gamma(shape=4, scale=3) centroid is represented by c=12, l=1, r=3. What is the width at α=0.5?",
+      "ar": "مركز من قانون Gamma بشكله 4 ومقياسه 3 يمثّل بـ c=12 وl=1 وr=3. ما عرض المقطع عند α=0.5؟",
+      "fa": "مرکز گاما با شکل 4 و مقیاس 3 به‌صورت c=12، l=1 و r=3 نمایش داده شده است. عرض برش 0.5 چقدر است؟",
+      "ru": "Центр Gamma с shape=4, scale=3 представлен c=12, l=1, r=3. Какова ширина среза 0.5?"
+    },
+    "choices": [
+      "1",
+      "2",
+      "4"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Width=(1+3)×0.5=2. The Gamma mean is 12; the spread rule is a separate modelling choice.",
+      "ar": "العرض (1+3)×0.5=2. متوسط Gamma يساوي 12، لكن قاعدة الانتشار اختيار مستقل.",
+      "fa": "عرض 2 است؛ میانگین گاما 12 است و قانون گستردگی انتخابی جداگانه است.",
+      "ru": "Ширина 2; среднее Gamma равно 12, а разброс — отдельный выбор модели."
+    },
+    "practicum": {
+      "en": "Use matched and epistemic generation with the same distribution; compare centroid quantiles and alpha-cut widths without assuming endpoint distributions match.",
+      "ar": "قارن matched وepistemic على القانون نفسه، وارسم كميات المراكز وعروض المقاطع دون افتراض تطابق قانون الأطراف.",
+      "fa": "matched وepistemic را روی یک توزیع مقایسه و چندک مرکز و پهنای برش‌ها را بررسی کنید.",
+      "ru": "Сравните matched и epistemic для одного закона; оцените квантили центров и ширину срезов."
+    }
+  },
+  {
+    "slug": "xgamma",
+    "formula": "AIC=2k−2 log L",
+    "question": {
+      "en": "Two models fitted to exactly the same observations have (k, log L)=(2,−40) and (4,−38). Which AIC pair is correct?",
+      "ar": "لائمنا نموذجين للبيانات نفسها: (عدد المعلمات، لوغاريتم الإمكان)=(2،−40) و(4،−38). ما قيمتا AIC؟",
+      "fa": "دو مدل برای داده یکسان دارای (k,log L)=(2,−40) و (4,−38) هستند. جفت AIC کدام است؟",
+      "ru": "Две модели на одних данных имеют (k,log L)=(2,−40) и (4,−38). Какая пара AIC верна?"
+    },
+    "choices": [
+      "84, 84",
+      "80, 76",
+      "82, 80"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "Both AIC values equal 84; higher likelihood does not automatically justify extra parameters. Inspect tail fit too.",
+      "ar": "كلاهما 84؛ تحسن الإمكان لا يبرر المعلمات الإضافية تلقائيًا. افحص الذيل أيضًا.",
+      "fa": "هر دو 84 هستند؛ افزایش درستنمایی به تنهایی پارامترهای بیشتر را توجیه نمی‌کند.",
+      "ru": "Оба AIC равны 84; рост правдоподобия не всегда оправдывает лишние параметры."
+    },
+    "practicum": {
+      "en": "Fit verified candidate distributions on the same supported data; report AIC, empirical CDF discrepancy and sensitivity to extreme observations.",
+      "ar": "لائم توزيعات متحققة على بيانات ذات حامل مناسب؛ أبلغ عن AIC وفروق CDF وحساسية المشاهدات المتطرفة.",
+      "fa": "توزیع‌های تأییدشده را برازش و AIC، اختلاف CDF و حساسیت به نقاط حدی را گزارش کنید.",
+      "ru": "Сравните проверенные распределения на одних данных по AIC, CDF и чувствительности к крайним значениям."
+    }
+  },
+  {
+    "slug": "deepstatguard",
+    "formula": "within_limit ⇔ U≤τ; above_limit ⇔ L>τ",
+    "question": {
+      "en": "The exact risk interval is [0.021,0.047]. The prespecified tolerance is 0.05; the design is justified. Which status is correct?",
+      "ar": "فترة الثقة الدقيقة للخطر [0.021،0.047]، وحد القبول المحدد مسبقًا 0.05، والتصميم مبرر. ما الحالة؟",
+      "fa": "بازه دقیق ریسک [0.021,0.047] و حد از پیش تعیین‌شده 0.05 است؛ طراحی معتبر است. وضعیت چیست؟",
+      "ru": "Точный интервал риска [0.021,0.047], порог 0.05, предпосылки выполнены. Каков статус?"
+    },
+    "choices": [
+      "within_limit",
+      "above_limit",
+      "inconclusive"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "U=0.047≤0.05. The conclusion is restricted to the specified endpoint, population and assumptions.",
+      "ar": "الحد الأعلى 0.047 لا يتجاوز 0.05. القرار يخص المؤشر والمجتمع والافتراضات المحددة فقط.",
+      "fa": "کران بالا 0.047 از 0.05 کمتر است؛ نتیجه محدود به شاخص و فرض‌هاست.",
+      "ru": "U=0.047≤0.05; вывод относится только к заданному показателю и предпосылкам."
+    },
+    "practicum": {
+      "en": "Freeze a model, predeclare two risk endpoints, and compare individual and simultaneous intervals. Keep a separate journal for sequential monitoring.",
+      "ar": "ثبّت نموذجًا وحدد مؤشري خطر مسبقًا؛ قارن الحدود الفردية والمتزامنة، وافصل سجل المراقبة المتسلسلة.",
+      "fa": "مدل را ثابت و دو شاخص ریسک را از پیش تعیین کنید؛ بازه‌های فردی و همزمان را مقایسه کنید.",
+      "ru": "Зафиксируйте модель, задайте два показателя риска; сравните индивидуальные и одновременные интервалы."
+    }
+  },
+  {
+    "slug": "sbmmod",
+    "formula": "speedup≤W/S",
+    "question": {
+      "en": "A DAG has total work 72 ms and longest dependent path 24 ms. Find the ideal unlimited-worker speedup bound.",
+      "ar": "رسم اعتماديات DAG له عمل إجمالي 72ms ومسار حرج 24ms. ما حد التسريع المثالي؟",
+      "fa": "DAG با کار کل 72 و مسیر بحرانی 24 میلی‌ثانیه؛ حد شتاب ایده‌آل چیست؟",
+      "ru": "DAG: общая работа 72 мс, критический путь 24 мс. Какова идеальная граница ускорения?"
+    },
+    "choices": [
+      "2×",
+      "3×",
+      "48×"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "72/24=3. Communication and finite workers can reduce actual speedup.",
+      "ar": "72/24=3، وقد تقل السرعة الفعلية بسبب الاتصال والموارد المحدودة.",
+      "fa": "72/24=3؛ هزینه ارتباط و منابع محدود شتاب واقعی را کاهش می‌دهد.",
+      "ru": "72/24=3; обмен данными и ограниченные ресурсы уменьшают ускорение."
+    },
+    "practicum": {
+      "en": "Extract a small dependency graph, compare two module partitions, validate compilation and record work/span versus observed build/runtime separately.",
+      "ar": "استخرج رسمًا صغيرًا وقارن تقسيمين، واختبر البناء، وافصل حد العمل/المسار عن زمن التنفيذ والبناء الفعلي.",
+      "fa": "گراف کوچک استخراج و دو افراز را مقایسه کنید؛ صحت ساخت و حد کار/مسیر را جدا از زمان واقعی ثبت کنید.",
+      "ru": "Извлеките небольшой граф, сравните два разбиения, проверьте сборку и отдельно запишите теоретический предел и время."
+    }
+  },
+  {
+    "slug": "cppdep",
+    "formula": "T_serial=Σt; T_parallel≥critical path+overhead on path",
+    "question": {
+      "en": "A→B takes 8+5 ms; independent C takes 9 ms. Communication on A→B adds 2 ms. What is the ideal scheduled time?",
+      "ar": "المهمتان A ثم B تستغرقان 8+5ms، وC مستقلة 9ms، والاتصال على المسار 2ms. ما الزمن المثالي؟",
+      "fa": "A سپس B برابر 8+5 ms، C مستقل 9 ms و سربار مسیر 2 ms است. زمان ایده‌آل؟",
+      "ru": "A→B занимает 8+5 мс, независимая C — 9 мс, обмен на пути — 2 мс. Идеальное время?"
+    },
+    "choices": [
+      "13 ms",
+      "15 ms",
+      "24 ms"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "max(8+5+2,9)=15 ms; compare with serial 22 ms.",
+      "ar": "القيمة max(15,9)=15ms، مقابل 22ms تسلسليًا دون كلفة اتصال.",
+      "fa": "max(15,9)=15 ms، در برابر 22 ms ترتیبی بدون سربار.",
+      "ru": "max(15,9)=15 мс; последовательное время без обмена 22 мс."
+    },
+    "practicum": {
+      "en": "Run the documented graph and timing tools on a small C++ example; compare the predicted critical path with repeated wall-clock measurements.",
+      "ar": "شغّل أدوات الرسم والتوقيت الموثقة على مثال C++ صغير وقارن المسار المتوقع بقياسات زمنية متكررة.",
+      "fa": "ابزار گراف و زمان‌سنجی را روی نمونه کوچک C++ اجرا و پیش‌بینی را با اندازه‌گیری تکراری مقایسه کنید.",
+      "ru": "Запустите инструменты на малом C++ примере; сравните критический путь с повторными измерениями."
+    }
+  },
+  {
+    "slug": "nuclear-mass-peel-cqr",
+    "formula": "C(x)=[q_low−s,q_high+s]",
+    "question": {
+      "en": "A raw interval is [25,30] and a calibration correction is 1.2. What is the adjusted interval?",
+      "ar": "الفترة الأولية [25،30] وتصحيح المعايرة 1.2. ما الفترة المعدلة؟",
+      "fa": "بازه اولیه [25,30] و تصحیح کالیبراسیون 1.2 است. بازه جدید؟",
+      "ru": "Исходный интервал [25,30], поправка 1.2. Каков скорректированный интервал?"
+    },
+    "choices": [
+      "[26.2,28.8]",
+      "[23.8,31.2]",
+      "[25,31.2]"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Subtract 1.2 from the lower endpoint and add 1.2 to the upper. Coverage depends on calibration assumptions.",
+      "ar": "نطرح التصحيح من الحد الأدنى ونضيفه إلى الأعلى. التغطية تعتمد على افتراضات المعايرة.",
+      "fa": "1.2 از کران پایین کم و به بالا افزوده می‌شود؛ پوشش به فرض‌های کالیبراسیون وابسته است.",
+      "ru": "Вычтите 1.2 снизу и прибавьте сверху; покрытие зависит от предпосылок."
+    },
+    "practicum": {
+      "en": "Using the documented AME editions, train on an earlier release, calibrate separately, evaluate only newly measured nuclei and report coverage versus distance and width.",
+      "ar": "استخدم إصدارات AME الموثقة؛ درّب على إصدار أقدم وعاير منفصلًا، واختبر النوى المقاسة حديثًا، واعرض التغطية والعرض بحسب المسافة.",
+      "fa": "نسخه‌های AME را زمانی جدا کنید؛ هسته‌های تازه اندازه‌گیری‌شده را ارزیابی و پوشش و پهنا را برحسب فاصله گزارش کنید.",
+      "ru": "Разделите выпуски AME по времени; оцените только вновь измеренные ядра и покрытие/ширину по расстоянию."
+    }
+  },
+  {
+    "slug": "fst-architecture-selection",
+    "formula": "Reject H_j only if p_j≤α and all prior tests reject",
+    "question": {
+      "en": "A fixed order gives p-values 0.004, 0.021, 0.06, 0.001 at α=0.05. How many decisions reject?",
+      "ar": "تسلسل ثابت لقيم p: 0.004، 0.021، 0.06، 0.001 عند α=0.05. كم فرضية تُرفض؟",
+      "fa": "مقادیر p به ترتیب 0.004، 0.021، 0.06، 0.001 با α=0.05. چند رد؟",
+      "ru": "Фиксированная последовательность p: 0.004, 0.021, 0.06, 0.001 при α=0.05. Сколько отклонений?"
+    },
+    "choices": [
+      "1",
+      "2",
+      "3"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Stop at the third test; the fourth is not reached, even though its p-value is small.",
+      "ar": "نتوقف عند الاختبار الثالث؛ الرابع غير مختبر ضمن الإجراء رغم صغر قيمته.",
+      "fa": "در آزمون سوم توقف کنید؛ آزمون چهارم اجرا نمی‌شود.",
+      "ru": "Остановка на третьем; четвёртый тест не достигается."
+    },
+    "practicum": {
+      "en": "Predeclare a growth or pruning order and margins; simulate under null and alternatives, reporting family-wise error and architecture size separately.",
+      "ar": "حدد ترتيب النمو أو التقليم وهوامشه مسبقًا؛ حاكِ العدم والبدائل وأبلغ عن FWER وحجم البنية منفصلين.",
+      "fa": "ترتیب و حاشیه‌ها را پیش‌ثبت کنید؛ FWER و اندازه معماری را جدا شبیه‌سازی کنید.",
+      "ru": "Задайте порядок и допуски заранее; симулируйте нуль и альтернативы, отдельно отчитайте FWER и размер."
+    }
+  },
+  {
+    "slug": "sup-score-growth",
+    "formula": "p_MC=(1+B_exceed)/(B+1)",
+    "question": {
+      "en": "Among 999 bootstrap maxima, 24 are at least the observed maximum. Compute the Monte Carlo p-value.",
+      "ar": "من 999 قيمة قصوى للـbootstrap، توجد 24 لا تقل عن القيمة المشاهدة. احسب p.",
+      "fa": "از 999 بیشینه بوت‌استرپ، 24 مقدار حداقل برابر بیشینه مشاهده‌شده‌اند. مقدار p؟",
+      "ru": "Из 999 бутстреп-максимумов 24 не меньше наблюдаемого. Найдите p."
+    },
+    "choices": [
+      "0.024",
+      "0.025",
+      "0.25"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "(24+1)/(999+1)=0.025. The maxima must be recomputed across the same search in every replicate.",
+      "ar": "(24+1)/1000=0.025. يجب إعادة البحث عن الإحصاء الأقصى داخل كل تكرار.",
+      "fa": "(24+1)/1000=0.025؛ بیشینه باید در هر تکرار دوباره محاسبه شود.",
+      "ru": "25/1000=0.025; в каждом повторе заново ищут максимум."
+    },
+    "practicum": {
+      "en": "Generate data from a known small network and evaluate stopping size and predictive loss across several seeds; log bootstrap settings and candidate directions.",
+      "ar": "ولّد بيانات من شبكة صغيرة معلومة؛ قارن حجم التوقف وخسارة التنبؤ عبر بذور متعددة، وسجّل إعدادات البحث والبوتستراب.",
+      "fa": "داده شبکه کوچک معلوم را شبیه‌سازی و اندازه توقف، خطا و تنظیمات بوت‌استرپ را ثبت کنید.",
+      "ru": "Симулируйте известную малую сеть; сравните размер остановки и потери по seed, сохраните параметры бутстрепа."
+    }
+  },
+  {
+    "slug": "neural-distribution-transformation",
+    "formula": "T=Q_Y∘F_X; T(x)=exp(x) for N(0,1)→LogNormal(0,1)",
+    "question": {
+      "en": "For the standard normal to standard lognormal map, evaluate T(log 2).",
+      "ar": "في تحويل الطبيعي المعياري إلى اللوغاريتمي الطبيعي بمعلمتي 0 و1، احسب T(log 2).",
+      "fa": "برای تبدیل نرمال استاندارد به لگ‌نرمال (0,1)، T(log 2) چیست؟",
+      "ru": "Для преобразования N(0,1)→LogNormal(0,1) найдите T(log 2)."
+    },
+    "choices": [
+      "0.5",
+      "2",
+      "4"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "exp(log 2)=2. This is an analytic reference for validating a learned monotone approximation.",
+      "ar": "exp(log 2)=2، وهي قيمة مرجعية تحليلية لفحص التقريب الرتيب.",
+      "fa": "exp(log 2)=2؛ مرجع تحلیلی برای ارزیابی تقریب یکنواخت.",
+      "ru": "exp(log 2)=2; аналитический эталон для проверки монотонной аппроксимации."
+    },
+    "practicum": {
+      "en": "Fit the documented monotone spline network on matched quantiles; report maximum error on a declared interior grid and separately assess tails.",
+      "ar": "لائم شبكة الشرائح الرتيبة على كميات متطابقة؛ أبلغ عن الخطأ الأعظمي داخل شبكة محددة ثم افحص الأطراف منفصلة.",
+      "fa": "شبکه اسپلاین یکنواخت را برازش و خطای بیشینه در شبکه داخلی و دُم‌ها را جدا گزارش کنید.",
+      "ru": "Оцените монотонную сплайн-сеть; измерьте максимум ошибки на внутренней сетке и отдельно в хвостах."
+    }
+  },
+  {
+    "slug": "github-colab-runner",
+    "formula": "completed replicates = count of distinct validated IDs",
+    "question": {
+      "en": "Three authorized jobs have IDs 1–100, 101–200, and 181–280. How many distinct replicates exist?",
+      "ar": "ثلاث مهام مصرح بها لها معرفات 1–100 و101–200 و181–280. كم تكرارًا مميزًا؟",
+      "fa": "سه اجرای مجاز با شناسه‌های 1–100، 101–200 و 181–280؛ تعداد تکرار متمایز؟",
+      "ru": "Три разрешённых задания: ID 1–100, 101–200, 181–280. Сколько уникальных повторов?"
+    },
+    "choices": [
+      "280",
+      "300",
+      "200"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "IDs 181–200 overlap. Deduplicate and investigate before combining outputs; never count duplicate runs as independent evidence.",
+      "ar": "هناك تداخل في 181–200. تحقق من التكرار قبل الدمج ولا تعده دليلًا مستقلًا.",
+      "fa": "شناسه‌های 181–200 همپوشانی دارند؛ قبل از ادغام بررسی و رفع تکرار کنید.",
+      "ru": "ID 181–200 повторяются; проверьте и устраните дубликаты перед объединением."
+    },
+    "practicum": {
+      "en": "Run one small authorized job and produce a manifest containing revision, seed, unique replicate ID, status and output checksum; audit missing or duplicate IDs.",
+      "ar": "نفّذ مهمة صغيرة مصرحًا بها وأنشئ سجلًا للإصدار والبذرة ومعرف التكرار والحالة وبصمة المخرجات؛ افحص النواقص والتكرار.",
+      "fa": "یک اجرای کوچک مجاز و manifest شامل نسخه، بذر، شناسه، وضعیت و checksum بسازید.",
+      "ru": "Выполните малую разрешённую задачу; сохраните ревизию, seed, ID, статус и контрольную сумму."
+    }
+  },
+  {
+    "slug": "jamsml-templates",
+    "formula": "PDF rendering ≠ editable source correctness",
+    "question": {
+      "en": "A Persian manuscript contains a correct-looking equation in the PDF, but the Word equation is just a bitmap. Which check failed?",
+      "ar": "تبدو معادلة المقال الفارسي صحيحة في PDF، لكنها صورة نقطية في Word. ما الاختبار الذي فشل؟",
+      "fa": "معادله در PDF فارسی درست دیده می‌شود ولی در Word تصویر است. کدام بررسی ناموفق است؟",
+      "ru": "В персидском PDF формула выглядит верно, но в Word это картинка. Какая проверка не пройдена?"
+    },
+    "choices": [
+      "Editability / قابلية التحرير / ویرایش‌پذیری / редактируемость",
+      "Visual rendering / العرض / نمایش / вид",
+      "File existence / وجود الملف / وجود فایل / наличие"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "Appearance does not prove editability. Test changing an actual mathematical object and updating references.",
+      "ar": "المظهر لا يثبت إمكانية التحرير؛ اختبر تعديل كائن المعادلة وتحديث الإحالات.",
+      "fa": "ظاهر، ویرایش‌پذیری را ثابت نمی‌کند؛ شیء معادله و ارجاع‌ها را آزمایش کنید.",
+      "ru": "Внешний вид не доказывает редактируемость; измените объект формулы и обновите ссылки."
+    },
+    "practicum": {
+      "en": "Prepare one bilingual page with equation, table, figure and citation; compile the appropriate template and inspect structural editability and RTL layout.",
+      "ar": "حضّر صفحة ثنائية اللغة تتضمن معادلة وجدولًا وشكلًا ومرجعًا، وافحص البنية واتجاه النص بعد التجميع.",
+      "fa": "صفحه دوزبانه با معادله، جدول، شکل و ارجاع بسازید و ساختار و جهت را بررسی کنید.",
+      "ru": "Подготовьте двуязычную страницу с формулой, таблицей, рисунком и ссылкой; проверьте структуру и направление."
+    }
+  },
+  {
+    "slug": "statistical-repository",
+    "formula": "Match scientific target → statistical model",
+    "question": {
+      "en": "Your response is a proportion strictly between zero and one. Which branch is a relevant starting point?",
+      "ar": "استجابتك نسبة محصورة حصريًا بين صفر وواحد. أي فرع مناسب كبداية؟",
+      "fa": "پاسخ نسبتی در بازه باز (0,1) است. کدام شاخه نقطه شروع مناسب است؟",
+      "ru": "Отклик — доля строго между 0 и 1. Какая ветвь подходит для начала?"
+    },
+    "choices": [
+      "StressSystems",
+      "UnitTrans",
+      "bootqcc"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "UnitTrans concerns bounded distributions; StressSystems targets reliability and bootqcc monitoring. The final choice still requires model checks.",
+      "ar": "UnitTrans للبيانات المحصورة؛ StressSystems للموثوقية وbootqcc للمراقبة. افحص ملاءمة النموذج قبل الاختيار النهائي.",
+      "fa": "UnitTrans برای داده کراندار است؛ انتخاب نهایی به بررسی مدل نیاز دارد.",
+      "ru": "UnitTrans предназначен для ограниченных данных; окончательный выбор требует проверки."
+    },
+    "practicum": {
+      "en": "Choose two different scientific questions, identify the relevant independent branches, and document domains, assumptions, environment and outputs for each.",
+      "ar": "اختر سؤالين بحثيين مختلفين وحدد فرعين مناسبين؛ وثّق الحامل والافتراضات والبيئة والمخرجات لكل منهما.",
+      "fa": "دو پرسش پژوهشی و شاخه مناسب انتخاب و دامنه، فرض، محیط و خروجی را ثبت کنید.",
+      "ru": "Выберите два вопроса и соответствующие ветви; зафиксируйте область, предпосылки, среду и выходы."
+    }
+  },
+  {
+    "slug": "stresssystems",
+    "formula": "R_parallel=1−∏(1−R_i) under independence",
+    "question": {
+      "en": "Two independent components have reliability 0.8 and 0.9; at least one must work. Compute system reliability.",
+      "ar": "عنصران مستقلان بموثوقيتين 0.8 و0.9؛ يكفي نجاح أحدهما. احسب موثوقية النظام.",
+      "fa": "دو مؤلفه مستقل با قابلیت اطمینان 0.8 و0.9؛ موفقیت حداقل یکی کافی است. مقدار؟",
+      "ru": "Два независимых элемента с надёжностью 0.8 и 0.9; достаточно одного. Найдите R."
+    },
+    "choices": [
+      "0.72",
+      "0.98",
+      "0.17"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Failure requires both to fail: 0.2×0.1=0.02; reliability=0.98. Shared stresses can invalidate independence.",
+      "ar": "الفشل يتطلب فشل كليهما: 0.02، والموثوقية 0.98. الحمل المشترك قد ينقض الاستقلال.",
+      "fa": "شکست هر دو 0.02 و موفقیت 0.98 است؛ بار مشترک می‌تواند استقلال را نقض کند.",
+      "ru": "Оба отказывают с вероятностью 0.02; надёжность 0.98. Общая нагрузка нарушает независимость."
+    },
+    "practicum": {
+      "en": "Simulate independent and shared-load systems at fixed marginal parameters; compare empirical success with the appropriate theoretical event probability.",
+      "ar": "حاكِ نظامين بحمل مستقل ومشترك مع هوامش ثابتة، وقارن نسب النجاح باحتمالات الحدث النظرية المناسبة.",
+      "fa": "سامانه مستقل و بار مشترک را شبیه‌سازی و موفقیت تجربی را با احتمال نظری مناسب مقایسه کنید.",
+      "ru": "Симулируйте независимые и общие нагрузки; сравните эмпирический успех с подходящим теоретическим событием."
+    }
+  },
+  {
+    "slug": "bootqcc",
+    "formula": "ARL₀=1/p under independent constant false-alarm probability",
+    "question": {
+      "en": "Frozen limits give a true in-control signal probability 0.005 per independent subgroup. What is ideal ARL₀?",
+      "ar": "حدود مثبتة واحتمال إنذار كاذب 0.005 لكل مجموعة مستقلة. ما ARL₀ المثالي؟",
+      "fa": "حدود ثابت و احتمال هشدار درکنترل 0.005 برای هر زیرگروه مستقل؛ ARL₀ چیست؟",
+      "ru": "Фиксированные границы, вероятность ложного сигнала 0.005 в независимой подгруппе. Каков ARL₀?"
+    },
+    "choices": [
+      "50",
+      "200",
+      "0.005"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "1/0.005=200. Estimated limits or serial dependence can change this benchmark.",
+      "ar": "1/0.005=200. الحدود المقدرة والتبعية قد تغيران القيمة الفعلية.",
+      "fa": "1/0.005=200؛ حدود برآوردی یا وابستگی می‌توانند مقدار واقعی را تغییر دهند.",
+      "ru": "1/0.005=200; оценивание границ и зависимость могут изменить результат."
+    },
+    "practicum": {
+      "en": "Fit a baseline distribution, calibrate a percentile chart in Phase I, freeze limits, then simulate independent Phase II runs under null and shift; report ARL and Monte Carlo uncertainty.",
+      "ar": "لائم خط أساس وحدد المئين وحدود المرحلة الأولى، ثم ثبتها وحاكِ مسارات المرحلة الثانية تحت العدم والتحول؛ أبلغ عن ARL وعدم يقين مونت كارلو.",
+      "fa": "خط پایه و حدود فاز اول را برازش و تثبیت کنید؛ فاز دوم را تحت صفر و تغییر شبیه‌سازی و ARL و خطای مونت‌کارلو را گزارش کنید.",
+      "ru": "Оцените эталон и границы фазы I; зафиксируйте их и симулируйте фазу II при нуле и сдвиге, отчитайте ARL и ошибку Монте-Карло."
+    }
+  },
+  {
+    "slug": "bkwg",
+    "formula": "K(u)=1−(1−u^a)^b; beta(1,1) is identity",
+    "question": {
+      "en": "For F(x)=0.5, a=2,b=1 and beta shapes c=d=1, compute the composed CDF.",
+      "ar": "إذا F(x)=0.5 وa=2 وb=1 ومعاملتا Beta هما c=d=1، احسب دالة التوزيع المركبة.",
+      "fa": "برای F(x)=0.5 و a=2,b=1,c=d=1 تابع توزیع ترکیبی چیست؟",
+      "ru": "При F(x)=0.5, a=2,b=1,c=d=1 найдите составную CDF."
+    },
+    "choices": [
+      "0.25",
+      "0.5",
+      "0.75"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "K(0.5)=0.5²=0.25 and the uniform beta CDF leaves it unchanged.",
+      "ar": "K(0.5)=0.25، وتوزيع Beta المنتظم لا يغير هذه القيمة.",
+      "fa": "K(0.5)=0.25 و بتای یکنواخت آن را تغییر نمی‌دهد.",
+      "ru": "K(0.5)=0.25, равномерная beta-CDF сохраняет значение."
+    },
+    "practicum": {
+      "en": "Verify the nested baseline numerically, then fit multiple starting values and compare CDF/quantile discrepancies under the same likelihood convention.",
+      "ar": "تحقق عدديًا من الحالة الأساسية المتداخلة، ثم لائم بنقاط بدء متعددة وقارن أخطاء CDF والكميات بنفس تعريف الإمكان.",
+      "fa": "حالت پایه تودرتو را بررسی و از چند مقدار آغازین برازش و اختلاف CDF و چندک را مقایسه کنید.",
+      "ru": "Проверьте вложенный базовый закон, затем несколько стартов и ошибки CDF/квантилей при одинаковом правдоподобии."
+    }
+  },
+  {
+    "slug": "unittrans",
+    "formula": "Y=1/(1+X); X=1/Y−1",
+    "question": {
+      "en": "A transformed measurement is Y=0.125. Find its original positive value.",
+      "ar": "المشاهدة بعد التحويل Y=0.125. احسب القيمة الموجبة الأصلية.",
+      "fa": "مشاهده تبدیل‌شده Y=0.125 است. مقدار اصلی؟",
+      "ru": "Преобразованное наблюдение Y=0.125. Найдите исходное значение."
+    },
+    "choices": [
+      "7",
+      "8",
+      "0.875"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "1/0.125−1=8−1=7. The map reverses order.",
+      "ar": "8−1=7، والتحويل يعكس ترتيب القيم.",
+      "fa": "8−1=7؛ تبدیل ترتیب را معکوس می‌کند.",
+      "ru": "8−1=7; преобразование обращает порядок."
+    },
+    "practicum": {
+      "en": "Check the transformation and inverse over a grid; fit two compatible models on identical data and document boundary handling.",
+      "ar": "افحص التحويل ومعكوسه على شبكة؛ لائم نموذجين صالحين للبيانات نفسها ووثّق معالجة الحدود.",
+      "fa": "تبدیل و وارون را روی شبکه بررسی و دو مدل سازگار را برازش کنید؛ نحوه برخورد با مرزها را ثبت کنید.",
+      "ru": "Проверьте преобразование и обратное на сетке; сравните два закона и обработку границ."
+    }
+  },
+  {
+    "slug": "unittransformdist",
+    "formula": "G(y)=1−F(1/y−1); g(y)=f(1/y−1)/y²",
+    "question": {
+      "en": "At y=0.5 the original density at x=1 equals 0.3. What is g(0.5)?",
+      "ar": "عند y=0.5 تكون كثافة المتغير الأصلي عند x=1 مساوية 0.3. ما g(0.5)؟",
+      "fa": "در y=0.5 چگالی اصلی در x=1 برابر 0.3 است. g(0.5)؟",
+      "ru": "При y=0.5 исходная плотность в x=1 равна 0.3. Найдите g(0.5)."
+    },
+    "choices": [
+      "0.15",
+      "0.3",
+      "1.2"
+    ],
+    "correct": 2,
+    "feedback": {
+      "en": "The absolute Jacobian is 1/0.5²=4; multiply by 0.3. Density may exceed one.",
+      "ar": "الجاكوبي المطلق 4؛ نضرب في 0.3. يمكن أن تتجاوز الكثافة الواحد.",
+      "fa": "ژاکوبین قدرمطلق 4 است؛ چگالی می‌تواند بیش از یک باشد.",
+      "ru": "Якобиан равен 4; плотность может превышать единицу."
+    },
+    "practicum": {
+      "en": "Numerically integrate the transformed density, verify endpoint CDF limits, then compare empirical coverage of ordinary and corrected profile intervals under known parameters.",
+      "ar": "كامل الكثافة المحولة عدديًا وافحص نهايتي CDF، ثم قارن تغطية فترات الإمكان العادية والمصححة بالمحاكاة.",
+      "fa": "چگالی را عددی انتگرال بگیرید، حدود CDF و پوشش بازه‌های معمول و اصلاح‌شده را بررسی کنید.",
+      "ru": "Численно интегрируйте плотность, проверьте границы CDF и покрытие обычных и исправленных интервалов."
+    }
+  },
+  {
+    "slug": "uniti-python",
+    "formula": "L_interval=F(b)−F(a) for continuous law",
+    "question": {
+      "en": "A measurement is interval-censored between 0.3 and 0.5; F(0.3)=0.2 and F(0.5)=0.6. Its likelihood contribution?",
+      "ar": "قياس مراقب فترِيًا بين 0.3 و0.5، وF(0.3)=0.2 وF(0.5)=0.6. ما مساهمته في الإمكان؟",
+      "fa": "مشاهده سانسورشده در [0.3,0.5] با F(0.3)=0.2 و F(0.5)=0.6؛ سهم درستنمایی؟",
+      "ru": "Интервально цензурированное наблюдение [0.3,0.5], F(0.3)=0.2,F(0.5)=0.6. Вклад?"
+    },
+    "choices": [
+      "0.2",
+      "0.4",
+      "0.8"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "0.6−0.2=0.4; using a midpoint density would represent a different observation process.",
+      "ar": "الفرق 0.4؛ استخدام كثافة نقطة المنتصف يصف عملية رصد مختلفة.",
+      "fa": "اختلاف 0.4 است؛ چگالی نقطه میانی فرایند مشاهده دیگری است.",
+      "ru": "Разность 0.4; плотность в середине соответствует другой схеме наблюдения."
+    },
+    "practicum": {
+      "en": "Simulate bounded observations and apply a declared censoring rule; compare a censor-aware fit with a midpoint substitution as a sensitivity exercise.",
+      "ar": "حاكِ قياسات محصورة وطبق قاعدة رقابة محددة، وقارن الملاءمة المراعية للرقابة باستبدال المنتصف كتحليل حساسية.",
+      "fa": "داده کراندار با سانسور تعریف‌شده بسازید؛ برازش درست و جایگذاری نقطه میانی را مقایسه کنید.",
+      "ru": "Симулируйте ограниченные наблюдения с цензурированием; сравните корректную модель и подстановку середины."
+    }
+  },
+  {
+    "slug": "kwlccharts",
+    "formula": "LCL=Q(α/2); UCL=Q(1−α/2)",
+    "question": {
+      "en": "For a two-sided total false-alarm allocation α=0.02, what quantile levels define equal-tail limits?",
+      "ar": "عند توزيع احتمال الإنذار الإجمالي ثنائي الطرف α=0.02 بالتساوي، ما مستويا الكميتين؟",
+      "fa": "برای α=0.02 دوطرفه با تقسیم برابر دُم، سطوح چندک حدود چیست؟",
+      "ru": "Для двустороннего α=0.02 с равными хвостами, какие уровни квантилей?"
+    },
+    "choices": [
+      "0.02, 0.98",
+      "0.01, 0.99",
+      "0.05, 0.95"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Each tail receives 0.01. Simulated limit estimation adds Monte Carlo error.",
+      "ar": "لكل ذيل 0.01، ويضيف تقدير الحدود بالمحاكاة خطأ مونت كارلو.",
+      "fa": "هر دُم 0.01؛ برآورد شبیه‌سازی خطای مونت‌کارلو دارد.",
+      "ru": "Каждый хвост 0.01; симуляция добавляет ошибку Монте-Карло."
+    },
+    "practicum": {
+      "en": "Calibrate percentile limits with fixed shape conventions; compare attained false-alarm rates and ARL across subgroup sizes using fresh simulation runs.",
+      "ar": "عاير حدود المئين مع تثبيت تعريف المعلمات؛ قارن معدل الإنذار وطول التشغيل عبر أحجام مجموعات بمحاكاة مستقلة.",
+      "fa": "حدود چندک را با پارامترگذاری ثابت کالیبره و نرخ هشدار و ARL را برای اندازه‌ها مقایسه کنید.",
+      "ru": "Калибруйте границы при фиксированных параметрах; сравните ложные сигналы и ARL для разных размеров."
+    }
+  },
+  {
+    "slug": "lgbootstrapcontrolchart",
+    "formula": "mean RL=Σ RL_i/B",
+    "question": {
+      "en": "Run lengths 4, 8, 12, 16, 20 are all observed. What is MARL?",
+      "ar": "أطوال التشغيل 4،8،12،16،20 مرصودة بالكامل. ما متوسطها؟",
+      "fa": "طول‌های اجرای 4،8،12،16،20 همگی مشاهده شده‌اند. MARL چیست؟",
+      "ru": "Длины серий 4,8,12,16,20 полностью наблюдены. MARL?"
+    },
+    "choices": [
+      "10",
+      "12",
+      "60"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Their sum is 60 and there are five runs; mean 12. Censored runs require explicit treatment.",
+      "ar": "المجموع 60 وعدد المسارات 5؛ المتوسط 12. المسارات المراقبة تحتاج معالجة صريحة.",
+      "fa": "جمع 60 و تعداد 5؛ میانگین 12؛ سانسور باید لحاظ شود.",
+      "ru": "Сумма 60, пять серий, среднее 12; цензурирование требует учёта."
+    },
+    "practicum": {
+      "en": "Separate bootstrap calibration and independent Monte Carlo validation; retain failure and censoring indicators and compare MARL/SDARL.",
+      "ar": "افصل معايرة البوتستراب عن تحقق مونت كارلو، واحفظ حالات الفشل والرقابة وقارن MARL وSDARL.",
+      "fa": "کالیبراسیون بوت‌استرپ و اعتبارسنجی مستقل را جدا و شکست و سانسور را ثبت کنید.",
+      "ru": "Разделите бутстреп-калибровку и независимую проверку; сохраните отказы/цензуру и MARL/SDARL."
+    }
+  },
+  {
+    "slug": "tpl-grl-ss-model",
+    "formula": "P(all k loads below x given x)=F_Y(x)^k",
+    "question": {
+      "en": "At a fixed strength x, F_Y(x)=0.7. What is the conditional probability that four independent loads are below x?",
+      "ar": "عند متانة ثابتة x، لدينا F_Y(x)=0.7. ما احتمال أن تكون أربعة أحمال مستقلة دون x؟",
+      "fa": "در استحکام ثابت x، F_Y(x)=0.7 است. احتمال اینکه چهار بار مستقل کمتر باشند؟",
+      "ru": "При фиксированной прочности x, F_Y(x)=0.7. Вероятность четырёх независимых нагрузок ниже x?"
+    },
+    "choices": [
+      "0.49",
+      "0.2401",
+      "0.7"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "0.7⁴=0.2401. Unconditional reliability averages this expression over the strength distribution.",
+      "ar": "0.7⁴=0.2401. الموثوقية غير الشرطية تتطلب المتوسط على توزيع المتانة.",
+      "fa": "0.7⁴=0.2401؛ قابلیت اطمینان نامشروط میانگین روی توزیع استحکام است.",
+      "ru": "0.7⁴=0.2401; безусловная надёжность усредняет по прочности."
+    },
+    "practicum": {
+      "en": "Fit the documented marginals under compatible units; compare one and several loads with conditional simulation and numerical integration.",
+      "ar": "لائم الهوامش الموثقة بوحدات متوافقة؛ قارن حملًا واحدًا بعدة أحمال بالمحاكاة الشرطية والتكامل العددي.",
+      "fa": "حاشیه‌ها را با واحد سازگار برازش و یک و چند بار را با شبیه‌سازی شرطی و انتگرال مقایسه کنید.",
+      "ru": "Оцените маргинальные законы в согласованных единицах; сравните нагрузки симуляцией и интегрированием."
+    }
+  },
+  {
+    "slug": "bayesian-estimation-for-topp-leone-distribution",
+    "formula": "δ*=E[θ given data] under squared-error loss",
+    "question": {
+      "en": "An illustrative posterior has θ=1,3,5 with probabilities 0.2,0.5,0.3. Find the squared-loss Bayes estimate.",
+      "ar": "توزيع بعدي تعليمي على θ=1،3،5 باحتمالات 0.2،0.5،0.3. ما مقدّر Bayes للخسارة التربيعية؟",
+      "fa": "پسین آموزشی θ=1,3,5 با احتمال 0.2,0.5,0.3؛ برآورد بیز با زیان مربعی؟",
+      "ru": "Учебное апостериорное распределение θ=1,3,5 с весами 0.2,0.5,0.3. Байесовская оценка при квадратичной потере?"
+    },
+    "choices": [
+      "3",
+      "3.2",
+      "4"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "0.2×1+0.5×3+0.3×5=3.2. This teaches the decision principle, not one of the project's specific loss implementations.",
+      "ar": "المتوسط البعدي 3.2. المثال يوضح مبدأ القرار وليس تنفيذ إحدى خسائر المشروع الخاصة.",
+      "fa": "میانگین پسین 3.2 است؛ مثال اصل تصمیم را نشان می‌دهد نه زیان خاص پروژه.",
+      "ru": "Среднее 3.2; пример иллюстрирует принцип решения, а не конкретную потерю проекта."
+    },
+    "practicum": {
+      "en": "For the same sample, compare documented priors under one loss, then keep the prior fixed and vary the loss; check posterior integrability and required moments.",
+      "ar": "على عينة واحدة، قارن القبليات الموثقة بخسارة ثابتة ثم غير الخسارة مع تثبيت القبلي؛ تحقق من تكامل البعدي وعزومه.",
+      "fa": "روی نمونه یکسان پیشین‌ها را با زیان ثابت و سپس زیان‌ها را با پیشین ثابت مقایسه کنید.",
+      "ru": "На одной выборке сравните априорные законы при фиксированной потере, затем потери; проверьте интегрируемость и моменты."
+    }
+  },
+  {
+    "slug": "lr-fuzzy-quantile",
+    "formula": "Triangular LR cut=[c−l(1−α),c+r(1−α)]",
+    "question": {
+      "en": "A triangular LR number has c=8,l=2,r=5. Find the cut at α=0.8.",
+      "ar": "عدد LR مثلثي مركزه 8 وانتشاراه 2 و5. احسب المقطع عند α=0.8.",
+      "fa": "عدد LR مثلثی c=8,l=2,r=5؛ برش در α=0.8؟",
+      "ru": "Треугольное LR-число c=8,l=2,r=5; срез при α=0.8?"
+    },
+    "choices": [
+      "[7.6,9]",
+      "[6.4,12]",
+      "[6,13]"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "At level 0.8 multiply the spreads by 0.2. This is specific to triangular reference functions.",
+      "ar": "نضرب الانتشارين في 0.2؛ الصيغة خاصة بالدوال المثلثية.",
+      "fa": "گستردگی‌ها در 0.2 ضرب می‌شوند؛ این رابطه مختص شکل مثلثی است.",
+      "ru": "Умножьте разбросы на 0.2; формула для треугольной формы."
+    },
+    "practicum": {
+      "en": "Generate matched centres with unequal spreads; compare empirical quantiles of centre, left and right components and common-level cuts.",
+      "ar": "ولّد مراكز متطابقة مع انتشارات غير متساوية؛ قارن كميات المراكز والانتشارين والمقاطع عند مستويات مشتركة.",
+      "fa": "مرکزهای یکسان با گستردگی نامتقارن بسازید؛ چندک مؤلفه‌ها و برش‌های مشترک را مقایسه کنید.",
+      "ru": "Сгенерируйте одинаковые центры с разными разбросами; сравните квантили компонентов и срезы."
+    }
+  },
+  {
+    "slug": "xgd",
+    "formula": "bias=mean(θhat)−θ; RMSE=sqrt(mean(error²))",
+    "question": {
+      "en": "True θ=4; estimates are 3,4,5. Find bias and RMSE.",
+      "ar": "المعلمة الحقيقية 4 والتقديرات 3،4،5. احسب التحيز وRMSE.",
+      "fa": "پارامتر حقیقی 4 و برآوردها 3،4،5؛ اریبی و RMSE؟",
+      "ru": "Истинное θ=4, оценки 3,4,5. Смещение и RMSE?"
+    },
+    "choices": [
+      "0, 0",
+      "0, 0.816",
+      "1, 1"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Mean error is zero; squared errors sum to 2, so RMSE=sqrt(2/3)≈0.816.",
+      "ar": "متوسط الخطأ صفر؛ مجموع مربعاته 2، ومنه RMSE≈0.816.",
+      "fa": "میانگین خطا صفر و RMSE=√(2/3)≈0.816 است.",
+      "ru": "Средняя ошибка ноль, RMSE=√(2/3)≈0.816."
+    },
+    "practicum": {
+      "en": "Use identical simulated samples for candidate estimators of a single documented variant; report bias, RMSE, convergence rate and uncertainty across sample sizes.",
+      "ar": "استخدم عينات محاكاة متطابقة لمقدرات صيغة موثقة واحدة؛ أبلغ عن التحيز وRMSE والتقارب بحسب حجم العينة.",
+      "fa": "برای برآوردگرهای یک گونه مستند، نمونه‌های مشترک و اریبی، RMSE و نرخ همگرایی را گزارش کنید.",
+      "ru": "Используйте общие симулированные выборки для оценок одной версии; отчитайте смещение, RMSE и сходимость."
+    }
+  },
+  {
+    "slug": "kme",
+    "formula": "R=P(X>Y)",
+    "question": {
+      "en": "In 1,000 independent simulated stress–strength pairs, 730 satisfy X>Y. Find the estimated reliability.",
+      "ar": "في 1000 زوج إجهاد ومتانة مستقل بالمحاكاة، حقق 730 منها X>Y. ما تقدير الموثوقية؟",
+      "fa": "از 1000 زوج مستقل شبیه‌سازی، 730 مورد X>Y دارند. قابلیت اطمینان برآوردی؟",
+      "ru": "Из 1000 независимых пар в 730 выполняется X>Y. Оцените надёжность."
+    },
+    "choices": [
+      "0.27",
+      "0.73",
+      "730"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "730/1000=0.73. The Monte Carlo standard error is about sqrt(0.73×0.27/1000)=0.014.",
+      "ar": "الموثوقية 0.73، والخطأ المعياري لمحاكاة مونت كارلو يقارب 0.014.",
+      "fa": "برآورد 0.73 و خطای معیار مونت‌کارلو حدود 0.014 است.",
+      "ru": "Оценка 0.73; стандартная ошибка Монте-Карло около 0.014."
+    },
+    "practicum": {
+      "en": "Check the symmetry case with equal continuous marginals, then simulate different strength/stress laws and compare with numerical integration.",
+      "ar": "تحقق من التناظر عند تساوي الهوامش المستمرة، ثم حاكِ قوانين مختلفة وقارن بالتكامل العددي.",
+      "fa": "حالت تقارن حاشیه‌های یکسان را بررسی و سپس قوانین متفاوت را با انتگرال مقایسه کنید.",
+      "ru": "Проверьте симметрию одинаковых непрерывных маргиналов; сравните симуляцию разных законов с интегралом."
+    }
+  },
+  {
+    "slug": "else",
+    "formula": "Z=wX+(1−w)Y",
+    "question": {
+      "en": "For X=4,Y=10 and w=0.75, find Z.",
+      "ar": "إذا X=4 وY=10 وw=0.75، احسب Z.",
+      "fa": "برای X=4,Y=10 و w=0.75 مقدار Z؟",
+      "ru": "При X=4,Y=10,w=0.75 найдите Z."
+    },
+    "choices": [
+      "5.5",
+      "8.5",
+      "10.5"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "0.75×4+0.25×10=5.5. This is one draw, not the density of the random sum.",
+      "ar": "الناتج 5.5. هذه مشاهدة واحدة وليست كثافة المجموع العشوائي.",
+      "fa": "5.5 یک مشاهده است، نه چگالی مجموع تصادفی.",
+      "ru": "5.5 — одна реализация, а не плотность суммы."
+    },
+    "practicum": {
+      "en": "Reproduce one notebook only: either document density approximation error against a reference or evaluate paired pruning loss. Do not pool unrelated outputs.",
+      "ar": "أعد إنتاج دفتر واحد: خطأ تقريب الكثافة مقابل مرجع أو فرق خسارة التقليم الزوجي. لا تدمج مخرجات تجربتين مستقلتين.",
+      "fa": "فقط یک دفتر را بازتولید کنید: خطای تقریب چگالی یا تفاوت زوجی تقلیل؛ خروجی‌ها را مخلوط نکنید.",
+      "ru": "Воспроизведите один блокнот: ошибка плотности или парные потери при обрезке; не объединяйте результаты."
+    }
+  },
+  {
+    "slug": "rremotesensing",
+    "formula": "change in percentage points=100(p₂−p₁)",
+    "question": {
+      "en": "On the same 2,000 equal-area valid cells, cropland rises from 500 to 620. Change in percentage points?",
+      "ar": "على 2000 خلية متساوية المساحة وصالحة نفسها، ارتفع عدد الخلايا الزراعية من 500 إلى 620. التغير بالنقاط المئوية؟",
+      "fa": "در همان 2000 سلول معتبر هم‌مساحت، کشاورزی از 500 به 620 رسیده؛ تغییر چند واحد درصد؟",
+      "ru": "На тех же 2000 равноплощадных ячейках сельхозкласс вырос с 500 до 620. Изменение в п.п.?"
+    },
+    "choices": [
+      "6",
+      "24",
+      "120"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "Shares are 25% and 31%; difference 6 percentage points (relative increase 24%).",
+      "ar": "الحصتان 25% و31%؛ الفرق 6 نقاط مئوية، والزيادة النسبية 24%.",
+      "fa": "سهم‌ها 25% و31%؛ اختلاف 6 واحد درصد و افزایش نسبی 24% است.",
+      "ru": "Доли 25% и 31%; разность 6 п.п., относительный рост 24%."
+    },
+    "practicum": {
+      "en": "Create comparable classified maps for two dates; use the same valid footprint and report a transition matrix, class-area change and classification uncertainty.",
+      "ar": "أنشئ خريطتين مصنفتين لتاريخين وبصمة صالحة مشتركة؛ أبلغ عن مصفوفة الانتقال وتغير المساحات وعدم يقين التصنيف.",
+      "fa": "دو نقشه با پوشش معتبر مشترک بسازید؛ ماتریس گذار، تغییر مساحت و عدم قطعیت طبقه‌بندی را گزارش کنید.",
+      "ru": "Создайте две карты с общей маской; отчитайте матрицу переходов, изменение площади и неопределённость."
+    }
+  },
+  {
+    "slug": "artificial-neural-network-analysis-using-statistical-approaches",
+    "formula": "Δ error=error_reduced−error_full",
+    "question": {
+      "en": "On 400 paired test observations, full and reduced models make 20 and 28 errors. What is the observed increase in error percentage points?",
+      "ar": "على 400 مشاهدة اختبار مشتركة، أخطأ النموذج الكامل 20 والمختزل 28 مرة. ما زيادة الخطأ بالنقاط المئوية؟",
+      "fa": "در 400 مشاهده مشترک، مدل کامل 20 و کوچک‌شده 28 خطا دارد؛ افزایش خطا چند واحد درصد؟",
+      "ru": "На 400 общих тестовых наблюдениях полная модель ошиблась 20, сокращённая 28 раз. Рост ошибки в п.п.?"
+    },
+    "choices": [
+      "2",
+      "8",
+      "40"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "(28−20)/400=0.02. Paired case-level disagreements are still needed for uncertainty.",
+      "ar": "الزيادة نقطتان مئويتان؛ يلزم سجل الاختلافات الزوجية لحساب عدم اليقين.",
+      "fa": "افزایش 2 واحد درصد است؛ اختلاف‌های زوجی برای عدم قطعیت لازم‌اند.",
+      "ru": "Рост 2 п.п.; для неопределённости нужны парные расхождения."
+    },
+    "practicum": {
+      "en": "Save paired predictions from fixed full and reduced networks; predeclare an acceptable loss margin, estimate paired uncertainty and report parameter and runtime changes.",
+      "ar": "احفظ تنبؤات النموذجين الثابتين على المشاهدات نفسها؛ حدد هامش الخسارة مسبقًا وقدر عدم اليقين الزوجي وتغير المعلمات والزمن.",
+      "fa": "پیش‌بینی‌های زوجی را حفظ، حاشیه زیان را پیش‌ثبت و عدم قطعیت و تغییر پارامتر و زمان را گزارش کنید.",
+      "ru": "Сохраните парные прогнозы; задайте допуск потерь, оцените неопределённость, параметры и время."
+    }
+  },
+  {
+    "slug": "model-pruning",
+    "formula": "retained fraction=remaining/original",
+    "question": {
+      "en": "A dense layer goes from 120 to 90 units. What fraction of units was retained?",
+      "ar": "انخفض عدد وحدات طبقة من 120 إلى 90. ما نسبة الوحدات المتبقية؟",
+      "fa": "لایه‌ای از 120 به 90 واحد کاهش یافته؛ نسبت واحدهای باقی‌مانده؟",
+      "ru": "Слой сократился со 120 до 90 нейронов. Доля оставшихся?"
+    },
+    "choices": [
+      "25%",
+      "75%",
+      "90%"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "90/120=0.75. It does not establish the retained parameter fraction or latency.",
+      "ar": "90/120=75%. لا يساوي ذلك بالضرورة نسبة المعلمات أو زمن التنفيذ.",
+      "fa": "75%؛ لزوماً نسبت پارامتر یا زمان اجرا نیست.",
+      "ru": "75%; это не обязательно доля параметров или задержка."
+    },
+    "practicum": {
+      "en": "Compare a documented pruning method with a smaller architecture trained under a matched budget; record actual parameter count, predictive loss and measured latency.",
+      "ar": "قارن تقليمًا موثقًا ببنية أصغر مدرّبة بميزانية مماثلة؛ قس المعلمات الفعلية والخسارة وزمن التنفيذ.",
+      "fa": "تقلیل مستند را با معماری کوچک آموزش‌دیده با بودجه یکسان مقایسه و پارامتر، زیان و تأخیر را ثبت کنید.",
+      "ru": "Сравните обрезку с меньшей обученной архитектурой при равном бюджете; измерьте параметры, потери и задержку."
+    }
+  },
+  {
+    "slug": "srf-s2",
+    "formula": "weighted mean=Σρ_j w_j/Σw_j (equal bins)",
+    "question": {
+      "en": "Reflectance is 0.1,0.3,0.6 with weights 1,2,1 over equal-width bins. Compute band reflectance.",
+      "ar": "انعكاسات 0.1،0.3،0.6 وأوزان 1،2،1 لخلايا متساوية العرض. احسب انعكاس النطاق.",
+      "fa": "بازتاب 0.1,0.3,0.6 با وزن‌های 1,2,1 در گام‌های برابر؛ بازتاب باند؟",
+      "ru": "Отражение 0.1,0.3,0.6 и веса 1,2,1 в равных интервалах. Найдите среднее."
+    },
+    "choices": [
+      "0.325",
+      "0.333",
+      "1.3"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "(0.1+0.6+0.6)/4=0.325. Unequal wavelength spacing requires integration weights.",
+      "ar": "المجموع الموزون 1.3 والقسمة على 4 تعطي 0.325؛ التباعد غير المتساوي يحتاج أوزان تكامل.",
+      "fa": "1.3/4=0.325؛ فاصله نامساوی به وزن انتگرال نیاز دارد.",
+      "ru": "1.3/4=0.325; при неравной сетке нужны интеграционные веса."
+    },
+    "practicum": {
+      "en": "Align a reference spectrum and a documented sensor response; verify the constant-spectrum test, then quantify interpolation sensitivity.",
+      "ar": "وحّد شبكة طيف مرجعي واستجابة مستشعر موثقة؛ اختبر الطيف الثابت ثم حساسية الاستيفاء.",
+      "fa": "طیف مرجع و پاسخ حسگر را هم‌تراز کنید؛ طیف ثابت و حساسیت درون‌یابی را بررسی کنید.",
+      "ru": "Согласуйте спектр и отклик датчика; проверьте константу и чувствительность интерполяции."
+    }
+  },
+  {
+    "slug": "fractional-delayed-fault-model",
+    "formula": "arrival time=t_release+delay",
+    "question": {
+      "en": "Two illustrative stress pulses occur at t=6 and t=10 with the same model delay 4. Arrival times?",
+      "ar": "نبضتا إجهاد تعليميتان عند الزمن 6 و10 وتأخير النموذج 4. متى تصلان؟",
+      "fa": "دو پالس آموزشی در t=6 و10 با تأخیر 4؛ زمان رسیدن؟",
+      "ru": "Учебные импульсы при t=6 и 10 с задержкой 4. Моменты прихода?"
+    },
+    "choices": [
+      "6, 10",
+      "10, 14",
+      "2, 6"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Add the fixed delay to each release time. These are simulated model times, not earthquake forecasts.",
+      "ar": "نضيف التأخير الثابت لكل زمن؛ هذه أزمنة في نموذج تعليمي وليست توقعات زلازل.",
+      "fa": "تأخیر ثابت را اضافه کنید؛ زمان مدل است نه پیش‌بینی زلزله.",
+      "ru": "Прибавьте задержку; это модельное время, не прогноз землетрясения."
+    },
+    "practicum": {
+      "en": "Simulate coupled and uncoupled paths with identical random seeds and vary delay and memory; compare trajectories and particle-filter fit failures.",
+      "ar": "حاكِ مسارات مقترنة وغير مقترنة ببذور متطابقة وغيّر التأخير والذاكرة؛ قارن المسارات وفشل ملاءمة مرشح الجسيمات.",
+      "fa": "مسیرهای جفت‌شده و مستقل را با بذر مشترک و تغییر حافظه و تأخیر مقایسه کنید.",
+      "ru": "Симулируйте связанные и несвязанные траектории с общими seed; варьируйте память и задержку."
+    }
+  },
+  {
+    "slug": "sismic-v1",
+    "formula": "strict record iff M_t>previous maximum",
+    "question": {
+      "en": "Magnitudes ordered by time are 2.8,3.1,3.1,2.9,3.6,3.4. How many strict records, including the first?",
+      "ar": "مقادير مرتبة زمنيًا: 2.8،3.1،3.1،2.9،3.6،3.4. كم سجلًا صارمًا مع الأول؟",
+      "fa": "بزرگی‌ها به ترتیب 2.8،3.1،3.1،2.9،3.6،3.4؛ چند رکورد سخت‌گیرانه با اولی؟",
+      "ru": "Магнитуды 2.8,3.1,3.1,2.9,3.6,3.4 по времени. Сколько строгих рекордов с первым?"
+    },
+    "choices": [
+      "2",
+      "3",
+      "4"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Records are 2.8, 3.1, 3.6. Ties do not count as strict records.",
+      "ar": "السجلات 2.8 و3.1 و3.6؛ التعادل ليس سجلًا صارمًا جديدًا.",
+      "fa": "رکوردها 2.8،3.1،3.6 هستند؛ تساوی رکورد جدید نیست.",
+      "ru": "Рекорды 2.8,3.1,3.6; равенство не считается."
+    },
+    "practicum": {
+      "en": "Apply a fixed completeness rule to a historical catalogue; compare record waiting times across prespecified regions and evaluate forecasts on later data only.",
+      "ar": "طبق قاعدة اكتمال ثابتة على فهرس تاريخي؛ قارن أزمنة انتظار السجلات بمناطق محددة مسبقًا وقيّم على بيانات لاحقة فقط.",
+      "fa": "قاعده کامل‌بودن ثابت را اجرا و زمان انتظار رکوردها را در مناطق از پیش تعیین‌شده مقایسه کنید.",
+      "ru": "Примените фиксированное правило полноты; сравните времена ожидания по заданным регионам на более поздних данных."
+    }
+  },
+  {
+    "slug": "seqgrow",
+    "formula": "candidate accepted iff p_t≤α_t",
+    "question": {
+      "en": "At three online steps the thresholds are 0.02,0.005,0.01 and p-values 0.015,0.009,0.01. Which steps pass these given thresholds?",
+      "ar": "عتبات ثلاث خطوات 0.02،0.005،0.01 وقيم p هي 0.015،0.009،0.01. أي الخطوات تجتاز العتبات المعطاة؟",
+      "fa": "آستانه‌ها 0.02،0.005،0.01 و p برابر 0.015،0.009،0.01؛ کدام مراحل می‌گذرند؟",
+      "ru": "Пороги 0.02,0.005,0.01 и p 0.015,0.009,0.01. Какие шаги проходят данные пороги?"
+    },
+    "choices": [
+      "1 only",
+      "1 and 3",
+      "2 and 3"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "First passes, second fails, third equals its threshold and passes. Real online thresholds must follow the declared updating rule.",
+      "ar": "الأولى تجتاز، الثانية لا، والثالثة تساوي عتبتها فتجتاز. العتبات الحقيقية تُحدث حسب الإجراء المعلن.",
+      "fa": "اولی و سومی قبول؛ دومی رد؛ آستانه‌های واقعی باید طبق قاعده به‌روزرسانی شوند.",
+      "ru": "Первый и третий проходят; реальные пороги обновляются по заданному правилу."
+    },
+    "practicum": {
+      "en": "Simulate streams with known null/signal labels; log each threshold and decision and estimate empirical FDR and selected size across repetitions.",
+      "ar": "حاكِ سلاسل بوسوم عدم وإشارة معروفة؛ سجل كل عتبة وقرار وقدّر FDR وحجم الشبكة عبر التكرارات.",
+      "fa": "دنباله با برچسب صفر و سیگنال معلوم بسازید؛ آستانه، تصمیم، FDR و اندازه را گزارش کنید.",
+      "ru": "Симулируйте потоки с известными метками нуля/сигнала; сохраняйте пороги, решения, FDR и размер."
+    }
+  },
+  {
+    "slug": "attention-based-multi-asset-forecasting-with-news-driven-criteria",
+    "formula": "Information set I_t includes only available timestamps≤t",
+    "question": {
+      "en": "Forecast cutoff is 12:00. Headlines were published at 11:55, 12:03, and 12:15 and available immediately. How many may enter?",
+      "ar": "وقت التنبؤ 12:00؛ الأخبار المنشورة والمتاحة فورًا عند 11:55 و12:03 و12:15. كم خبرًا يجوز إدخاله؟",
+      "fa": "زمان پیش‌بینی 12:00 و اخبار بلافاصله در 11:55،12:03،12:15 در دسترس‌اند؛ چند خبر مجاز؟",
+      "ru": "Отсечка прогноза 12:00; новости доступны сразу в 11:55,12:03,12:15. Сколько допустимо?"
+    },
+    "choices": [
+      "0",
+      "1",
+      "3"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Only 11:55 is in the information set. Later news would create look-ahead leakage.",
+      "ar": "خبر 11:55 فقط متاح؛ الأخبار اللاحقة تسرب من المستقبل.",
+      "fa": "فقط خبر 11:55 مجاز است؛ بقیه نشت آینده‌اند.",
+      "ru": "Только 11:55; поздние новости создают утечку будущего."
+    },
+    "practicum": {
+      "en": "Assemble timestamped features and run a chronological text-free baseline versus a news-augmented prototype; document missing data and costs before interpreting economic utility.",
+      "ar": "جمّع خصائص مؤرخة وقارن نموذجًا زمنيًا دون أخبار بالنموذج الأولي المضاف إليه الأخبار؛ وثّق نقص البيانات والتكاليف.",
+      "fa": "ویژگی‌های زمان‌دار بسازید؛ خط پایه بدون خبر و نمونه دارای خبر را زمانی مقایسه و نقص و هزینه را ثبت کنید.",
+      "ru": "Сравните хронологический базовый прогноз без текста и прототип с новостями; укажите пропуски и издержки."
+    }
+  },
+  {
+    "slug": "medsent",
+    "formula": "F1=2TP/(2TP+FP+FN)",
+    "question": {
+      "en": "A class has TP=18, FP=6, FN=12. Compute F1.",
+      "ar": "لفئة معينة TP=18 وFP=6 وFN=12. احسب F1.",
+      "fa": "برای یک کلاس TP=18,FP=6,FN=12؛ F1؟",
+      "ru": "Для класса TP=18,FP=6,FN=12. Найдите F1."
+    },
+    "choices": [
+      "0.50",
+      "0.667",
+      "0.75"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "36/(36+6+12)=36/54≈0.667. Precision is 0.75 and recall is 0.60.",
+      "ar": "36/54≈0.667؛ الدقة الإيجابية 0.75 والاسترجاع 0.60.",
+      "fa": "36/54≈0.667؛ precision=0.75 و recall=0.60.",
+      "ru": "36/54≈0.667; precision=0.75, recall=0.60."
+    },
+    "practicum": {
+      "en": "Compare classifiers on the same deduplicated text split; report class counts, per-class metrics and representative errors, not treatment efficacy.",
+      "ar": "قارن المصنفات على تقسيم نصوص منزوع التكرار؛ أبلغ عن أعداد الفئات ومقاييسها والأخطاء، لا فعالية العلاج.",
+      "fa": "طبقه‌بندها را روی تقسیم بدون تکرار مقایسه و معیار هر کلاس و خطاها را گزارش کنید، نه اثربخشی دارو.",
+      "ru": "Сравните классификаторы на одном дедуплицированном разбиении; отчитайте метрики классов, не эффективность терапии."
+    }
+  },
+  {
+    "slug": "codeanalyzer",
+    "formula": "forward declaration ≠ definition",
+    "question": {
+      "en": "A header contains class Engine; and another file contains class Engine { int rpm; };. How many full class definitions are shown?",
+      "ar": "ملف رأس يحوي class Engine; وملف آخر يحوي class Engine { int rpm; };. كم تعريفًا كاملًا؟",
+      "fa": "یک سربرگ class Engine; و فایل دیگر class Engine { int rpm; }; دارد. چند تعریف کامل؟",
+      "ru": "В заголовке class Engine;, в другом файле class Engine { int rpm; };. Сколько полных определений?"
+    },
+    "choices": [
+      "0",
+      "1",
+      "2"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "Only the declaration with a body is a definition. Parsing macros and namespaces may need compiler-aware tooling.",
+      "ar": "التصريح ذو الجسم فقط تعريف كامل؛ قد تحتاج الماكرو والنطاقات إلى تحليل يدرك المترجم.",
+      "fa": "فقط اعلان دارای بدنه تعریف است؛ ماکرو و فضای نام ابزار آگاه از کامپایلر می‌خواهند.",
+      "ru": "Только запись с телом является определением; макросы и пространства имён требуют корректного разбора."
+    },
+    "practicum": {
+      "en": "Prepare a known miniature C++ directory with forward declarations and namespaces; compare scanner results to manually verified definitions and separately time repetitions.",
+      "ar": "أنشئ مجلد C++ صغيرًا بتصريحات أمامية ونطاقات؛ قارن المسح بالتعريفات المتحققة يدويًا، وقس التوقيت منفصلًا.",
+      "fa": "پروژه کوچک با اعلان پیشرو و فضای نام بسازید؛ خروجی اسکن و تعریف‌های دستی را مقایسه کنید.",
+      "ru": "Подготовьте малый C++ каталог с объявлениями и namespace; проверьте сканер и отдельно измерьте время."
+    }
+  },
+  {
+    "slug": "latex2word",
+    "formula": "editable objects / required objects",
+    "question": {
+      "en": "A test DOCX should contain 12 equations; only 9 are editable objects and 3 are raster pictures. What fraction is editable?",
+      "ar": "ملف DOCX تجريبي يفترض أن يحوي 12 معادلة، منها 9 قابلة للتحرير و3 صور. ما نسبة القابلة للتحرير؟",
+      "fa": "DOCX آزمایشی 12 معادله دارد؛ 9 شیء قابل‌ویرایش و 3 تصویر. نسبت قابل‌ویرایش؟",
+      "ru": "DOCX содержит 12 формул: 9 редактируемых объектов и 3 картинки. Доля редактируемых?"
+    },
+    "choices": [
+      "25%",
+      "75%",
+      "100%"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "9/12=75%; visually correct pictures do not satisfy structural editability.",
+      "ar": "9/12=75%. تطابق الصور بصريًا لا يحقق قابلية التحرير البنيوي.",
+      "fa": "75%؛ تصاویر مشابه از نظر بصری ویرایش‌پذیر نیستند.",
+      "ru": "75%; визуально верные картинки не обеспечивают редактируемость."
+    },
+    "practicum": {
+      "en": "Convert a controlled LaTeX page with equations, tables, references and mixed direction; audit editability and rendered layout as separate outcomes.",
+      "ar": "حوّل صفحة LaTeX مضبوطة تضم معادلات وجداول ومراجع واتجاهات مختلطة؛ افحص التحرير والتخطيط كلًا على حدة.",
+      "fa": "صفحه کنترل‌شده LaTeX با معادله، جدول و جهت مختلط را تبدیل؛ ساختار و نمایش را جدا بررسی کنید.",
+      "ru": "Преобразуйте контролируемую страницу LaTeX; отдельно оцените редактируемость и вёрстку."
+    }
+  },
+  {
+    "slug": "currency-calculator",
+    "formula": "foreign amount=local amount/rate (local per foreign)",
+    "question": {
+      "en": "At a hypothetical rate of 250 local units per foreign unit, convert 1,750 local units. Not a current market rate.",
+      "ar": "بسعر افتراضي 250 وحدة محلية لكل أجنبية، حوّل 1750 محلية. ليس سعرًا حاليًا.",
+      "fa": "با نرخ فرضی 250 واحد محلی برای هر خارجی، 1750 محلی را تبدیل کنید؛ نرخ جاری نیست.",
+      "ru": "При условном курсе 250 местных за иностранную, переведите 1750 местных. Не текущий курс."
+    },
+    "choices": [
+      "5",
+      "7",
+      "437500"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "1750/250=7; check units before multiplying or dividing.",
+      "ar": "1750/250=7؛ تحقق من وحدة السعر قبل الضرب أو القسمة.",
+      "fa": "1750/250=7؛ واحد نرخ را بررسی کنید.",
+      "ru": "1750/250=7; сначала проверьте единицы курса."
+    },
+    "practicum": {
+      "en": "Test round-trip arithmetic using hypothetical rates and fractional amounts; record rounding and verify displayed units in RTL.",
+      "ar": "اختبر التحويل وعكسه بأسعار افتراضية ومبالغ كسرية؛ وثّق التقريب والوحدات في واجهة RTL.",
+      "fa": "رفت‌وبرگشت تبدیل با نرخ فرضی و مبلغ کسری را آزمون و گرد کردن و واحدها را ثبت کنید.",
+      "ru": "Проверьте обратимость на условных курсах и дробных суммах, округление и единицы."
+    }
+  },
+  {
+    "slug": "fast-face-tracking",
+    "formula": "F1=2TP/(2TP+FP+FN)",
+    "question": {
+      "en": "A labeled motion benchmark has TP=30, FP=10, FN=20. Compute detection F1.",
+      "ar": "في معيار كشف حركة موسوم TP=30 وFP=10 وFN=20. احسب F1 للكشف.",
+      "fa": "در معیار حرکت برچسب‌دار TP=30,FP=10,FN=20؛ F1 تشخیص؟",
+      "ru": "В размеченном тесте движения TP=30,FP=10,FN=20. Найдите F1."
+    },
+    "choices": [
+      "0.60",
+      "0.667",
+      "0.75"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "60/(60+10+20)=0.667. Tracking identity errors need additional measures.",
+      "ar": "60/90≈0.667. أخطاء هوية التتبع تحتاج مقاييس أخرى.",
+      "fa": "60/90≈0.667؛ خطاهای هویت ردیابی معیار دیگری می‌خواهند.",
+      "ru": "60/90≈0.667; ошибки идентичности отслеживания требуют иных метрик."
+    },
+    "practicum": {
+      "en": "Use authorized labeled synthetic videos; fix matching rules and report precision, recall and failure cases under motion and background variation without exposing personal data.",
+      "ar": "استخدم فيديوهات اصطناعية موسومة ومصرح بها؛ ثبت المطابقة وأبلغ عن الدقة والاسترجاع وحالات الفشل دون كشف بيانات شخصية.",
+      "fa": "ویدیوی مصنوعی مجاز و برچسب‌دار را با قاعده تطبیق ثابت و گزارش خطا بررسی کنید.",
+      "ru": "Используйте разрешённые размеченные синтетические видео; зафиксируйте сопоставление, метрики и ошибки."
+    }
+  },
+  {
+    "slug": "aemt-oscp",
+    "formula": "ideal speedup=T_serial/(T_parallel+overhead)",
+    "question": {
+      "en": "Independent tasks last 6,9,12 ms; parallel startup adds 3 ms on the critical path. Find ideal speedup.",
+      "ar": "مهام مستقلة تستغرق 6،9،12ms وكلفة البدء 3ms على المسار الحرج. ما التسريع المثالي؟",
+      "fa": "وظایف مستقل 6،9،12 ms و سربار 3 ms؛ شتاب ایده‌آل؟",
+      "ru": "Независимые задачи 6,9,12 мс; накладные расходы 3 мс. Идеальное ускорение?"
+    },
+    "choices": [
+      "1.8×",
+      "2.25×",
+      "3×"
+    ],
+    "correct": 0,
+    "feedback": {
+      "en": "Serial work is 27 ms, ideal parallel time 15 ms, speedup 1.8. This is not measured performance.",
+      "ar": "الزمن التسلسلي 27 والمثالي المتوازي 15؛ التسريع 1.8 وليس قياسًا فعليًا.",
+      "fa": "زمان ترتیبی 27 و موازی 15؛ شتاب 1.8، نه اندازه‌گیری واقعی.",
+      "ru": "Последовательно 27, параллельно 15, ускорение 1.8; не измерение."
+    },
+    "practicum": {
+      "en": "Reproduce the available timing demonstration; compare repeated timings and overhead, and clearly separate the proposed full optimizer from implemented components.",
+      "ar": "أعد تجربة التوقيت المتاحة وقارن القياسات المتكررة والكلفة، وافصل المحسّن المقترح الكامل عن الأجزاء المنفذة.",
+      "fa": "نمایش زمان‌سنجی موجود را بازتولید و سربار را بررسی؛ طرح کامل را از پیاده‌سازی جدا کنید.",
+      "ru": "Воспроизведите доступный замер; сравните время и накладные расходы, отделив проект от реализации."
+    }
+  },
+  {
+    "slug": "deepdistg",
+    "formula": "N=generators×sizes×replicates",
+    "question": {
+      "en": "A study uses 5 generators, 4 sample sizes and 250 independent replicates per cell. How many simulated samples?",
+      "ar": "دراسة تضم 5 مولدات و4 أحجام عينات و250 تكرارًا مستقلًا لكل تركيب. كم عينة محاكاة؟",
+      "fa": "مطالعه با 5 مولد، 4 اندازه و 250 تکرار مستقل در هر سلول؛ چند نمونه؟",
+      "ru": "5 генераторов, 4 размера выборки, 250 повторов в ячейке. Сколько выборок?"
+    },
+    "choices": [
+      "1,000",
+      "5,000",
+      "20,000"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "5×4×250=5000. Record recovery and confidence coverage separately for each design cell.",
+      "ar": "5000 عينة؛ سجل صحة الاستعادة والتغطية منفصلتين لكل تركيب.",
+      "fa": "5000 نمونه؛ بازیابی و پوشش را جدا برای هر سلول ثبت کنید.",
+      "ru": "5000 выборок; восстановление и покрытие учитывайте отдельно."
+    },
+    "practicum": {
+      "en": "Select a finite candidate library, simulate at several sizes and compare correct-depth recovery with confidence coverage; vary the grid and document near-indistinguishable candidates.",
+      "ar": "اختر مكتبة مرشحين محدودة وحاكِ أحجامًا مختلفة؛ افصل استعادة العمق عن التغطية، وغيّر الشبكة ووثّق المرشحين المتقاربين.",
+      "fa": "کتابخانه محدود انتخاب و اندازه‌ها را شبیه‌سازی؛ بازیابی عمق و پوشش و حساسیت شبکه را جدا گزارش کنید.",
+      "ru": "Выберите конечную библиотеку, разные размеры; сравните восстановление глубины и покрытие, проверьте сетку и близкие кандидаты."
+    }
+  },
+  {
+    "slug": "fuzzymfd",
+    "formula": "μ(x)=max(0,min((x−a)/(b−a),(c−x)/(c−b)))",
+    "question": {
+      "en": "For triangular membership (a,b,c)=(2,6,10), find μ(8).",
+      "ar": "لدالة انتماء مثلثية رؤوسها 2،6،10، احسب μ(8).",
+      "fa": "تابع عضویت مثلثی (2,6,10)؛ μ(8)؟",
+      "ru": "Треугольная принадлежность (2,6,10). Найдите μ(8)."
+    },
+    "choices": [
+      "0.25",
+      "0.5",
+      "1"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "On the descending side, (10−8)/(10−6)=0.5. Membership is not a probability.",
+      "ar": "على الجانب الهابط (10−8)/4=0.5. الانتماء ليس احتمالًا.",
+      "fa": "در ضلع نزولی 0.5؛ عضویت احتمال نیست.",
+      "ru": "На убывающей стороне 0.5; принадлежность не вероятность."
+    },
+    "practicum": {
+      "en": "Plot overlapping membership functions and test several inputs; apply one documented defuzzification rule and discuss loss of information.",
+      "ar": "ارسم دوال انتماء متداخلة وافحص مدخلات متعددة؛ طبق طريقة إزالة ضبابية موثقة وناقش فقد المعلومات.",
+      "fa": "توابع عضویت همپوشان را رسم و چند ورودی و روش فازی‌زدایی مستند را بررسی کنید.",
+      "ru": "Постройте пересекающиеся функции принадлежности; проверьте входы и дефаззификацию."
+    }
+  },
+  {
+    "slug": "shapenovelty",
+    "formula": "d=√(2(1−ρ)) for standardized quantile functions",
+    "question": {
+      "en": "Two standardized quantile functions have correlation 0.875. Find their shape distance.",
+      "ar": "دالتا كميات موحدتان ارتباطهما 0.875. احسب مسافة الشكل.",
+      "fa": "دو تابع چندک استانداردشده همبستگی 0.875 دارند. فاصله شکل؟",
+      "ru": "Корреляция стандартизованных квантильных функций 0.875. Найдите расстояние."
+    },
+    "choices": [
+      "0.25",
+      "0.5",
+      "0.875"
+    ],
+    "correct": 1,
+    "feedback": {
+      "en": "2×(1−0.875)=0.25; its square root is 0.5. The result is pairwise, not family-level novelty.",
+      "ar": "الجذر التربيعي لـ0.25 يساوي 0.5. هذه مسافة زوجية لا جدة عائلة كاملة.",
+      "fa": "جذر 0.25 برابر 0.5؛ فاصله زوجی است نه نوآوری کل خانواده.",
+      "ru": "√0.25=0.5; попарная мера не доказывает новизну семейства."
+    },
+    "practicum": {
+      "en": "Compare standardized quantiles over a shared grid with multiple catalogue candidates; expand parameter ranges and refine the grid to assess sensitivity.",
+      "ar": "قارن الكميات الموحدة على شبكة مشتركة مع عدة مرشحين؛ وسّع نطاق المعلمات ودقّق الشبكة لفحص الحساسية.",
+      "fa": "چندک‌های استاندارد روی شبکه مشترک و نامزدهای متعدد را مقایسه؛ دامنه و دقت شبکه را گسترش دهید.",
+      "ru": "Сравните стандартизованные квантили на общей сетке с каталогом; расширьте диапазоны и уточните сетку."
+    }
+  }
+]
