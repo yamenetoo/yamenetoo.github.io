@@ -1,0 +1,116 @@
+{
+  "version": "3.6",
+  "scope": "94 selected mathematical relationships (44 core projects + 50 specialized lessons); one additional weighted e-process proof. Not all 182 lessons individually proof-verified; no certification of original manuscripts.",
+  "checks": {
+    "coreCoverage": true,
+    "specializedCoverage": true,
+    "coreAnchors": true,
+    "specializedAnchors": true,
+    "academyLinks": true,
+    "jsSyntax": true
+  },
+  "numerical_checks_executed_in_python_scipy_numpy": [
+    {
+      "name": "CP_10",
+      "passed": true
+    },
+    {
+      "name": "CP_72",
+      "passed": true
+    },
+    {
+      "name": "CP_100",
+      "passed": true
+    },
+    {
+      "name": "CP_500",
+      "passed": true
+    },
+    {
+      "name": "minimum_n",
+      "passed": true
+    },
+    {
+      "name": "xgamma_0.3",
+      "passed": true
+    },
+    {
+      "name": "xgamma_1",
+      "passed": true
+    },
+    {
+      "name": "xgamma_2",
+      "passed": true
+    },
+    {
+      "name": "xgamma_4",
+      "passed": true
+    },
+    {
+      "name": "seqgrow_counterexample_0.015",
+      "passed": true
+    },
+    {
+      "name": "seqgrow_counterexample_0.05",
+      "passed": true
+    },
+    {
+      "name": "seqgrow_counterexample_0.1",
+      "passed": true
+    },
+    {
+      "name": "PCR_-0.8",
+      "passed": true
+    },
+    {
+      "name": "PCR_0",
+      "passed": true
+    },
+    {
+      "name": "PCR_0.8",
+      "passed": true
+    },
+    {
+      "name": "MSE_decomposition",
+      "passed": true
+    },
+    {
+      "name": "stress_shared_counterexample",
+      "passed": true
+    },
+    {
+      "name": "CQR_refit_counterexample",
+      "passed": true
+    },
+    {
+      "name": "ARL_mixture",
+      "passed": true
+    },
+    {
+      "name": "spectral_angle",
+      "passed": true
+    },
+    {
+      "name": "unit_transform_normalization",
+      "passed": true
+    },
+    {
+      "name": "weighted_e_process_mass",
+      "passed": true
+    }
+  ],
+  "numerical_counterexamples": {
+    "seqgrow_illustrative_thresholds_alpha_0_05_FDR": 0.09697222222222224,
+    "random_limits_ARL_mean_inverse": 60,
+    "inverse_mean_signal_probability": 33.333333333333336
+  },
+  "limitations": [
+    "Original manuscripts for all projects were not retrieved; selected project documentation and source code only.",
+    "Numerical checks confirm specific identities and counterexamples, not full asymptotic theorems or implementation validation.",
+    "Only Arabic proof audit pages created; existing localized lesson formulas not all corrected. No live browser verification."
+  ],
+  "proof_links": [
+    "/ar/academy/v3/proofs/",
+    "/ar/academy/v3/proofs/specialized/"
+  ]
+}
