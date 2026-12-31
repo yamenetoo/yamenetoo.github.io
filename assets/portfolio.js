@@ -45,6 +45,17 @@
   refreshScroll();document.fonts?.ready.then(refreshScroll);window.addEventListener('load',refreshScroll,{once:true});document.addEventListener('toggle',refreshScroll,true);
   root.addEventListener('focusout',e=>{if(managed.has(e.target))requestAnimationFrame(()=>prepareScroll(e.target))});
   if(!nav)return;
+  // Keep a direct, localized Home link visible even when the mobile menu is closed.
+  if(!head.querySelector('.site-home-link')){
+    const homeLabels={en:'Home',ar:'الرئيسية',fa:'خانه',ru:'Главная'};
+    const home=document.createElement('a');
+    home.className='theme site-home-link';
+    home.href=['ar','fa','ru'].includes(siteLanguage)?'/'+siteLanguage+'/':'/';
+    home.textContent=homeLabels[siteLanguage]||homeLabels.en;
+    home.style.textDecoration='none';
+    if(location.pathname===home.getAttribute('href'))home.setAttribute('aria-current','page');
+    head.insertBefore(home,nav);
+  }
   const get=k=>{try{return localStorage.getItem(k)}catch{return null}};
   const save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
   const theme=document.querySelector('#themeBtn')||document.createElement('button');
