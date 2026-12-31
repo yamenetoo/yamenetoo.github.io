@@ -40,7 +40,7 @@ for(const file of selected){
       for(const href of layout.links){try{const u=new URL(href);if(u.origin!==base)continue;const p=decodeURIComponent(u.pathname);if(!tracked.has(p)&&!tracked.has(p+'/')&&!fs.existsSync('.'+p))log('error','runtime-link',href);}catch{}}
       await page.addScriptTag({path:axe});
       const audit=await page.evaluate(async()=>await window.axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa']}}));
-      for(const v of audit.violations)log(v.impact==='critical'||v.impact==='serious'?'error':'warning','axe-'+v.id,v.impact+': '+v.help+' ('+v.nodes.length+' nodes)');
+      for(const v of audit.violations)log(v.impact==='critical'||v.impact==='serious'?'error':'warning','axe-'+v.id,v.impact+': '+v.help+' ('+v.nodes.length+' nodes): '+v.nodes.slice(0,5).map(n=>n.target.join(' > ')).join('; '));
       const menu=page.locator('header.top button.menu');
       if(await menu.isVisible()){
         await menu.click();if(await menu.getAttribute('aria-expanded')!=='true')log('error','menu','Menu did not open');
@@ -85,4 +85,4 @@ fs.writeFileSync(path.join(out,'report.json'),JSON.stringify({shard,selected,res
 const lines=['# Website Quality Guard — browser shard '+shard,'Pages: '+selected.length+' | Viewport tests: '+results.length+' | Lighthouse reports: '+lighthouse.length+' | Errors: '+errors+' | Warnings: '+warnings,'','## Findings',...findings.map(f=>'- **'+f.level+'** '+f.page+' / '+f.device+' / '+f.kind+': '+f.detail)];
 fs.writeFileSync(path.join(out,'report.md'),lines.join('\n')+'\n');
 if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,lines.slice(0,80).join('\n')+'\n');
-console.log(lines[1]);process.exitCode=errors?1:0;
+console.log(lines.join('\n'));process.exitCode=errors?1:0;

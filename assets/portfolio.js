@@ -18,6 +18,28 @@
 
   const languageBar=document.querySelector('.site-languages');
   if(languageBar&&languageBar.parentElement!==head)head.append(languageBar);
+  // Make overflowing code, formulas and tables keyboard accessible.
+  const regionLabels={en:['Scrollable code','Scrollable table','Scrollable formula','Scrollable content'],ar:['كود قابل للتمرير','جدول قابل للتمرير','معادلة قابلة للتمرير','محتوى قابل للتمرير'],fa:['کد قابل پیمایش','جدول قابل پیمایش','فرمول قابل پیمایش','محتوای قابل پیمایش'],ru:['Прокручиваемый код','Прокручиваемая таблица','Прокручиваемая формула','Прокручиваемое содержимое']};
+  const names=regionLabels[siteLanguage]||regionLabels.en;
+  const scrollCandidates='pre,.tablewrap,.formula,.tutorial-formula,.reader-sidebar,.original-doc,.table-responsive,.tutorial-table,.tutorial-code,.sample';
+  const managed=new WeakSet(),watched=new WeakSet();
+  function prepareScroll(el){
+    const s=getComputedStyle(el);
+    const scrollable=(/auto|scroll/.test(s.overflowX)&&el.scrollWidth>el.clientWidth+1)||(/auto|scroll/.test(s.overflowY)&&el.scrollHeight>el.clientHeight+1);
+    if(scrollable&&!el.hasAttribute('tabindex')){
+      el.tabIndex=0;el.dataset.keyboardScroll='true';
+      if(!el.hasAttribute('aria-label')&&!el.hasAttribute('aria-labelledby')&&!el.matches('nav')){
+        el.setAttribute('aria-label',names[el.matches('pre,.sample')?0:el.matches('.tablewrap,.table-responsive,.tutorial-table')?1:el.matches('.formula,.tutorial-formula')?2:3]);el.dataset.scrollLabel='true';
+      }
+      managed.add(el);
+    }else if(!scrollable&&managed.has(el)&&el!==document.activeElement){
+      el.removeAttribute('tabindex');if(el.dataset.scrollLabel){el.removeAttribute('aria-label');delete el.dataset.scrollLabel}delete el.dataset.keyboardScroll;managed.delete(el);
+    }
+  }
+  const scrollObserver=new ResizeObserver(entries=>entries.forEach(e=>prepareScroll(e.target)));
+  function refreshScroll(){document.querySelectorAll(scrollCandidates).forEach(el=>{prepareScroll(el);if(!watched.has(el)){scrollObserver.observe(el);watched.add(el)}})}
+  refreshScroll();document.fonts?.ready.then(refreshScroll);window.addEventListener('load',refreshScroll,{once:true});document.addEventListener('toggle',refreshScroll,true);
+  root.addEventListener('focusout',e=>{if(managed.has(e.target))requestAnimationFrame(()=>prepareScroll(e.target))});
   if(!nav)return;
   const get=k=>{try{return localStorage.getItem(k)}catch{return null}};
   const save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
@@ -85,7 +107,7 @@
   toggle.className='motion';
   hero.prepend(canvas);hero.append(toggle);
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-  let stopped=reduced.matches||get('motion')==='off', visible=false;
+  let stopped=reduced.matches||get('motion')==='off'||(matchMedia('(max-width:740px)').matches&&get('motion')!=='on'), visible=false;
   let width,height,raf=0,clock=0,last=0;
   const tau=Math.PI*2;
   function paint(){
@@ -94,7 +116,7 @@
     const scale=narrow?width*1.25:width*.62;
     const left=width-scale,mid=height*(narrow?.38:.5);
     const amp=Math.min(height*.32,scale*.32);
-    const rows=narrow?15:27;
+    const rows=narrow?12:27;
     function y(x,z){
       const u=(x-.55-.092*Math.sin(t*.43+z*2.7))/.162;
       return mid+amp*(1.12*z-.17-1.08*Math.exp(-u*u*.5)+.09*Math.sin(x*11+t*.52+z*4));
@@ -102,8 +124,9 @@
     for(let i=0;i<rows;i++){
       const z=i/(rows-1),gold=i===Math.floor(rows*.42);
       ctx.beginPath();
-      for(let j=0;j<=110;j++){
-        const x=j/110;ctx.lineTo(left+x*scale,y(x,z));
+      const samples=narrow?64:110;
+      for(let j=0;j<=samples;j++){
+        const x=j/samples;ctx.lineTo(left+x*scale,y(x,z));
       }
       ctx.strokeStyle=gold?'#ffd27a':('rgba(75,255,194,'+(.14+.36*Math.sin(z*3.14))+')');
       ctx.lineWidth=gold?2:1;ctx.stroke();
@@ -133,7 +156,7 @@
   }
   new ResizeObserver(()=>{
     width=hero.clientWidth;height=hero.clientHeight;
-    const ratio=Math.min(devicePixelRatio,1.5);
+    const ratio=Math.min(devicePixelRatio,width<740?1:1.5);
     canvas.width=width*ratio;canvas.height=height*ratio;ctx.scale(ratio,ratio);paint();
   }).observe(hero);
   new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;sync()}).observe(hero);

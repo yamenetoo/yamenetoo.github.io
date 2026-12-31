@@ -119,6 +119,9 @@ jobs:
           complete = bool(s) and len(b)==int(os.environ.get('SHARDS') or 0) and page_count==expected and checks==3*expected and lh==2*s.get('content_pages',0)
           lines = ['# Website Quality Guard', '', f"Static job: {os.environ['STATIC_STATUS']} | Browser job: {os.environ['BROWSER_STATUS']}", f"HTML files: {expected} | Browser pages: {page_count} | Viewport tests: {checks} | Lighthouse scores: {lh}", f"Errors: {errors} | Warnings: {warnings} | Complete: {complete}", '', 'See individual artifacts for full findings and Lighthouse JSON.', '', '## Package versions']
           lines += [f"- {v['registry']} {v['name']}: {v['version'] or 'unverified'}" for v in s.get('versions',[])]
+          from collections import Counter
+          lines += ['', '## Findings by type'] + [f'- {kind}: {count}' for kind,count in Counter(f.get('kind','unknown') for f in findings).most_common()]
+          print('\n'.join(lines))
           Path('quality-summary.md').write_text('\n'.join(lines)+'\n')
           with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f: f.write('\n'.join(lines)+'\n')
           if not complete or errors or os.environ['STATIC_STATUS']!='success' or os.environ['BROWSER_STATUS']!='success': raise SystemExit(1)
