@@ -55,3 +55,6 @@ sync();
 })();
 /* Project-specific Arabic foundation lessons; original static lessons remain available. */
 (()=>{if(document.documentElement.lang!=="ar"||!document.querySelector("main[data-academy-course][data-academy-page]"))return;const s=document.createElement("script");s.src="/assets/project-foundations-ar.js";s.defer=true;document.head.append(s)})();
+
+/* V3.4: links from every original specialized route to its localized extension. */
+(()=>{const main=document.querySelector("main[data-academy-course][data-academy-page]");if(!main)return;const route=main.dataset.academyPage,parts=route.split("/").filter(Boolean);if(parts.length<3||parts[0]!=="projects"||(parts.length===3&&["method","example"].includes(parts[2])))return;const lang=document.documentElement.lang;const labels={ar:"الشرح التخصصي الموسع V3.4",en:"V3.4 expanded specialized lesson",fa:"درس تخصصی تکمیلی V3.4",ru:"Расширенный урок V3.4"};if(!labels[lang])return;const a=document.createElement("a");a.className="academy-button secondary";a.href=(lang==="en"?"":"/"+lang)+"/academy/v3/specialized/#"+parts.slice(1).join("--");a.textContent=labels[lang];const box=main.querySelector(".academy-strip .academy-buttons")||main.querySelector(".academy-buttons");if(box)box.append(a);else main.prepend(a)})();
