@@ -1,0 +1,1997 @@
+[
+  {
+    "slug": "fuzzyregkit/models/additive",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 2,
+        "min": 0,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "z",
+        "value": 3,
+        "min": 0,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "b0",
+        "value": 1,
+        "min": 0,
+        "max": 5,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "term1",
+        "2*x"
+      ],
+      [
+        "term2",
+        "0.5*z**2"
+      ],
+      [
+        "prediction",
+        "b0+term1+term2"
+      ]
+    ],
+    "explanation": {
+      "en": "Separate additive effects: 2x and 0.5z². Their sum with b0 has no x–z interaction.",
+      "ar": "تأثيران جمعيان منفصلان: 2x و0.5z²؛ جمعهما مع b0 لا يتضمن تفاعلًا.",
+      "fa": "اثرهای جمعی جدا: 2x و0.5z²؛ جمع با b0 بدون برهم‌کنش است.",
+      "ru": "Отдельные эффекты 2x и 0.5z²; сумма с b0 без взаимодействия."
+    }
+  },
+  {
+    "slug": "fuzzyregkit/models/beta",
+    "inputs": [
+      {
+        "name": "eta",
+        "value": 0.5,
+        "min": -4,
+        "max": 4,
+        "step": 0.25
+      },
+      {
+        "name": "phi",
+        "value": 8,
+        "min": 1,
+        "max": 30,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "mu",
+        "1/(1+exp(-eta))"
+      ],
+      [
+        "a",
+        "mu*phi"
+      ],
+      [
+        "b",
+        "(1-mu)*phi"
+      ],
+      [
+        "variance",
+        "mu*(1-mu)/(1+phi)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/diamond",
+    "inputs": [
+      {
+        "name": "obs_c",
+        "value": 10,
+        "min": 5,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "pred_c",
+        "value": 11,
+        "min": 5,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "obs_l",
+        "value": 2,
+        "min": 0,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "pred_l",
+        "value": 3,
+        "min": 0,
+        "max": 5,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "obs_a",
+        "obs_c-obs_l"
+      ],
+      [
+        "pred_a",
+        "pred_c-pred_l"
+      ],
+      [
+        "obs_b",
+        "obs_c+4"
+      ],
+      [
+        "pred_b",
+        "pred_c+2"
+      ],
+      [
+        "distance2",
+        "(obs_a-pred_a)**2+(obs_c-pred_c)**2+(obs_b-pred_b)**2"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/gbm",
+    "inputs": [
+      {
+        "name": "current",
+        "value": 10,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      },
+      {
+        "name": "tree",
+        "value": 2,
+        "min": -5,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "eta",
+        "value": 0.1,
+        "min": 0.01,
+        "max": 0.5,
+        "step": 0.01
+      },
+      {
+        "name": "actual",
+        "value": 12,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "update",
+        "eta*tree"
+      ],
+      [
+        "prediction",
+        "current+update"
+      ],
+      [
+        "before",
+        "(actual-current)**2"
+      ],
+      [
+        "after",
+        "(actual-prediction)**2"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/glm",
+    "inputs": [
+      {
+        "name": "eta",
+        "value": 1,
+        "min": -3,
+        "max": 3,
+        "step": 0.1
+      },
+      {
+        "name": "y",
+        "value": 4,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "mu",
+        "exp(eta)"
+      ],
+      [
+        "pearson",
+        "(y-mu)/sqrt(mu)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/gp",
+    "inputs": [
+      {
+        "name": "y",
+        "value": 6,
+        "min": -10,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "variance",
+        "value": 1,
+        "min": 0.1,
+        "max": 5,
+        "step": 0.1
+      },
+      {
+        "name": "noise",
+        "value": 0.5,
+        "min": 0.1,
+        "max": 5,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "gain",
+        "variance/(variance+noise)"
+      ],
+      [
+        "mean",
+        "gain*y"
+      ],
+      [
+        "posterior_variance",
+        "variance-variance**2/(variance+noise)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/kernel",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 1,
+        "min": 0,
+        "max": 4,
+        "step": 0.1
+      },
+      {
+        "name": "h",
+        "value": 1,
+        "min": 0.2,
+        "max": 4,
+        "step": 0.1
+      },
+      {
+        "name": "y1",
+        "value": 4,
+        "min": 0,
+        "max": 12,
+        "step": 0.5
+      },
+      {
+        "name": "y2",
+        "value": 10,
+        "min": 0,
+        "max": 12,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "w1",
+        "exp(-0.5*(x/h)**2)"
+      ],
+      [
+        "w2",
+        "exp(-0.5*((x-4)/h)**2)"
+      ],
+      [
+        "prediction",
+        "(w1*y1+w2*y2)/(w1+w2)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/knn",
+    "inputs": [
+      {
+        "name": "k",
+        "value": 2,
+        "min": 1,
+        "max": 3,
+        "step": 1
+      },
+      {
+        "name": "y1",
+        "value": 5,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "y2",
+        "value": 7,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "y3",
+        "value": 9,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "prediction",
+        "(y1+(y2 if k>=2 else 0)+(y3 if k>=3 else 0))/k"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/kriging",
+    "inputs": [
+      {
+        "name": "w",
+        "value": 0.25,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "y1",
+        "value": 4,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "y2",
+        "value": 8,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "w2",
+        "1-w"
+      ],
+      [
+        "prediction",
+        "w*y1+w2*y2"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/lasso",
+    "inputs": [
+      {
+        "name": "z",
+        "value": 3,
+        "min": -6,
+        "max": 6,
+        "step": 0.25
+      },
+      {
+        "name": "lam",
+        "value": 1,
+        "min": 0,
+        "max": 6,
+        "step": 0.25
+      },
+      {
+        "name": "w",
+        "value": 1,
+        "min": 0.25,
+        "max": 3,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "threshold",
+        "lam*w"
+      ],
+      [
+        "beta",
+        "max(0,z-threshold)-max(0,-z-threshold)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/lms",
+    "inputs": [
+      {
+        "name": "outlier",
+        "value": 100,
+        "min": 2,
+        "max": 100,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "median_sq",
+        "(1+4)/2"
+      ],
+      [
+        "mean_sq",
+        "(0+1+4+outlier**2)/4"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/local",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 4,
+        "min": 0,
+        "max": 6,
+        "step": 0.25
+      },
+      {
+        "name": "x0",
+        "value": 3,
+        "min": 0,
+        "max": 6,
+        "step": 0.25
+      },
+      {
+        "name": "a",
+        "value": 5,
+        "min": 0,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "b",
+        "value": 2,
+        "min": -3,
+        "max": 3,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "offset",
+        "x-x0"
+      ],
+      [
+        "prediction",
+        "a+b*offset"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/logistic",
+    "inputs": [
+      {
+        "name": "eta",
+        "value": 0.5,
+        "min": -5,
+        "max": 5,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "mu",
+        "1/(1+exp(-eta))"
+      ],
+      [
+        "slope",
+        "mu*(1-mu)"
+      ],
+      [
+        "odds",
+        "exp(eta)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/neural",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 2,
+        "min": -4,
+        "max": 4,
+        "step": 0.25
+      },
+      {
+        "name": "w",
+        "value": 2,
+        "min": -3,
+        "max": 3,
+        "step": 0.25
+      },
+      {
+        "name": "b",
+        "value": -1,
+        "min": -3,
+        "max": 3,
+        "step": 0.25
+      },
+      {
+        "name": "v",
+        "value": 4,
+        "min": -4,
+        "max": 4,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "preactivation",
+        "w*x+b"
+      ],
+      [
+        "hidden",
+        "max(0,preactivation)"
+      ],
+      [
+        "prediction",
+        "v*hidden"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/nonlinear",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 2,
+        "min": 0,
+        "max": 5,
+        "step": 0.25
+      },
+      {
+        "name": "a",
+        "value": 2,
+        "min": 0.5,
+        "max": 5,
+        "step": 0.25
+      },
+      {
+        "name": "b",
+        "value": 0.5,
+        "min": -1,
+        "max": 1,
+        "step": 0.1
+      },
+      {
+        "name": "y",
+        "value": 6,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "prediction",
+        "a*exp(b*x)"
+      ],
+      [
+        "residual",
+        "y-prediction"
+      ],
+      [
+        "squared",
+        "residual**2"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/panel",
+    "inputs": [
+      {
+        "name": "x1",
+        "value": 1,
+        "min": 0,
+        "max": 4,
+        "step": 0.5
+      },
+      {
+        "name": "dx",
+        "value": 2,
+        "min": 0.5,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "y1",
+        "value": 4,
+        "min": 0,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "dy",
+        "value": 4,
+        "min": -5,
+        "max": 10,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "xmean",
+        "x1+dx/2"
+      ],
+      [
+        "ymean",
+        "y1+dy/2"
+      ],
+      [
+        "within_slope",
+        "dy/dx"
+      ],
+      [
+        "demeaned_y1",
+        "y1-ymean"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/pcr",
+    "inputs": [
+      {
+        "name": "rho",
+        "value": 0.8,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      }
+    ],
+    "steps": [
+      [
+        "eig1",
+        "1+rho"
+      ],
+      [
+        "eig2",
+        "1-rho"
+      ],
+      [
+        "variance_share",
+        "eig1/2"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/pls",
+    "inputs": [
+      {
+        "name": "cov1",
+        "value": 2,
+        "min": 0,
+        "max": 5,
+        "step": 0.25
+      },
+      {
+        "name": "cov2",
+        "value": 1,
+        "min": 0.25,
+        "max": 5,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "norm",
+        "sqrt(cov1**2+cov2**2)"
+      ],
+      [
+        "w1",
+        "cov1/norm"
+      ],
+      [
+        "w2",
+        "cov2/norm"
+      ],
+      [
+        "cov_projection",
+        "w1*cov1+w2*cov2"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/polynomial",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 2,
+        "min": -4,
+        "max": 4,
+        "step": 0.25
+      },
+      {
+        "name": "b0",
+        "value": 1,
+        "min": -3,
+        "max": 3,
+        "step": 0.5
+      },
+      {
+        "name": "b1",
+        "value": 2,
+        "min": -3,
+        "max": 3,
+        "step": 0.5
+      },
+      {
+        "name": "b2",
+        "value": 1,
+        "min": -2,
+        "max": 2,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "linear",
+        "b0+b1*x"
+      ],
+      [
+        "quadratic",
+        "b2*x**2"
+      ],
+      [
+        "prediction",
+        "linear+quadratic"
+      ],
+      [
+        "derivative",
+        "b1+2*b2*x"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/quantile",
+    "inputs": [
+      {
+        "name": "tau",
+        "value": 0.8,
+        "min": 0.05,
+        "max": 0.95,
+        "step": 0.05
+      },
+      {
+        "name": "y",
+        "value": 12,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      },
+      {
+        "name": "q",
+        "value": 10,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "u",
+        "y-q"
+      ],
+      [
+        "loss",
+        "tau*u if u>=0 else (tau-1)*u"
+      ],
+      [
+        "absolute",
+        "abs(u)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/ridge",
+    "inputs": [
+      {
+        "name": "lam",
+        "value": 4,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      },
+      {
+        "name": "xtx",
+        "value": 4,
+        "min": 1,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "xty",
+        "value": 8,
+        "min": -20,
+        "max": 20,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "ols",
+        "xty/xtx"
+      ],
+      [
+        "ridge",
+        "xty/(xtx+lam)"
+      ],
+      [
+        "shrinkage",
+        "xtx/(xtx+lam)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/robust_m",
+    "inputs": [
+      {
+        "name": "u",
+        "value": 4,
+        "min": -8,
+        "max": 8,
+        "step": 0.25
+      },
+      {
+        "name": "delta",
+        "value": 1,
+        "min": 0.25,
+        "max": 4,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "quadratic",
+        "0.5*u**2"
+      ],
+      [
+        "huber",
+        "quadratic if abs(u)<=delta else delta*(abs(u)-delta/2)"
+      ],
+      [
+        "score",
+        "max(-delta,min(u,delta))"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/spline",
+    "inputs": [
+      {
+        "name": "w",
+        "value": 0.25,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "t1",
+        "value": 4,
+        "min": -5,
+        "max": 15,
+        "step": 0.5
+      },
+      {
+        "name": "t2",
+        "value": 8,
+        "min": -5,
+        "max": 15,
+        "step": 0.5
+      },
+      {
+        "name": "lam",
+        "value": 0.5,
+        "min": 0,
+        "max": 3,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "fit",
+        "w*t1+(1-w)*t2"
+      ],
+      [
+        "penalty",
+        "lam*(t1**2+t2**2)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/svr",
+    "inputs": [
+      {
+        "name": "u",
+        "value": 1.2,
+        "min": -5,
+        "max": 5,
+        "step": 0.1
+      },
+      {
+        "name": "epsilon",
+        "value": 0.5,
+        "min": 0,
+        "max": 2,
+        "step": 0.1
+      },
+      {
+        "name": "cost",
+        "value": 2,
+        "min": 0.1,
+        "max": 5,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "loss",
+        "max(0,abs(u)-epsilon)"
+      ],
+      [
+        "weighted",
+        "cost*loss"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/tanaka",
+    "inputs": [
+      {
+        "name": "h",
+        "value": 0.5,
+        "min": 0,
+        "max": 0.95,
+        "step": 0.05
+      },
+      {
+        "name": "c",
+        "value": 10,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "y",
+        "value": 13,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "needed_spread",
+        "abs(y-c)/(1-h)"
+      ],
+      [
+        "lo",
+        "c-needed_spread*(1-h)"
+      ],
+      [
+        "hi",
+        "c+needed_spread*(1-h)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/theilsen",
+    "inputs": [
+      {
+        "name": "y1",
+        "value": 0,
+        "min": -5,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "y2",
+        "value": 2,
+        "min": -5,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "y3",
+        "value": 8,
+        "min": -5,
+        "max": 20,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "s12",
+        "y2-y1"
+      ],
+      [
+        "s13",
+        "(y3-y1)/2"
+      ],
+      [
+        "s23",
+        "y3-y2"
+      ],
+      [
+        "slope",
+        "s12+s13+s23-min(s12,s13,s23)-max(s12,s13,s23)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/timeseries",
+    "inputs": [
+      {
+        "name": "last",
+        "value": 10,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      },
+      {
+        "name": "a",
+        "value": 1,
+        "min": -3,
+        "max": 3,
+        "step": 0.25
+      },
+      {
+        "name": "phi",
+        "value": 0.8,
+        "min": 0,
+        "max": 0.95,
+        "step": 0.05
+      }
+    ],
+    "steps": [
+      [
+        "one",
+        "a+phi*last"
+      ],
+      [
+        "two",
+        "a+phi*one"
+      ],
+      [
+        "long_run",
+        "a/(1-phi)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/tls",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 2,
+        "min": -5,
+        "max": 5,
+        "step": 0.25
+      },
+      {
+        "name": "y",
+        "value": 3,
+        "min": -5,
+        "max": 5,
+        "step": 0.25
+      },
+      {
+        "name": "slope",
+        "value": 1,
+        "min": -3,
+        "max": 3,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "vertical2",
+        "(y-slope*x)**2"
+      ],
+      [
+        "orthogonal2",
+        "vertical2/(1+slope**2)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/tsk",
+    "inputs": [
+      {
+        "name": "w1",
+        "value": 0.25,
+        "min": 0.05,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "w2",
+        "value": 0.75,
+        "min": 0.05,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "f1",
+        "value": 4,
+        "min": 0,
+        "max": 15,
+        "step": 0.5
+      },
+      {
+        "name": "f2",
+        "value": 8,
+        "min": 0,
+        "max": 15,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "normalized1",
+        "w1/(w1+w2)"
+      ],
+      [
+        "prediction",
+        "(w1*f1+w2*f2)/(w1+w2)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/models/wls",
+    "inputs": [
+      {
+        "name": "w",
+        "value": 3,
+        "min": 0.1,
+        "max": 10,
+        "step": 0.1
+      },
+      {
+        "name": "y1",
+        "value": 4,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      },
+      {
+        "name": "y2",
+        "value": 10,
+        "min": 0,
+        "max": 20,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "weighted",
+        "(w*y1+y2)/(w+1)"
+      ],
+      [
+        "unweighted",
+        "(y1+y2)/2"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/gnc-pfsqr",
+    "inputs": [
+      {
+        "name": "tau",
+        "value": 0.8,
+        "min": 0.05,
+        "max": 0.95,
+        "step": 0.05
+      },
+      {
+        "name": "u",
+        "value": 2,
+        "min": -5,
+        "max": 5,
+        "step": 0.25
+      },
+      {
+        "name": "lam",
+        "value": 0.3,
+        "min": 0,
+        "max": 2,
+        "step": 0.1
+      },
+      {
+        "name": "beta",
+        "value": 1,
+        "min": -4,
+        "max": 4,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "check",
+        "tau*u if u>=0 else (tau-1)*u"
+      ],
+      [
+        "penalty",
+        "lam*abs(beta)"
+      ],
+      [
+        "objective",
+        "check+penalty"
+      ]
+    ],
+    "explanation": {
+      "en": "A one-coordinate quantile loss with a teaching L1 penalty; this is not the full nonconvex GNC-PFSQR objective.",
+      "ar": "خسارة كمية بمعامل واحد وعقوبة L1 تعليمية؛ ليست هدف GNC-PFSQR غير المحدب الكامل.",
+      "fa": "زیان چندکی تک‌مختصه با جریمه آموزشی L1؛ نه هدف کامل نامحدب.",
+      "ru": "Одномерная квантильная потеря с учебным L1-штрафом; не полная невыпуклая задача."
+    }
+  },
+  {
+    "slug": "fuzzyregkit/models",
+    "inputs": [
+      {
+        "name": "rmse_a",
+        "value": 1,
+        "min": 0.1,
+        "max": 3,
+        "step": 0.1
+      },
+      {
+        "name": "rmse_b",
+        "value": 0.7,
+        "min": 0.1,
+        "max": 3,
+        "step": 0.1
+      },
+      {
+        "name": "width_a",
+        "value": 3,
+        "min": 0.1,
+        "max": 6,
+        "step": 0.1
+      },
+      {
+        "name": "width_b",
+        "value": 5,
+        "min": 0.1,
+        "max": 6,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "rmse_change",
+        "rmse_b-rmse_a"
+      ],
+      [
+        "width_change",
+        "width_b-width_a"
+      ]
+    ],
+    "explanation": {
+      "en": "Compare hypothetical centre error and width separately; a lower RMSE need not mean better overall fuzzy prediction.",
+      "ar": "قارن خطأ المركز والعرض منفصلين؛ انخفاض RMSE لا يعني بالضرورة تنبؤًا ضبابيًا أفضل.",
+      "fa": "خطای مرکز و پهنا جدا؛ RMSE کمتر لزوماً پیش‌بینی بهتر نیست.",
+      "ru": "Сравните ошибку центра и ширину отдельно; меньшая RMSE не гарантирует лучший прогноз."
+    }
+  },
+  {
+    "slug": "bootqcc/phase-one",
+    "inputs": [
+      {
+        "name": "alpha",
+        "value": 0.01,
+        "min": 0.005,
+        "max": 0.1,
+        "step": 0.005
+      },
+      {
+        "name": "draws",
+        "value": 10000,
+        "min": 1000,
+        "max": 20000,
+        "step": 1000
+      }
+    ],
+    "steps": [
+      [
+        "lower",
+        "alpha/2"
+      ],
+      [
+        "upper",
+        "1-alpha/2"
+      ],
+      [
+        "expected_tail",
+        "draws*lower"
+      ],
+      [
+        "tail_sd",
+        "sqrt(draws*lower*(1-lower))"
+      ]
+    ]
+  },
+  {
+    "slug": "bootqcc/phase-two",
+    "inputs": [
+      {
+        "name": "p",
+        "value": 0.05,
+        "min": 0.01,
+        "max": 0.25,
+        "step": 0.01
+      },
+      {
+        "name": "g",
+        "value": 20,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "no_signal",
+        "(1-p)**g"
+      ],
+      [
+        "signal",
+        "1-no_signal"
+      ],
+      [
+        "arl",
+        "1/p"
+      ]
+    ]
+  },
+  {
+    "slug": "else/dle1",
+    "inputs": [
+      {
+        "name": "h",
+        "value": 3,
+        "min": -5,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "v1",
+        "value": 2,
+        "min": -4,
+        "max": 4,
+        "step": 0.5
+      },
+      {
+        "name": "v2",
+        "value": 4,
+        "min": -4,
+        "max": 4,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "before",
+        "v1*h+v2*h"
+      ],
+      [
+        "merged",
+        "v1+v2"
+      ],
+      [
+        "after",
+        "merged*h"
+      ],
+      [
+        "difference",
+        "after-before"
+      ]
+    ]
+  },
+  {
+    "slug": "else/weighted-normal",
+    "inputs": [
+      {
+        "name": "w",
+        "value": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "sigma1",
+        "value": 1,
+        "min": 0.25,
+        "max": 3,
+        "step": 0.25
+      },
+      {
+        "name": "sigma2",
+        "value": 1,
+        "min": 0.25,
+        "max": 3,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "variance",
+        "w**2*sigma1**2+(1-w)**2*sigma2**2"
+      ],
+      [
+        "sd",
+        "sqrt(variance)"
+      ]
+    ]
+  },
+  {
+    "slug": "fast-face-tracking/swift-mo",
+    "inputs": [
+      {
+        "name": "score1",
+        "value": 2,
+        "min": 0,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "score2",
+        "value": 5.2,
+        "min": 0,
+        "max": 10,
+        "step": 0.2
+      },
+      {
+        "name": "score3",
+        "value": 3,
+        "min": 0,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "threshold",
+        "value": 4,
+        "min": 1,
+        "max": 10,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "maximum",
+        "max(score1,score2,score3)"
+      ],
+      [
+        "signal",
+        "1 if maximum>threshold else 0"
+      ],
+      [
+        "margin",
+        "maximum-threshold"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/data",
+    "inputs": [
+      {
+        "name": "alpha",
+        "value": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "m",
+        "value": 10,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "l",
+        "value": 2,
+        "min": 0,
+        "max": 8,
+        "step": 0.5
+      },
+      {
+        "name": "r",
+        "value": 4,
+        "min": 0,
+        "max": 8,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "a",
+        "m-l"
+      ],
+      [
+        "b",
+        "m+r"
+      ],
+      [
+        "cut_left",
+        "a+alpha*(m-a)"
+      ],
+      [
+        "cut_right",
+        "b-alpha*(b-m)"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/metrics",
+    "inputs": [
+      {
+        "name": "shift",
+        "value": 1,
+        "min": -4,
+        "max": 4,
+        "step": 0.5
+      },
+      {
+        "name": "pred_l",
+        "value": 1,
+        "min": 0.5,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "pred_r",
+        "value": 3,
+        "min": 0.5,
+        "max": 5,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "pl",
+        "10+shift-pred_l"
+      ],
+      [
+        "pu",
+        "10+shift+pred_r"
+      ],
+      [
+        "intersection",
+        "max(0,min(14,pu)-max(8,pl))"
+      ],
+      [
+        "union",
+        "6+pu-pl-intersection"
+      ],
+      [
+        "iou",
+        "intersection/union"
+      ],
+      [
+        "contains",
+        "1 if pl<=8 and pu>=14 else 0"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/comparison",
+    "inputs": [
+      {
+        "name": "n",
+        "value": 60,
+        "min": 20,
+        "max": 200,
+        "step": 10
+      },
+      {
+        "name": "k",
+        "value": 5,
+        "min": 2,
+        "max": 10,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "base",
+        "floor(n/k)"
+      ],
+      [
+        "larger",
+        "n-k*base"
+      ],
+      [
+        "small_test",
+        "base"
+      ],
+      [
+        "large_test",
+        "base+1 if larger>0 else base"
+      ],
+      [
+        "min_train",
+        "n-large_test"
+      ]
+    ]
+  },
+  {
+    "slug": "fuzzyregkit/r",
+    "inputs": [
+      {
+        "name": "n",
+        "value": 200,
+        "min": 50,
+        "max": 500,
+        "step": 10
+      },
+      {
+        "name": "test_pct",
+        "value": 20,
+        "min": 10,
+        "max": 40,
+        "step": 5
+      }
+    ],
+    "steps": [
+      [
+        "test",
+        "floor(n*test_pct/100)"
+      ],
+      [
+        "train",
+        "n-test"
+      ]
+    ]
+  },
+  {
+    "slug": "rremotesensing/geedownload",
+    "inputs": [
+      {
+        "name": "width",
+        "value": 1000,
+        "min": 100,
+        "max": 3000,
+        "step": 100
+      },
+      {
+        "name": "height",
+        "value": 1000,
+        "min": 100,
+        "max": 3000,
+        "step": 100
+      },
+      {
+        "name": "pixel",
+        "value": 10,
+        "min": 10,
+        "max": 50,
+        "step": 10
+      }
+    ],
+    "steps": [
+      [
+        "nx",
+        "ceil(width/pixel)"
+      ],
+      [
+        "ny",
+        "ceil(height/pixel)"
+      ],
+      [
+        "cells",
+        "nx*ny"
+      ],
+      [
+        "approx_mb",
+        "cells*4/1000000"
+      ]
+    ]
+  },
+  {
+    "slug": "rremotesensing/jableh-ca-markov",
+    "inputs": [
+      {
+        "name": "cells",
+        "value": 500,
+        "min": 100,
+        "max": 2000,
+        "step": 100
+      },
+      {
+        "name": "p",
+        "value": 0.08,
+        "min": 0,
+        "max": 0.5,
+        "step": 0.01
+      }
+    ],
+    "steps": [
+      [
+        "changed",
+        "cells*p"
+      ],
+      [
+        "remain",
+        "cells*(1-p)"
+      ]
+    ]
+  },
+  {
+    "slug": "rremotesensing/lulc-toolkit",
+    "inputs": [
+      {
+        "name": "count",
+        "value": 500,
+        "min": 0,
+        "max": 2000,
+        "step": 50
+      },
+      {
+        "name": "pixel",
+        "value": 10,
+        "min": 10,
+        "max": 30,
+        "step": 10
+      },
+      {
+        "name": "valid",
+        "value": 2000,
+        "min": 2000,
+        "max": 5000,
+        "step": 100
+      }
+    ],
+    "steps": [
+      [
+        "km2",
+        "count*pixel**2/1000000"
+      ],
+      [
+        "share",
+        "100*count/valid"
+      ]
+    ]
+  },
+  {
+    "slug": "rremotesensing/usgs-splib07",
+    "inputs": [
+      {
+        "name": "u1",
+        "value": 1,
+        "min": 0.1,
+        "max": 4,
+        "step": 0.1
+      },
+      {
+        "name": "u2",
+        "value": 2,
+        "min": 0.1,
+        "max": 4,
+        "step": 0.1
+      },
+      {
+        "name": "v1",
+        "value": 2,
+        "min": 0.1,
+        "max": 4,
+        "step": 0.1
+      },
+      {
+        "name": "v2",
+        "value": 4,
+        "min": 0.1,
+        "max": 4,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "dot",
+        "u1*v1+u2*v2"
+      ],
+      [
+        "cosine",
+        "min(1,max(-1,dot/(sqrt(u1**2+u2**2)*sqrt(v1**2+v2**2))))"
+      ],
+      [
+        "angle",
+        "acos(cosine)*180/pi"
+      ]
+    ]
+  },
+  {
+    "slug": "sismic-v1/completeness",
+    "inputs": [
+      {
+        "name": "count1",
+        "value": 1000,
+        "min": 100,
+        "max": 2000,
+        "step": 100
+      },
+      {
+        "name": "ratio",
+        "value": 0.1,
+        "min": 0.01,
+        "max": 0.9,
+        "step": 0.01
+      },
+      {
+        "name": "dm",
+        "value": 1,
+        "min": 0.25,
+        "max": 2,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "count2",
+        "count1*ratio"
+      ],
+      [
+        "b",
+        "-log(ratio)/log(10)/dm"
+      ]
+    ]
+  },
+  {
+    "slug": "sismic-v1/st-jurp",
+    "inputs": [
+      {
+        "name": "record_year",
+        "value": 2015,
+        "min": 1990,
+        "max": 2020,
+        "step": 1
+      },
+      {
+        "name": "end_year",
+        "value": 2025,
+        "min": 2020,
+        "max": 2030,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "censored_wait",
+        "end_year-record_year"
+      ]
+    ]
+  },
+  {
+    "slug": "xgd/eqxgd",
+    "inputs": [
+      {
+        "name": "theta",
+        "value": 2,
+        "min": 0.5,
+        "max": 5,
+        "step": 0.25
+      },
+      {
+        "name": "e1",
+        "value": 1.8,
+        "min": 0,
+        "max": 6,
+        "step": 0.1
+      },
+      {
+        "name": "e2",
+        "value": 2.2,
+        "min": 0,
+        "max": 6,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "mse",
+        "((e1-theta)**2+(e2-theta)**2)/2"
+      ],
+      [
+        "bias",
+        "(e1+e2)/2-theta"
+      ],
+      [
+        "rmse",
+        "sqrt(mse)"
+      ]
+    ]
+  },
+  {
+    "slug": "xgd/gxgd",
+    "inputs": [
+      {
+        "name": "attempts",
+        "value": 100,
+        "min": 30,
+        "max": 200,
+        "step": 10
+      },
+      {
+        "name": "failed",
+        "value": 4,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "sum_sq",
+        "value": 12,
+        "min": 0,
+        "max": 40,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "success",
+        "attempts-failed"
+      ],
+      [
+        "convergence",
+        "success/attempts"
+      ],
+      [
+        "conditional_mse",
+        "sum_sq/success"
+      ]
+    ]
+  },
+  {
+    "slug": "xgd/qxgd",
+    "inputs": [
+      {
+        "name": "empirical",
+        "value": 10,
+        "min": 1,
+        "max": 20,
+        "step": 0.5
+      },
+      {
+        "name": "fitted",
+        "value": 8,
+        "min": 0,
+        "max": 25,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "difference",
+        "fitted-empirical"
+      ],
+      [
+        "relative",
+        "100*difference/empirical"
+      ]
+    ]
+  }
+]
