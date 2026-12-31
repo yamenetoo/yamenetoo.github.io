@@ -1,0 +1,146 @@
+[
+  [
+    "bootqcc/phase-one",
+    "LCL=Q_T(α/2); UCL=Q_T(1−α/2)",
+    "Phase I: reference limits; Fit stable reference subgroups and bootstrap the same statistic; At α=0.01, quantiles 0.005 and 0.995 imply about 50 draws per tail in 10000 replicates; Check reference stability and tail Monte Carlo error.",
+    "المرحلة الأولى: حدود الضبط؛ لائم المجموعات المرجعية المستقرة وأعد معاينة الإحصاء نفسه؛ عند α=0.01 تكون الكميتان 0.005 و0.995، ونحو 50 مشاهدة بكل ذيل من 10000 تكرار؛ افحص استقرار المرجع وخطأ المحاكاة.",
+    "فاز اول: حدود کنترل؛ توزیع مرجع پایدار را برازش و همان آماره را بوت‌استرپ کنید؛ در α=0.01 چندک‌های 0.005 و0.995 و در 10000 تکرار حدود 50 مشاهده در هر دُم است؛ پایداری مرجع و خطای شبیه‌سازی دُم را بررسی کنید.",
+    "Фаза I: контрольные границы; Оцените стабильный эталон и бутстрэп той же статистики; При α=0.01 квантили 0.005 и 0.995, около 50 значений в каждом хвосте из 10000; Проверяйте стабильность и ошибку Монте-Карло."
+  ],
+  [
+    "bootqcc/phase-two",
+    "R=min{t≥1:T_t<LCL or T_t>UCL}",
+    "Phase II: fixed-limit monitoring; Process fresh subgroups in time order without automatically refitting after a signal; Limits [8,12] and statistics 9,10,11,12,13 give run length 5 with strict crossing; Record censoring and investigate the signal rather than declaring a defect.",
+    "المرحلة الثانية: المراقبة بحدود ثابتة؛ عالج المجموعات الجديدة زمنيًا دون إعادة الملاءمة تلقائيًا عند الإشارة؛ الحدود [8,12] والقيم 9،10،11،12،13 تعطي طول تشغيل 5 عند التجاوز الصارم؛ سجل الرقابة وافحص سبب الإشارة بدل إعلان عيب.",
+    "فاز دوم: پایش با حدود ثابت؛ زیرگروه تازه را زمانی بررسی و پس از هشدار خودکار بازبرازش نکنید؛ حدود [8,12] و مقادیر 9،10،11،12،13 طول دنباله 5 می‌دهند؛ سانسور را ثبت و علت هشدار را بررسی کنید.",
+    "Фаза II: фиксированные границы; Анализируйте новые подгруппы по времени без автоматической переоценки после сигнала; При [8,12] и 9,10,11,12,13 длина серии 5; Учитывайте цензурирование и исследуйте сигнал."
+  ],
+  [
+    "else/dle1",
+    "v₁h+v₂h=(v₁+v₂)h",
+    "DLE1: hidden-unit pruning; Screen inactive units and transfer outgoing weights of identical activations before fine-tuning; h=3 and weights 2,4 contribute 18 before and after merging; Approximate correlation is not equality. Compare on independent paired observations.",
+    "DLE1: تقليم الوحدات المخفية؛ افحص الوحدات الخاملة وانقل الأوزان الخارجة للتنشيطات المتطابقة قبل الضبط الدقيق؛ h=3 ووزنان 2 و4 يعطيان 18 قبل الدمج وبعده؛ الارتباط التقريبي ليس تطابقًا. قارن على مشاهدات مستقلة مشتركة.",
+    "DLE1: هرس واحد پنهان؛ واحد غیرفعال را بررسی و وزن خروجی فعال‌سازی یکسان را پیش از تنظیم منتقل کنید؛ h=3 و وزن 2 و4 قبل و بعد ادغام 18 می‌دهند؛ همبستگی تقریبی برابری نیست. روی داده مستقل مشترک بسنجید.",
+    "DLE1: обрезка скрытых единиц; Найдите неактивные единицы и перенесите веса одинаковых активаций до дообучения; h=3 и веса 2,4 дают 18 до и после объединения; Корреляция не равенство. Сравнивайте на независимых парных данных."
+  ],
+  [
+    "else/weighted-normal",
+    "Z=WX+(1−W)Y; Var(Z given W=w)=w²+(1−w)²",
+    "Randomly weighted normals; Condition on uniform W and integrate the conditional normal density for independent standard normals; At w=0.5 variance is 0.5, at 0 or 1 it is 1, and the marginal variance is 2/3; A variance mixture is generally not normal. Check density and tail errors.",
+    "طبيعيات بأوزان عشوائية؛ اشترط على W المنتظم وكامل الكثافة الشرطية لطبيعيتين معياريتين مستقلتين؛ عند w=0.5 التباين 0.5 وعند 0 أو1 يساوي 1، والهامشي 2/3؛ مزيج التباينات ليس طبيعيًا عمومًا. افحص الكثافة والذيل.",
+    "نرمال‌های با وزن تصادفی؛ به شرط W یکنواخت چگالی دو نرمال استاندارد مستقل را انتگرال بگیرید؛ در w=0.5 واریانس 0.5 و در 0 یا1 برابر 1 و حاشیه‌ای 2/3 است؛ آمیخته واریانس عموماً نرمال نیست. خطای دُم را بررسی کنید.",
+    "Случайно взвешенные нормальные; Условьтесь на равномерном W и интегрируйте плотность двух независимых стандартных нормальных; При w=0.5 дисперсия 0.5, на концах 1, маргинальная 2/3; Смесь дисперсий обычно не нормальна. Проверяйте плотность и хвосты."
+  ],
+  [
+    "fast-face-tracking/swift-mo",
+    "T_frame=max_W score(W)",
+    "SWIFT-MO: calibrated motion detection; Compute background distances and window scores, calibrate maxima on object-free frames and accumulate evidence along tracks; Hypothetical maximum 5.2 exceeds threshold 4, while 3.8 does not; Camera or background changes may invalidate calibration; motion is not identity.",
+    "SWIFT-MO: كشف الحركة بالمعايرة؛ احسب مسافات الخلفية وإحصاءات النوافذ وعاير القيم القصوى على إطارات خالية ثم اجمع الأدلة عبر المسار؛ القيمة الافتراضية 5.2 تتجاوز 4 و3.8 لا تتجاوزها؛ تغيير الكاميرا أو الخلفية قد يبطل المعايرة. الحركة ليست هوية.",
+    "SWIFT-MO: آشکارسازی حرکت کالیبره؛ فاصله زمینه و امتیاز پنجره را حساب و بیشینه را روی فریم بدون جسم کالیبره و شواهد مسیر را جمع کنید؛ مقدار فرضی 5.2 از 4 می‌گذرد و 3.8 نمی‌گذرد؛ تغییر دوربین یا زمینه کالیبراسیون را تغییر می‌دهد. حرکت هویت نیست.",
+    "SWIFT-MO: калиброванное обнаружение движения; Вычислите расстояние от фона, оконные оценки, калибруйте максимум без объектов и накапливайте по треку; Учебное 5.2 превышает 4, а 3.8 нет; Смена камеры и фона влияет на калибровку. Движение не идентичность."
+  ],
+  [
+    "fuzzyregkit/data",
+    "[Lα,Uα]=[a+α(m−a),b−α(b−m)]",
+    "Representing fuzzy observations; Store (a,m,b), a≤m≤b, derive centre and spreads; For (8,10,14), cuts at 0.5 and 1 are [9,12] and [10,10]; Crisp and fuzzy predictor layouts differ. Curved membership shapes lose information in triangular summaries.",
+    "تمثيل المشاهدات الضبابية؛ خزّن (a,m,b) بحيث a≤m≤b واشتق المركز والانتشارين؛ للعدد (8,10,14) المقطعان عند 0.5 و1 هما [9,12] و[10,10]؛ تختلف بنية المدخلات العددية والضبابية. الاختزال المثلثي يفقد معلومات الشكل المنحني.",
+    "نمایش مشاهدات فازی؛ (a,m,b) با a≤m≤b را ذخیره و مرکز و گستردگی را استخراج کنید؛ برای (8,10,14) برش‌های 0.5 و1 برابر [9,12] و[10,10] هستند؛ ساختار پیش‌بین عددی و فازی متفاوت است و خلاصه مثلثی اطلاعات شکل منحنی را کم می‌کند.",
+    "Представление нечётких наблюдений; Храните (a,m,b), a≤m≤b, вычислите центр и разбросы; Для (8,10,14) срезы 0.5 и 1 равны [9,12] и [10,10]; Форматы чётких и нечётких входов различаются. Треугольное представление теряет кривизну."
+  ],
+  [
+    "fuzzyregkit/metrics",
+    "d_D²=Σ(y_j−ŷ_j)²; IoU=length(A∩B)/length(A∪B)",
+    "Evaluating fuzzy predictions; Measure Diamond distance, full containment, overlap and width separately; Observed [8,14] and predicted [9,13] with centre 10 give squared distance 2, failed containment and IoU 4/6≈0.667; Coppi, Bertoluzza and support metrics differ. Fuzzy R² may be negative.",
+    "تقييم التنبؤ الضبابي؛ قس مسافة Diamond والاحتواء والتداخل والعرض منفصلة؛ الحامل الحقيقي [8,14] والمتنبأ [9,13] بمركز 10 يعطيان مربع مسافة 2 واحتواء فاشلًا وتداخلًا 4/6≈0.667؛ تختلف مسافات Coppi وBertoluzza والدعم. قد يكون R² سالبًا.",
+    "ارزیابی پیش‌بینی فازی؛ فاصله Diamond، دربرگیری، همپوشانی و عرض را جدا بسنجید؛ [8,14] و[9,13] با مرکز 10 مربع فاصله 2، عدم دربرگیری و همپوشانی 4/6≈0.667 دارند؛ معیارهای Coppi وBertoluzza و تکیه‌گاه متفاوت‌اند. R² می‌تواند منفی باشد.",
+    "Оценка нечётких прогнозов; Измеряйте Diamond, включение, перекрытие и ширину отдельно; Для [8,14] и [9,13] с центром 10 квадрат расстояния 2, включения нет, IoU 4/6≈0.667; Метрики Coppi, Bertoluzza и носителя различаются. R² бывает отрицательным."
+  ],
+  [
+    "fuzzyregkit/comparison",
+    "CV=5; n=60; train=48; test=12",
+    "Comparing three fitted models; Reproduce the archived sinusoidal simulation using identical folds for DiamondLS, SplineFuzzy and GPFuzzy; Recorded RMSE values 1.4542, 0.2971 and 0.2844 respectively, but GP fully contains only 7/60 observed supports; Archived synthetic results, not new experiments. In-sample figure and held-out table differ.",
+    "مقارنة ثلاثة نماذج؛ كرر المحاكاة الجيبية المؤرشفة بالطيات نفسها للنماذج DiamondLS وSplineFuzzy وGPFuzzy؛ قيم RMSE المسجلة 1.4542 و0.2971 و0.2844 بالترتيب، لكن احتواء GP الكامل 7/60 فقط؛ نتائج اصطناعية مؤرشفة لا جديدة. الرسم داخل العينة والجدول خارجها مختلفان.",
+    "مقایسه سه مدل؛ شبیه‌سازی سینوسی آرشیوی را با بخش‌های یکسان برای DiamondLS وSplineFuzzy وGPFuzzy تکرار کنید؛ RMSE به ترتیب 1.4542 و0.2971 و0.2844 است اما GP فقط 7/60 تکیه‌گاه را کامل دربرمی‌گیرد؛ نتایج مصنوعی آرشیوی‌اند. شکل درون نمونه و جدول آزمون متفاوت‌اند.",
+    "Сравнение трёх моделей; Воспроизведите архивную синусоидальную симуляцию с одинаковыми фолдами для DiamondLS, SplineFuzzy и GPFuzzy; RMSE соответственно 1.4542, 0.2971, 0.2844, но GP включает лишь 7/60 носителей; Архивная синтетика, не новый запуск. Рисунок обучения и таблица теста различаются."
+  ],
+  [
+    "fuzzyregkit/r",
+    "fuzzy_reg(X,y,method) → predict(fit,X)",
+    "R companion package; The documented nine methods are diamond, ridge, lasso, robust_m, quantile, additive, pls, poisson and beta; The archived snippet generates 200 observations with 2 predictors and fits diamond on the training data; Training score is not held-out evidence. Install from source and keep Python and R APIs distinct.",
+    "حزمة R المرافقة؛ الطرق الموثقة التسع هي diamond وridge وlasso وrobust_m وquantile وadditive وpls وpoisson وbeta؛ المقتطف يولد 200 مشاهدة بمتنبئين ويلائم diamond على التدريب؛ درجة التدريب ليست اختبارًا مستقلًا. ثبت من المصدر وافصل واجهتي R وPython.",
+    "بسته همراه R؛ نه روش مستند diamond، ridge، lasso، robust_m، quantile، additive، pls، poisson و beta هستند؛ قطعه آرشیوی 200 مشاهده با 2 پیش‌بین می‌سازد و diamond را روی آموزش برازش می‌دهد؛ نمره آموزش آزمون مستقل نیست. از منبع نصب و رابط R و Python را جدا کنید.",
+    "Пакет-компаньон R; Девять методов: diamond, ridge, lasso, robust_m, quantile, additive, pls, poisson и beta; Архивный код генерирует 200 наблюдений с 2 предикторами и обучает diamond; Оценка обучения не независимый тест. Устанавливайте из исходника и различайте API."
+  ],
+  [
+    "rremotesensing/geedownload",
+    "n_x≈width/pixel size; n_y≈height/pixel size",
+    "Earth Engine imagery export; Choose boundary, collection, dates and aligned grid, then merge tiles after checking projection and masks; A 1 km square at 10 m resolution has about 100×100=10000 cells; Masks, shape and reprojection change valid cell count. Record acquisition metadata.",
+    "تصدير صور Earth Engine؛ حدد الحدود والمجموعة والتواريخ والشبكة المتوافقة، وادمج البلاطات بعد فحص الإسقاط والأقنعة؛ مربع 1 كم بدقة 10 م فيه نحو 100×100=10000 خلية؛ تغير الأقنعة والشكل والإسقاط العدد الصالح. وثق الاقتناء.",
+    "خروجی تصاویر Earth Engine؛ مرز، مجموعه، تاریخ و شبکه هم‌تراز را تعیین و پس از بررسی تصویرسازی و ماسک قطعات را ادغام کنید؛ مربع 1 کیلومتر در تفکیک 10 متر حدود 100×100=10000 سلول دارد؛ ماسک و شکل مرز تعداد معتبر را تغییر می‌دهد. فراداده را ثبت کنید.",
+    "Экспорт Earth Engine; Задайте границу, коллекцию, даты и сетку, объедините тайлы после проверки проекции и масок; Квадрат 1 км при 10 м даёт около 100×100=10000 ячеек; Маски и форма меняют число валидных ячеек. Храните метаданные."
+  ],
+  [
+    "rremotesensing/jableh-ca-markov",
+    "expected transitions=N_i P_ij",
+    "Jableh CA–Markov scenarios; Estimate transitions from the 2015–2026 maps and allocate candidate change by neighbourhood suitability; 8% of 500 agricultural cells gives 40 built-up cells; A 2030 scenario is conditional, not a measured future map. Use historical validation.",
+    "سيناريوهات جبلة CA–Markov؛ قدر الانتقالات من خرائط 2015–2026 ووزع التغير حسب ملاءمة الجوار؛ تحول 8% من 500 خلية زراعية يعطي 40 خلية مبنية؛ سيناريو 2030 مشروط وليس خريطة مقاسة مستقبلًا. اختبر تاريخيًا.",
+    "سناریوی جبله CA–Markov؛ گذار را از نقشه‌های 2015–2026 و تخصیص را از مطلوبیت همسایگی برآورد کنید؛ 8٪ از 500 سلول کشاورزی یعنی 40 سلول ساخته‌شده؛ سناریوی 2030 مشروط است نه نقشه اندازه‌گیری آینده. اعتبارسنجی تاریخی انجام دهید.",
+    "Сценарии Джаблы CA–Markov; Оцените переходы по картам 2015–2026 и распределите по соседству; 8% из 500 сельхозячеек дают 40 застроенных; Сценарий 2030 условен, не измеренная будущая карта. Проверяйте исторически."
+  ],
+  [
+    "rremotesensing/lulc-toolkit",
+    "A_class=Σ area(valid class pixels)",
+    "Annual land-cover statistics; Aggregate Dynamic World classes inside fixed boundaries and years with valid masks and appropriate pixel areas; Water area 2 to 2.5 km² is +0.5 km² or +25%; Coverage and classification changes can create apparent change. Verify both before interpretation.",
+    "إحصاءات الغطاء الأرضي السنوية؛ اجمع أصناف Dynamic World في حدود وسنوات ثابتة مع أقنعة صالحة ومساحات بكسلات مناسبة؛ ارتفاع المياه من 2 إلى 2.5 كم² يعني +0.5 أو +25%؛ تغير التغطية والتصنيف قد يصنع تغيرًا ظاهريًا. افحصهما.",
+    "آمار سالانه پوشش زمین؛ طبقات Dynamic World را در مرز و سال مشخص با ماسک معتبر و مساحت پیکسل مناسب جمع کنید؛ آب از 2 به2.5 کیلومتر مربع یعنی +0.5 یا +25٪؛ تغییر پوشش تصویربرداری یا طبقه‌بندی می‌تواند ظاهری باشد.",
+    "Годовая статистика покрова; Агрегируйте классы Dynamic World в фиксированных границах и годах с масками и площадями пикселей; Вода от 2 до 2.5 км²: +0.5 км², +25%; Покрытие съёмки и классификация могут создавать кажущиеся изменения."
+  ],
+  [
+    "rremotesensing/usgs-splib07",
+    "θ=arccos[(uᵀv)/(‖u‖‖v‖)]",
+    "USGS spectral library; Align wavelengths and units and resample with the sensor response or compare spectral angles; (1,2) and (2,4) have angle zero despite doubled brightness; Compare absolute reflectance when amplitude matters; do not extrapolate beyond measurements.",
+    "مكتبة USGS الطيفية؛ وحّد الأطوال الموجية والوحدات وأعد أخذ العينات باستجابة المستشعر أو قارن الزوايا؛ (1,2) و(2,4) زاويتهما صفر رغم تضاعف السطوع؛ قارن الانعكاس المطلق عند أهمية السطوع ولا تستقرئ خارج القياس.",
+    "کتابخانه طیفی USGS؛ طول موج و واحد را هماهنگ و با پاسخ حسگر بازنمونه‌گیری یا زاویه را مقایسه کنید؛ (1,2) و(2,4) زاویه صفر دارند با روشنایی دوبرابر؛ در صورت اهمیت دامنه، بازتاب مطلق را بسنجید و برون‌یابی نکنید.",
+    "Библиотека USGS; Согласуйте длины волн и единицы, пересэмплируйте по отклику или сравните углы; (1,2) и (2,4) имеют угол ноль при удвоенной яркости; Сравните абсолютное отражение, не экстраполируйте за измерения."
+  ],
+  [
+    "sismic-v1/completeness",
+    "log₁₀ N(M≥m)=a−bm",
+    "Catalogue completeness; Inspect cumulative earthquake counts and sensitivity to lower magnitude cutoff before fitting Gutenberg–Richter; Counts 1000 to 100 across one magnitude unit yield slope −1 and b=1; A straight line alone does not prove completeness. Check detection and scale changes.",
+    "اكتمال فهرس الزلازل؛ افحص العد التراكمي وحساسية حد المقدار الأدنى قبل ملاءمة Gutenberg–Richter؛ انخفاض 1000 إلى100 عبر وحدة مقدار يعطي ميل −1 وb=1؛ الخط المستقيم لا يثبت الاكتمال. افحص تغير الرصد والمقياس.",
+    "کامل بودن کاتالوگ؛ تعداد تجمعی و حساسیت آستانه بزرگا را پیش از برازش Gutenberg–Richter بررسی کنید؛ کاهش 1000 به100 در یک واحد بزرگا شیب −1 وb=1 می‌دهد؛ خط راست کامل بودن را ثابت نمی‌کند. آشکارسازی و مقیاس را بررسی کنید.",
+    "Полнота каталога; Изучите накопленные числа и чувствительность нижнего порога до подгонки Гутенберга–Рихтера; Падение 1000 до100 за единицу магнитуды даёт наклон −1 и b=1; Прямая не доказывает полноту. Проверяйте регистрацию и шкалу."
+  ],
+  [
+    "sismic-v1/st-jurp",
+    "right censoring: T_wait≥T_end−T_record",
+    "ST-JURP regional records; Join contiguous 10 km cells using constrained SKATER with minimum event counts, then extract strict records; A 2015 record not exceeded through 2025 has a censored wait of at least 10 years; Do not count it as a completed interval. Construct regions from historical data only.",
+    "ST-JURP: السجلات الإقليمية؛ ادمج خلايا 10 كم المتجاورة باستخدام SKATER المقيد بحد أدنى للأحداث ثم استخرج السجلات؛ سجل 2015 غير المتجاوز حتى 2025 له انتظار مراقب لا يقل عن 10 سنوات؛ لا تعده مكتملًا وابن المناطق من الماضي فقط.",
+    "ST-JURP: رکورد منطقه‌ای؛ سلول مجاور 10 کیلومتر را با SKATER مقید به حداقل رخداد ادغام و رکورد سخت‌گیرانه استخراج کنید؛ رکورد 2015 تا2025 شکسته نشده، انتظار سانسورشده دست‌کم 10 سال است؛ آن را کامل نشمارید و مناطق را از گذشته بسازید.",
+    "ST-JURP: региональные рекорды; Объедините соседние ячейки 10 км ограниченным SKATER с минимумом событий, выделите строгие рекорды; Рекорд 2015 без превышения до2025 даёт цензурированное ожидание минимум 10 лет; Не считайте интервал завершённым; регионы стройте по прошлому."
+  ],
+  [
+    "xgd/eqxgd",
+    "MSE=B⁻¹Σ(θ̂_b−θ_b)²",
+    "EQXGD parameter learning; Generate independent samples on a declared parameter grid and compare numerical and learned estimators on identical held-out settings; True 2 and estimates 1.8,2.2 give MSE 0.04; Hold out entire parameter settings to test interpolation and record failures.",
+    "EQXGD: تعلم المعلمات؛ ولّد عينات مستقلة على شبكة معلنة وقارن المقدرين العددي والمتعلم على إعدادات اختبار مشتركة؛ الحقيقة 2 والتقديران 1.8 و2.2 يعطيان MSE=0.04؛ احجب إعدادات كاملة لاختبار الاستيفاء وسجل الإخفاقات.",
+    "EQXGD: یادگیری پارامتر؛ نمونه مستقل روی شبکه اعلام‌شده بسازید و برآوردگر عددی و یادگرفته را روی آزمون یکسان مقایسه کنید؛ مقدار 2 و برآوردهای 1.8 و2.2 مقدار MSE=0.04 می‌دهند؛ تنظیم پارامتر کامل را کنار بگذارید و شکست‌ها را ثبت کنید.",
+    "EQXGD: обучение параметров; Генерируйте независимые выборки по сетке, сравните численный и обученный оцениватели на одних тестах; Истина 2 и оценки 1.8,2.2 дают MSE=0.04; Исключайте целые настройки для проверки интерполяции, фиксируйте отказы."
+  ],
+  [
+    "xgd/gxgd",
+    "convergence=n_success/B; MSE=mean((θ̂−θ)²)",
+    "GXGD Monte Carlo study; Repeatedly sample at known parameters and several sample sizes, recording convergence and errors; 96 successes among 100 fits imply 96% convergence; Error summaries among successful fits are conditional. Report failures and keep designs identical.",
+    "GXGD: دراسة مونت كارلو؛ كرر المعاينة بمعلمات معلومة وأحجام مختلفة وسجل التقارب والأخطاء؛ نجاح 96 من100 يعني تقاربًا 96%؛ ملخصات أخطاء الناجحين شرطية. أبلغ عن الإخفاقات ووحد التصميم.",
+    "GXGD: مطالعه مونت‌کارلو؛ در پارامتر معلوم و حجم‌های مختلف نمونه‌گیری و همگرایی و خطا ثبت کنید؛ 96 موفقیت از100 یعنی 96٪ همگرایی؛ خطای موارد موفق شرطی است. شکست و طرح را گزارش کنید.",
+    "GXGD: Монте-Карло; Генерируйте при известных параметрах и разных объёмах, фиксируйте сходимость и ошибки; 96 успехов из100 дают 96%; Ошибки успешных случаев условны. Сообщайте отказы и согласуйте дизайн."
+  ],
+  [
+    "xgd/qxgd",
+    "Q(p)=F⁻¹(p); Δ_q=Q_model(p)−Q_empirical(p)",
+    "QXGD distribution fitting; Fit the documented positive-data model and compare empirical and fitted CDFs and tail quantiles; Fitted 90th percentile 8 versus empirical 10 gives difference −2; Empirical tails are uncertain. Check adjacent probabilities and interval estimates.",
+    "QXGD: ملاءمة التوزيع؛ لائم نموذج البيانات الموجبة الموثق وقارن CDF التجريبية والملائمة وكميات الذيل؛ المئين 90 الملائم 8 مقابل التجريبي 10 يعطي فرق −2؛ الذيل التجريبي غير مؤكد. افحص الكميات المجاورة والفترات.",
+    "QXGD: برازش توزیع؛ مدل مستند داده مثبت و CDF تجربی و برازش‌شده و چندک دُم را مقایسه کنید؛ صدک 90 مدل 8 در برابر تجربی 10 اختلاف −2 می‌دهد؛ دُم تجربی نامطمئن است. چندک مجاور و بازه را بررسی کنید.",
+    "QXGD: подгонка распределения; Оцените документированную модель положительных данных, сравните эмпирическую и модельную CDF и хвосты; 90-й процентиль 8 против10 даёт −2; Эмпирический хвост неопределён. Проверяйте соседние квантили и интервалы."
+  ]
+]
