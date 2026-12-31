@@ -53,3 +53,5 @@ window.addEventListener("storage",e=>{if(e.key===storeKey){state=load();sync()}}
 sync();
 }).catch(()=>{/* Static navigation, questions and expandable solutions remain available. */});
 })();
+/* Project-specific Arabic foundation lessons; original static lessons remain available. */
+(()=>{if(document.documentElement.lang!=="ar"||!document.querySelector("main[data-academy-course][data-academy-page]"))return;const s=document.createElement("script");s.src="/assets/project-foundations-ar.js";s.defer=true;document.head.append(s)})();
