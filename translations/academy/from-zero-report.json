@@ -1,0 +1,18 @@
+{
+  "language": "ar",
+  "projects": 44,
+  "technical_chapters": 50,
+  "pages": 182,
+  "counts": {
+    "words": 36951,
+    "overview": 44,
+    "method": 44,
+    "example": 44,
+    "worked_cases": 94,
+    "contrast_cases": 94,
+    "calculation_steps": 289,
+    "technical": 50
+  },
+  "explicit_symbolic_derivations": 18,
+  "scope": "New authored Arabic explanations, worked numerical examples and contrasting scenarios. Not new empirical findings or independent verification of complete packages."
+}

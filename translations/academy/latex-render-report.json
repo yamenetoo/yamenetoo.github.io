@@ -1,14 +1,9 @@
 {
   "pages": 728,
-  "unique_latex_expressions": 790,
+  "unique_latex_expressions": 1514,
   "counts": {
-    "display_blocks": 774,
-    "lab_symbols": 3468,
-    "lab_expressions": 1728,
-    "math_pre_blocks": 25,
-    "inline_symbols": 597,
-    "nonmath_blocks": 60,
-    "rendered_instances": 6592
+    "inline_symbols": 84,
+    "rendered_instances": 8002
   },
   "unmapped_display_equations": 0,
   "renderer": "KaTeX static MathML; original executable code and live calculations preserved",
