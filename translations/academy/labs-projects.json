@@ -1,0 +1,2411 @@
+[
+  {
+    "slug": "aemt-oscp",
+    "inputs": [
+      {
+        "name": "a",
+        "value": 6,
+        "min": 1,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "b",
+        "value": 9,
+        "min": 1,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "c",
+        "value": 12,
+        "min": 1,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "overhead",
+        "value": 3,
+        "min": 0,
+        "max": 10,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "serial",
+        "a+b+c"
+      ],
+      [
+        "parallel",
+        "max(a,b,c)+overhead"
+      ],
+      [
+        "speedup",
+        "serial/parallel"
+      ],
+      [
+        "saved",
+        "serial-parallel"
+      ]
+    ],
+    "explanation": {
+      "en": "Let a,b,c be independent task durations in milliseconds, with startup overhead on the longest path. Add serial work, find the longest parallel task, then include overhead. Compare time and speedup, not only the number of tasks.",
+      "ar": "لتكن a,b,c أزمنة مهام مستقلة بالميلي ثانية، وoverhead كلفة البدء على المسار الأطول. اجمع العمل التسلسلي، ثم احسب أطول مهمة وأضف الكلفة، ثم قارن الزمن والتسريع.",
+      "fa": "a,b,c زمان وظایف مستقل به میلی‌ثانیه و overhead سربار آغاز روی بلندترین مسیر است. کار ترتیبی را جمع و بیشترین زمان را با سربار محاسبه کنید.",
+      "ru": "a,b,c — длительности независимых задач в мс, overhead — накладные расходы на длиннейшем пути. Сложите работу, найдите максимум и добавьте расходы."
+    },
+    "limits": {
+      "en": "The result assumes unlimited parallel resources and is not a measured speedup.",
+      "ar": "النتيجة تفترض موارد متوازية كافية وليست تسريعًا مقاسًا.",
+      "fa": "نتیجه فرض منابع کافی دارد و اندازه‌گیری واقعی نیست.",
+      "ru": "Результат предполагает достаточные ресурсы, а не измеренное ускорение."
+    }
+  },
+  {
+    "slug": "artificial-neural-network-analysis-using-statistical-approaches",
+    "inputs": [
+      {
+        "name": "n",
+        "value": 400,
+        "min": 100,
+        "max": 1000,
+        "step": 100
+      },
+      {
+        "name": "full",
+        "value": 20,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "extra",
+        "value": 8,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "error_full",
+        "full/n"
+      ],
+      [
+        "error_reduced",
+        "(full+extra)/n"
+      ],
+      [
+        "loss_pp",
+        "100*(error_reduced-error_full)"
+      ]
+    ],
+    "explanation": {
+      "en": "Use n paired cases, full errors, and extra net errors in the reduced model. Derive the error difference from the two empirical proportions. These totals describe a point estimate; case-level disagreements are needed for paired inference.",
+      "ar": "استخدم n مشاهدة مشتركة، وfull عدد أخطاء الأصل، وextra صافي الأخطاء الإضافية للمختزل. اشتق فرق الخطأ من نسبتي الخطأ؛ وللاستدلال الزوجي نحتاج اختلافات كل مشاهدة.",
+      "fa": "n مشاهده مشترک، full خطای کامل و extra خطای خالص اضافی مدل کوچک است. تفاضل نسبت‌ها برآورد نقطه‌ای است؛ استنباط زوجی به اختلاف‌های فردی نیاز دارد.",
+      "ru": "n общих наблюдений, full ошибок исходной модели, extra чистых дополнительных ошибок. Разность долей — точечная оценка; для парного вывода нужны индивидуальные расхождения."
+    },
+    "limits": {
+      "en": "Use only settings with full+extra≤n; no equivalence is proved by this calculator.",
+      "ar": "استخدم full+extra≤n؛ لا يثبت الحساب التكافؤ.",
+      "fa": "فقط full+extra≤n معتبر است؛ هم‌ارزی ثابت نمی‌شود.",
+      "ru": "Используйте full+extra≤n; эквивалентность не доказана."
+    }
+  },
+  {
+    "slug": "attention-based-multi-asset-forecasting-with-news-driven-criteria",
+    "inputs": [
+      {
+        "name": "cutoff",
+        "value": 720,
+        "min": 0,
+        "max": 1440,
+        "step": 5
+      },
+      {
+        "name": "published",
+        "value": 715,
+        "min": 0,
+        "max": 1440,
+        "step": 5
+      },
+      {
+        "name": "delay",
+        "value": 10,
+        "min": 0,
+        "max": 60,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "available",
+        "published+delay"
+      ],
+      [
+        "minutes_before",
+        "cutoff-available"
+      ],
+      [
+        "eligible",
+        "1 if available<=cutoff else 0"
+      ]
+    ],
+    "explanation": {
+      "en": "Times are minutes after midnight. A headline can enter the feature set only after its availability time, not merely its publication time. Compute availability, compare it with the forecast cutoff and encode eligible as 1 or 0.",
+      "ar": "الأزمنة بالدقائق بعد منتصف الليل. يُضاف الخبر فقط بعد إتاحته فعليًا، لا بمجرد نشره. احسب available ثم قارنها بوقت التنبؤ cutoff؛ القيمة 1 تعني مؤهلًا و0 غير مؤهل.",
+      "fa": "زمان‌ها دقیقه پس از نیمه‌شب‌اند. خبر بعد از دسترسی واقعی، نه صرف انتشار، وارد ویژگی‌ها می‌شود؛ available را با cutoff مقایسه کنید.",
+      "ru": "Время в минутах после полуночи. Новость допустима после фактической доступности, а не только публикации. Сравните available с cutoff; 1 — допустима, 0 — нет."
+    },
+    "limits": {
+      "en": "This is a leakage check, not a profitability or return forecast.",
+      "ar": "هذا فحص تسرب معلومات، وليس توقع عائد أو ربح.",
+      "fa": "این آزمون نشت اطلاعات است، نه پیش‌بینی سود.",
+      "ru": "Это проверка утечки, а не прогноз доходности."
+    }
+  },
+  {
+    "slug": "bayesian-estimation-for-topp-leone-distribution",
+    "inputs": [
+      {
+        "name": "theta1",
+        "value": 1,
+        "min": 0.1,
+        "max": 10,
+        "step": 0.1
+      },
+      {
+        "name": "theta2",
+        "value": 5,
+        "min": 0.1,
+        "max": 10,
+        "step": 0.1
+      },
+      {
+        "name": "w",
+        "value": 0.3,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      }
+    ],
+    "steps": [
+      [
+        "posterior_mean",
+        "w*theta1+(1-w)*theta2"
+      ],
+      [
+        "posterior_var",
+        "w*(theta1-posterior_mean)**2+(1-w)*(theta2-posterior_mean)**2"
+      ]
+    ],
+    "explanation": {
+      "en": "For a two-point illustrative posterior, w is the probability of theta1. Expand the expected squared loss around its posterior mean: risk equals posterior variance plus squared deviation from the mean. The minimizer is the posterior mean.",
+      "ar": "في توزيع بعدي تعليمي بنقطتين، w احتمال theta1. بتوسيع الخسارة التربيعية المتوقعة نحصل على تباين البعدي زائد مربع البعد عن متوسطه؛ لذا المتوسط هو المقدّر الأمثل لهذه الخسارة.",
+      "fa": "در پسین آموزشی دو نقطه‌ای، w احتمال theta1 است. زیان مربعی مورد انتظار برابر واریانس پسین به‌علاوه مربع فاصله از میانگین است؛ کمینه در میانگین.",
+      "ru": "Для учебного двухточечного апостериорного закона w — вероятность theta1. Ожидаемая квадратичная потеря равна дисперсии плюс квадрат отклонения от среднего; минимум в среднем."
+    },
+    "limits": {
+      "en": "This teaches Bayes decision theory; it is not the specific Topp–Leone likelihood or all four project losses.",
+      "ar": "هذا توضيح لنظرية القرار البايزي، وليس إمكان Topp–Leone أو خسائر المشروع الأربع.",
+      "fa": "این اصل تصمیم بیزی است، نه درستنمایی Topp–Leone یا همه زیان‌های پروژه.",
+      "ru": "Это принцип байесовского решения, не конкретное правдоподобие или все потери проекта."
+    }
+  },
+  {
+    "slug": "bkwg",
+    "inputs": [
+      {
+        "name": "u",
+        "value": 0.4,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "a",
+        "value": 2,
+        "min": 0.5,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "b",
+        "value": 3,
+        "min": 0.5,
+        "max": 5,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "power",
+        "u**a"
+      ],
+      [
+        "kw",
+        "1-(1-power)**b"
+      ],
+      [
+        "cdf",
+        "kw"
+      ]
+    ],
+    "explanation": {
+      "en": "Start from the baseline probability u=F(x). Raise it to a, form its complement, raise that complement to b, and subtract from one. Here beta shapes are fixed at c=d=1, so the beta CDF is the identity; the example isolates the Kumaraswamy stage.",
+      "ar": "ابدأ بالاحتمال u=F(x)، ارفعه للأس a، ثم ارفع متممه للأس b واطرح من واحد. ثبتنا معاملي Beta عند c=d=1 لتصبح دالة Beta هوية ويظهر أثر مرحلة Kumaraswamy وحدها.",
+      "fa": "از u=F(x) آغاز، توان a، متمم، توان b و متمم دوباره را محاسبه کنید. c=d=1 است؛ تابع بتا همانی است و فقط مرحله Kumaraswamy دیده می‌شود.",
+      "ru": "Начните с u=F(x), возведите в a, дополнение в b и вычтите из единицы. c=d=1: бета-CDF тождественна, выделен этап Kumaraswamy."
+    },
+    "limits": {
+      "en": "This is a nested subfamily. All four shapes equal one recover the baseline; full-family identifiability requires more analysis.",
+      "ar": "هذه حالة متداخلة؛ عندما تساوي المعلمات الأربع واحدًا نستعيد الأساس، ولا يكفي ذلك لإثبات التعيين.",
+      "fa": "این زیرخانواده تودرتو است؛ شناسایی خانواده کامل نیازمند بررسی بیشتر است.",
+      "ru": "Это вложенное подсемейство; идентифицируемость полной семьи требует анализа."
+    }
+  },
+  {
+    "slug": "bootqcc",
+    "inputs": [
+      {
+        "name": "p",
+        "value": 0.01,
+        "min": 0.005,
+        "max": 0.1,
+        "step": 0.005
+      },
+      {
+        "name": "groups",
+        "value": 50,
+        "min": 10,
+        "max": 200,
+        "step": 10
+      }
+    ],
+    "steps": [
+      [
+        "arl",
+        "1/p"
+      ],
+      [
+        "survival",
+        "(1-p)**groups"
+      ],
+      [
+        "alarm",
+        "1-survival"
+      ]
+    ],
+    "explanation": {
+      "en": "With frozen limits and independent subgroups, p is the constant true signal probability. A run length is geometric: surviving g groups means no signal on any of them. Derive both the expected run length and the probability of at least one signal.",
+      "ar": "عند حدود مثبتة ومجموعات مستقلة، p احتمال الإشارة الثابت. طول التشغيل هندسي؛ عدم الإنذار خلال groups مجموعات يعني عدم الإشارة في جميعها. احسب متوسط طول التشغيل واحتمال إنذار واحد على الأقل.",
+      "fa": "با حدود ثابت و زیرگروه مستقل، p احتمال ثابت علامت است. طول اجرا هندسی است؛ احتمال نبود علامت در groups گروه و ARL را به‌دست آورید.",
+      "ru": "При фиксированных границах и независимых группах p — постоянная вероятность сигнала. Длина серии геометрическая; найдите ARL и вероятность хотя бы одного сигнала."
+    },
+    "limits": {
+      "en": "Estimated limits and dependence may change both quantities; validate them with independent simulation.",
+      "ar": "قد تغير الحدود المقدرة والتبعية القيمتين؛ تحقق بمحاكاة مستقلة.",
+      "fa": "حدود برآوردی و وابستگی هر دو را تغییر می‌دهند؛ مستقل شبیه‌سازی کنید.",
+      "ru": "Оценённые границы и зависимость меняют величины; проверяйте симуляцией."
+    }
+  },
+  {
+    "slug": "codeanalyzer",
+    "inputs": [
+      {
+        "name": "tp",
+        "value": 18,
+        "min": 1,
+        "max": 40,
+        "step": 1
+      },
+      {
+        "name": "fp",
+        "value": 2,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "fn",
+        "value": 4,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "precision",
+        "tp/(tp+fp)"
+      ],
+      [
+        "recall",
+        "tp/(tp+fn)"
+      ],
+      [
+        "f1",
+        "2*tp/(2*tp+fp+fn)"
+      ]
+    ],
+    "explanation": {
+      "en": "Treat a manually checked miniature C++ directory as reference. tp is a correctly identified full definition, fp a false match, fn a missed definition. Compute precision and recall, then the harmonic mean; these are scanner metrics, not runtime metrics.",
+      "ar": "اعتبر مجلد C++ مفحوصًا يدويًا مرجعًا. tp تعريف كامل مكتشف، وfp تطابق زائف، وfn تعريف مفقود. احسب الدقة الإيجابية والاسترجاع ثم المتوسط التوافقي؛ هذه مقاييس المسح لا الزمن.",
+      "fa": "پوشه C++ بازبینی‌شده مرجع است؛ tp تعریف کامل درست، fp تطابق کاذب و fn تعریف ازدست‌رفته. precision، recall و میانگین هارمونیک را محاسبه کنید.",
+      "ru": "Проверенный каталог C++ — эталон; tp верное определение, fp ложное, fn пропущенное. Вычислите precision, recall и гармоническое среднее."
+    },
+    "limits": {
+      "en": "The counts are synthetic; macro-aware parsing and namespaces need separate checks.",
+      "ar": "الأعداد اصطناعية؛ تحتاج الماكرو والنطاقات إلى فحص مستقل.",
+      "fa": "شمارش مصنوعی است؛ ماکرو و فضای نام بررسی جداگانه می‌خواهند.",
+      "ru": "Числа учебные; макросы и пространства имён проверяются отдельно."
+    }
+  },
+  {
+    "slug": "cppdep",
+    "inputs": [
+      {
+        "name": "a",
+        "value": 8,
+        "min": 1,
+        "max": 25,
+        "step": 1
+      },
+      {
+        "name": "b",
+        "value": 5,
+        "min": 1,
+        "max": 25,
+        "step": 1
+      },
+      {
+        "name": "c",
+        "value": 9,
+        "min": 1,
+        "max": 25,
+        "step": 1
+      },
+      {
+        "name": "communication",
+        "value": 2,
+        "min": 0,
+        "max": 10,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "work",
+        "a+b+c"
+      ],
+      [
+        "path",
+        "a+b+communication"
+      ],
+      [
+        "parallel",
+        "max(path,c)"
+      ],
+      [
+        "speedup",
+        "work/parallel"
+      ]
+    ],
+    "explanation": {
+      "en": "A precedes B; C can run independently. Compute the total work of the original serial schedule, the dependency path including communication, and its maximum with C. The longest path determines ideal latency.",
+      "ar": "تسبق A المهمة B، وC مستقلة. احسب العمل التسلسلي والمسار المعتمد مع الاتصال ثم أكبر المسارين؛ يحدد المسار الحرج الزمن المثالي.",
+      "fa": "A پیش از B و C مستقل است. کار ترتیبی، مسیر وابسته با ارتباط و بیشینه آن با C را محاسبه کنید.",
+      "ru": "A предшествует B, C независима. Вычислите работу, зависимый путь с обменом и максимум с C."
+    },
+    "limits": {
+      "en": "This is a critical-path teaching model, not a certified worst-case execution time.",
+      "ar": "هذا نموذج تعليمي للمسار الحرج لا حد مثبت لأسوأ زمن تنفيذ.",
+      "fa": "مدل آموزشی مسیر بحرانی است نه WCET تأییدشده.",
+      "ru": "Это учебная модель критического пути, не доказанный WCET."
+    }
+  },
+  {
+    "slug": "currency-calculator",
+    "inputs": [
+      {
+        "name": "local_amount",
+        "value": 1750,
+        "min": 0,
+        "max": 10000,
+        "step": 250
+      },
+      {
+        "name": "rate",
+        "value": 250,
+        "min": 50,
+        "max": 1000,
+        "step": 50
+      }
+    ],
+    "steps": [
+      [
+        "foreign_amount",
+        "local_amount/rate"
+      ],
+      [
+        "round_trip",
+        "foreign_amount*rate"
+      ]
+    ],
+    "explanation": {
+      "en": "The hypothetical rate is local units per foreign unit. Dimensional cancellation explains division: local divided by local/foreign gives foreign. Multiplying back should recover the input before rounding.",
+      "ar": "السعر الافتراضي بوحدة محلية لكل أجنبية. بإلغاء الوحدات، قسمة محلية على محلية/أجنبية تعطي أجنبية؛ الضرب العكسي يعيد المبلغ قبل التقريب.",
+      "fa": "نرخ فرضی واحد محلی بر خارجی است؛ تقسیم واحدها مبلغ خارجی می‌دهد و ضرب معکوس مبلغ را قبل از گردکردن بازمی‌گرداند.",
+      "ru": "Условный курс — местные за иностранную; деление единиц даёт иностранную сумму, обратное умножение восстанавливает вход до округления."
+    },
+    "limits": {
+      "en": "No live exchange rate or fees are used.",
+      "ar": "لا يستخدم الحساب سعر صرف حاليًا أو رسومًا.",
+      "fa": "نرخ واقعی یا کارمزد استفاده نشده است.",
+      "ru": "Текущий курс и комиссии не используются."
+    }
+  },
+  {
+    "slug": "deepdistg",
+    "inputs": [
+      {
+        "name": "generators",
+        "value": 4,
+        "min": 1,
+        "max": 10,
+        "step": 1
+      },
+      {
+        "name": "sizes",
+        "value": 3,
+        "min": 1,
+        "max": 10,
+        "step": 1
+      },
+      {
+        "name": "reps",
+        "value": 500,
+        "min": 50,
+        "max": 1000,
+        "step": 50
+      },
+      {
+        "name": "success",
+        "value": 460,
+        "min": 0,
+        "max": 500,
+        "step": 10
+      }
+    ],
+    "steps": [
+      [
+        "total",
+        "generators*sizes*reps"
+      ],
+      [
+        "recovery",
+        "success/reps"
+      ],
+      [
+        "mcse",
+        "sqrt(recovery*(1-recovery)/reps) if success<=reps else 0"
+      ]
+    ],
+    "explanation": {
+      "en": "Each generator and sample-size combination is a design cell with reps independent simulated samples. Count all cells; estimate one cell's correct-depth recovery from success. The binomial Monte Carlo standard error reflects simulation precision, not a sampling confidence interval for the fitted model.",
+      "ar": "لكل مولد وحجم عينة خلية تصميم تضم reps محاكاة مستقلة. احسب الإجمالي ومعدل الاستعادة في خلية من success. الخطأ المعياري لمونت كارلو يصف دقة المحاكاة لا فترة ثقة للنموذج الملائم.",
+      "fa": "هر مولد و اندازه نمونه یک سلول با reps تکرار مستقل است. کل و بازیابی یک سلول از success و خطای مونت‌کارلو را محاسبه کنید.",
+      "ru": "Каждая пара генератора и размера — ячейка с reps независимых повторов. Найдите общий объём и восстановление в одной ячейке; MCSE описывает точность симуляции."
+    },
+    "limits": {
+      "en": "Use success≤reps; recovery in a finite catalogue is not a proof of general identifiability.",
+      "ar": "اشترط success≤reps؛ لا تثبت استعادة مكتبة محدودة التعيين العام.",
+      "fa": "success≤reps؛ بازیابی کتابخانه محدود اثبات شناسایی کلی نیست.",
+      "ru": "success≤reps; восстановление в конечном каталоге не доказывает общую идентифицируемость."
+    }
+  },
+  {
+    "slug": "deepstatguard",
+    "inputs": [
+      {
+        "name": "n",
+        "value": 100,
+        "min": 20,
+        "max": 500,
+        "step": 10
+      },
+      {
+        "name": "family",
+        "value": 1,
+        "min": 1,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "tolerance",
+        "value": 0.05,
+        "min": 0.01,
+        "max": 0.2,
+        "step": 0.01
+      }
+    ],
+    "steps": [
+      [
+        "delta",
+        "0.05/(2*family)"
+      ],
+      [
+        "upper",
+        "1-delta**(1/n)"
+      ],
+      [
+        "required_n",
+        "ceil(log(delta)/log(1-tolerance))"
+      ],
+      [
+        "within",
+        "1 if upper<=tolerance else 0"
+      ]
+    ],
+    "explanation": {
+      "en": "For zero errors in n IID untouched observations, the upper exact two-sided Clopper–Pearson bound solves (1−U)^n=δ, with δ=0.05/(2m) for m prespecified endpoints. Invert this equality to plan the minimum zero-event sample size at tolerance. within=1 means the bound meets the limit.",
+      "ar": "عند صفر أخطاء في n مشاهدات IID غير مستخدمة في التطوير، يحل الحد الأعلى الدقيق (1−U)^n=δ، حيث δ=0.05/(2m) لعدد m مؤشرات مسبقة. اعكس العلاقة لتخطيط أصغر عينة صفر أخطاء عند الحد المطلوب؛ within=1 تعني تحقق الحد.",
+      "fa": "برای صفر خطا در n مشاهده IID دست‌نخورده، کران بالا از (1−U)^n=δ با δ=0.05/(2m) به‌دست می‌آید. رابطه را برای حداقل حجم نمونه صفررخداد وارون کنید؛ within=1 یعنی کران در حد است.",
+      "ru": "При нуле ошибок в n IID наблюдениях верхняя точная граница решает (1−U)^n=δ, δ=0.05/(2m). Обратите равенство для минимального объёма при нуле событий; within=1 означает соблюдение предела."
+    },
+    "limits": {
+      "en": "Zero observed errors do not imply zero risk. Plan n before testing; this is the zero-event case only.",
+      "ar": "صفر أخطاء مشاهدة لا يعني خطرًا صفريًا. ثبّت n قبل الاختبار؛ هذه حالة صفر الأحداث فقط.",
+      "fa": "صفر خطای مشاهده‌شده ریسک صفر نیست. n را پیش از آزمون تعیین کنید.",
+      "ru": "Ноль наблюдаемых ошибок не означает нулевой риск. Планируйте n заранее."
+    }
+  },
+  {
+    "slug": "else",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 4,
+        "min": -10,
+        "max": 10,
+        "step": 1
+      },
+      {
+        "name": "y",
+        "value": 10,
+        "min": -10,
+        "max": 10,
+        "step": 1
+      },
+      {
+        "name": "w",
+        "value": 0.75,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      }
+    ],
+    "steps": [
+      [
+        "z",
+        "w*x+(1-w)*y"
+      ],
+      [
+        "conditional_variance",
+        "w**2+(1-w)**2"
+      ]
+    ],
+    "explanation": {
+      "en": "The weighted-normal notebook concerns random weights. First compute a single weighted value with x,y,w. If X,Y are independent standard normals and W independent, conditional on W=w the mean is zero and variance is the sum of squared coefficients.",
+      "ar": "يتعلق دفتر المجموع الطبيعي بأوزان عشوائية. احسب قيمة واحدة من x,y,w؛ إذا كان X,Y طبيعيين معياريين مستقلين وW مستقلًا عنهما، فالتباين الشرطي عند W=w مجموع مربعي المعاملين.",
+      "fa": "دفتر نرمال وزنی درباره وزن تصادفی است. یک مقدار را حساب کنید؛ برای X,Y نرمال استاندارد مستقل و W مستقل، واریانس شرطی مجموع مربع ضرایب است.",
+      "ru": "Блокнот взвешенных нормалей: сначала одна реализация. Для независимых стандартных нормалей X,Y и независимого W условная дисперсия — сумма квадратов коэффициентов."
+    },
+    "limits": {
+      "en": "The unconditional law is a mixture, generally not a single normal. This is separate from the pruning notebook.",
+      "ar": "القانون غير الشرطي مزيج وليس طبيعيًا واحدًا عمومًا؛ هذا مستقل عن دفتر التقليم.",
+      "fa": "قانون نامشروط آمیخته است، عموماً یک نرمال نیست؛ جدا از دفتر تقلیل.",
+      "ru": "Безусловный закон — смесь, обычно не одна нормаль; отдельно от обрезки сети."
+    }
+  },
+  {
+    "slug": "fast-face-tracking",
+    "inputs": [
+      {
+        "name": "tp",
+        "value": 30,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "fp",
+        "value": 10,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "fn",
+        "value": 20,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "precision",
+        "tp/(tp+fp)"
+      ],
+      [
+        "recall",
+        "tp/(tp+fn)"
+      ],
+      [
+        "f1",
+        "2*tp/(2*tp+fp+fn)"
+      ]
+    ],
+    "explanation": {
+      "en": "Given labeled motion detections, define the same matching rule before counting correct matches, unmatched detections and missed objects. Precision measures reliability of detections; recall measures recovered objects; F1 combines them.",
+      "ar": "في كشف الحركة الموسوم، ثبّت قاعدة المطابقة قبل عد الصحيح والخاطئ والمفقود. تقيس precision موثوقية الكشف وrecall استرجاع الأجسام ويجمعهما F1.",
+      "fa": "در تشخیص حرکت برچسب‌دار، قاعده تطبیق را پیش از شمارش تعیین کنید؛ precision دقت تشخیص و recall بازیابی است.",
+      "ru": "Для размеченного движения сначала задайте правило сопоставления. Precision — доля верных обнаружений, recall — полнота; F1 объединяет их."
+    },
+    "limits": {
+      "en": "These are detection counts, not identity tracking accuracy; use authorized synthetic video.",
+      "ar": "هذه أعداد كشف لا دقة هوية التتبع؛ استخدم فيديو اصطناعيًا مصرحًا به.",
+      "fa": "شمارش تشخیص است نه هویت ردیابی؛ ویدیوی مصنوعی مجاز.",
+      "ru": "Это показатели обнаружения, не идентичности; используйте разрешённое синтетическое видео."
+    }
+  },
+  {
+    "slug": "fractional-delayed-fault-model",
+    "inputs": [
+      {
+        "name": "release",
+        "value": 10,
+        "min": 0,
+        "max": 30,
+        "step": 1
+      },
+      {
+        "name": "delay",
+        "value": 4,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "memory",
+        "value": 0.7,
+        "min": 0.1,
+        "max": 0.9,
+        "step": 0.1
+      },
+      {
+        "name": "lag",
+        "value": 5,
+        "min": 1,
+        "max": 20,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "arrival",
+        "release+delay"
+      ],
+      [
+        "relative_kernel",
+        "lag**(-memory)"
+      ]
+    ],
+    "explanation": {
+      "en": "A fixed delay moves an illustrative pulse to release+delay. Separately, the Caputo derivative kernel is proportional to lag^(−α) with α=memory in (0,1); the relative kernel shows how older times are weighted before the normalization by Γ(1−α).",
+      "ar": "ينقل التأخير الثابت النبضة إلى release+delay. وبشكل منفصل، نواة مشتق Caputo تتناسب مع lag^(−α) حيث α=memory بين صفر وواحد؛ الوزن النسبي يسبق عامل التطبيع Γ(1−α).",
+      "fa": "تأخیر ثابت پالس را به release+delay می‌برد. جداگانه هسته مشتق Caputo متناسب lag^(−α) است؛ وزن نسبی پیش از نرمال‌سازی Γ(1−α) را ببینید.",
+      "ru": "Задержка переносит импульс в release+delay. Отдельно ядро производной Капуто пропорционально lag^(−α), α=memory; показан относительный вес без Γ-нормировки."
+    },
+    "limits": {
+      "en": "This illustrates two ingredients, not a solved coupled stochastic fault model or real earthquake prediction.",
+      "ar": "يوضح مكونين، لا حل نموذج الفوالق العشوائي المترابط أو توقع زلزال.",
+      "fa": "دو جزء آموزشی، نه حل مدل جفت‌شده یا پیش‌بینی زلزله.",
+      "ru": "Два компонента, не решение связанной модели и не прогноз землетрясения."
+    }
+  },
+  {
+    "slug": "fst-architecture-selection",
+    "inputs": [
+      {
+        "name": "alpha",
+        "value": 0.05,
+        "min": 0.01,
+        "max": 0.1,
+        "step": 0.01
+      },
+      {
+        "name": "p1",
+        "value": 0.01,
+        "min": 0,
+        "max": 0.1,
+        "step": 0.005
+      },
+      {
+        "name": "p2",
+        "value": 0.04,
+        "min": 0,
+        "max": 0.1,
+        "step": 0.005
+      },
+      {
+        "name": "p3",
+        "value": 0.06,
+        "min": 0,
+        "max": 0.1,
+        "step": 0.005
+      }
+    ],
+    "steps": [
+      [
+        "r1",
+        "1 if p1<=alpha else 0"
+      ],
+      [
+        "r2",
+        "1 if r1==1 and p2<=alpha else 0"
+      ],
+      [
+        "r3",
+        "1 if r2==1 and p3<=alpha else 0"
+      ],
+      [
+        "rejections",
+        "r1+r2+r3"
+      ]
+    ],
+    "explanation": {
+      "en": "For three hypotheses ordered before seeing data, r1 is the first rejection indicator; later indicators require every preceding rejection. This product-like gate explains why a small later p-value is ignored after the first non-rejection.",
+      "ar": "لثلاث فرضيات مرتبة مسبقًا، r1 مؤشر الرفض الأول، وكل مؤشر تالٍ يشترط رفض جميع السابقة. لذلك لا نستخدم قيمة p صغيرة لاحقة بعد أول عدم رفض.",
+      "fa": "برای سه فرضیه مرتب‌شده پیش از داده، r1 شاخص رد اول است و بعدی‌ها همه ردهای پیشین را می‌خواهند؛ پس p کوچک بعدی نادیده گرفته می‌شود.",
+      "ru": "Для заранее упорядоченных гипотез r1 — индикатор первого отклонения; последующие требуют всех предыдущих. Малое позднее p после остановки не используется."
+    },
+    "limits": {
+      "en": "Family-wise error control requires valid tests and prespecified order; this only illustrates the gate.",
+      "ar": "ضبط FWER يتطلب اختبارات صالحة وترتيبًا مسبقًا؛ هذه محاكاة لقاعدة التوقف.",
+      "fa": "کنترل FWER به آزمون معتبر و ترتیب پیشین نیاز دارد.",
+      "ru": "Контроль FWER требует валидных тестов и заданного порядка."
+    }
+  },
+  {
+    "slug": "fuzzymfd",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 3,
+        "min": 0,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "peak",
+        "value": 5,
+        "min": 1,
+        "max": 9,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "rising",
+        "x/peak"
+      ],
+      [
+        "falling",
+        "(10-x)/(10-peak)"
+      ],
+      [
+        "membership",
+        "max(0,min(rising,falling))"
+      ]
+    ],
+    "explanation": {
+      "en": "For a triangle with support [0,10] and peak, evaluate the rising and falling lines at x. Their minimum capped below at zero forms the triangular membership function. Changing the peak changes the shape.",
+      "ar": "لمثلث حامله [0،10] وقمته peak، احسب الخط الصاعد والهابط عند x. الأصغر منهما بعد قص القيم السالبة عند صفر يعطي درجة الانتماء؛ غيّر القمة لتغيير الشكل.",
+      "fa": "برای مثلث با تکیه‌گاه [0,10] و قله peak، دو خط را در x محاسبه و کمینه را از پایین با صفر محدود کنید.",
+      "ru": "Для треугольника [0,10] с вершиной peak вычислите восходящую и нисходящую линии; минимум, ограниченный нулём, даёт принадлежность."
+    },
+    "limits": {
+      "en": "Membership is compatibility, not a frequency probability.",
+      "ar": "الانتماء درجة توافق وليس احتمال تكرار.",
+      "fa": "عضویت سازگاری است، نه احتمال فراوانی.",
+      "ru": "Принадлежность — совместимость, не частотная вероятность."
+    }
+  },
+  {
+    "slug": "fuzzyregkit",
+    "inputs": [
+      {
+        "name": "alpha",
+        "value": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "center",
+        "value": 10,
+        "min": 0,
+        "max": 30,
+        "step": 1
+      },
+      {
+        "name": "left",
+        "value": 2,
+        "min": 0,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "right",
+        "value": 4,
+        "min": 0,
+        "max": 10,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "lower",
+        "center-left*(1-alpha)"
+      ],
+      [
+        "upper",
+        "center+right*(1-alpha)"
+      ],
+      [
+        "width",
+        "upper-lower"
+      ]
+    ],
+    "explanation": {
+      "en": "A triangular fuzzy response is represented by center and nonnegative left/right spreads. The membership lines imply that moving from α=0 to α=1 shrinks both sides by the factor 1−α. Subtract/add to the centre; width is the difference of endpoints.",
+      "ar": "تمثل الاستجابة المثلثية بمركز وانتشارين غير سالبين. من خطي الانتماء نشتق انكماش الجانبين بعامل 1−α. اطرح من المركز وأضف إليه؛ العرض فرق الطرفين.",
+      "fa": "پاسخ مثلثی با مرکز و دو گستردگی نامنفی نمایش داده می‌شود. خطوط عضویت عامل انقباض 1−α را می‌دهند؛ از مرکز کم و اضافه کنید، پهنا تفاضل کران‌هاست.",
+      "ru": "Треугольный отклик задан центром и неотрицательными разбросами. Линии принадлежности дают сжатие 1−α; вычтите и прибавьте к центру, ширина — разность."
+    },
+    "limits": {
+      "en": "Alpha is a membership level, not a coverage probability. Compare centre and spread errors separately.",
+      "ar": "α مستوى انتماء لا احتمال تغطية؛ قارن أخطاء المركز والانتشار منفصلة.",
+      "fa": "آلفا سطح عضویت نه پوشش است؛ خطای مرکز و گستردگی جدا.",
+      "ru": "α — уровень принадлежности, не вероятность покрытия; ошибки сравнивайте отдельно."
+    }
+  },
+  {
+    "slug": "fuzzysample",
+    "inputs": [
+      {
+        "name": "shape",
+        "value": 3,
+        "min": 0.5,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "scale",
+        "value": 2,
+        "min": 0.5,
+        "max": 5,
+        "step": 0.5
+      },
+      {
+        "name": "spread",
+        "value": 0.6,
+        "min": 0,
+        "max": 5,
+        "step": 0.1
+      },
+      {
+        "name": "alpha",
+        "value": 0.5,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      }
+    ],
+    "steps": [
+      [
+        "mean_center",
+        "shape*scale"
+      ],
+      [
+        "sd_center",
+        "sqrt(shape)*scale"
+      ],
+      [
+        "cut_lower",
+        "mean_center-spread*(1-alpha)"
+      ],
+      [
+        "cut_upper",
+        "mean_center+spread*(1-alpha)"
+      ]
+    ],
+    "explanation": {
+      "en": "For Gamma(shape,scale), the random centre has mean shape×scale and SD √shape×scale. Attach an illustrative symmetric fuzzy spread to the mean-centre example, then compute its α-cut. This separates between-observation randomness from within-observation imprecision.",
+      "ar": "لمركز عشوائي Gamma(shape,scale)، المتوسط shape×scale والانحراف √shape×scale. ألحق انتشارًا ضبابيًا متماثلًا بمثال المركز المتوسط واحسب المقطع؛ هكذا نفصل العشوائية بين المشاهدات عن عدم دقة الواحدة.",
+      "fa": "مرکز تصادفی گاما میانگین shape×scale و انحراف معیار √shape×scale دارد. گستردگی فازی متقارن به مرکز نمونه‌ای میانگین بدهید و برش را محاسبه کنید.",
+      "ru": "Центр Gamma имеет среднее shape×scale и SD √shape×scale. Добавьте учебный симметричный разброс к среднему центру и вычислите срез."
+    },
+    "limits": {
+      "en": "The fuzzy cut is not a probability interval for Gamma; it is an illustrative representation.",
+      "ar": "المقطع ليس فترة احتمالية لـGamma بل تمثيل تعليمي.",
+      "fa": "برش فازی بازه احتمال گاما نیست.",
+      "ru": "Срез не вероятностный интервал Gamma."
+    }
+  },
+  {
+    "slug": "github-colab-runner",
+    "inputs": [
+      {
+        "name": "first",
+        "value": 100,
+        "min": 1,
+        "max": 300,
+        "step": 1
+      },
+      {
+        "name": "second",
+        "value": 100,
+        "min": 1,
+        "max": 300,
+        "step": 1
+      },
+      {
+        "name": "overlap",
+        "value": 20,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "planned",
+        "value": 250,
+        "min": 100,
+        "max": 700,
+        "step": 10
+      }
+    ],
+    "steps": [
+      [
+        "unique",
+        "first+second-min(overlap,first,second)"
+      ],
+      [
+        "missing",
+        "max(0,planned-unique)"
+      ],
+      [
+        "coverage",
+        "min(1,unique/planned)"
+      ]
+    ],
+    "explanation": {
+      "en": "Two authorized batches have first and second completed replicate counts. overlap is their shared ID count (bounded by both). Inclusion–exclusion gives distinct completed IDs; compare to planned count to detect missing work.",
+      "ar": "دفعتان مصرح بهما تضمان first وsecond تكرارات مكتملة. overlap عدد المعرفات المشتركة ومحدود بحجميهما. مبدأ الشمول والاستبعاد يعطي العدد المميز؛ قارنه بالخطة لكشف النقص.",
+      "fa": "دو دسته مجاز با شمار first و second؛ overlap شناسه مشترک محدود به هر دو. شمول و عدم شمول تعداد متمایز و نقص را می‌دهد.",
+      "ru": "Две разрешённые партии first и second, overlap общих ID ограничено обеими. Включение–исключение даёт уникальные повторы и пропуски."
+    },
+    "limits": {
+      "en": "Verify actual IDs, checksums and run status; arithmetic alone does not validate files or authorize extra compute.",
+      "ar": "تحقق من المعرفات والبصمات والحالة؛ الحساب لا يثبت الملفات ولا يجيز حوسبة إضافية.",
+      "fa": "شناسه، checksum و وضعیت را بررسی کنید؛ حساب فایل را تأیید نمی‌کند.",
+      "ru": "Проверяйте реальные ID, контрольные суммы и статусы."
+    }
+  },
+  {
+    "slug": "jamsml-templates",
+    "inputs": [
+      {
+        "name": "total",
+        "value": 12,
+        "min": 1,
+        "max": 30,
+        "step": 1
+      },
+      {
+        "name": "editable",
+        "value": 9,
+        "min": 0,
+        "max": 30,
+        "step": 1
+      },
+      {
+        "name": "references",
+        "value": 8,
+        "min": 1,
+        "max": 30,
+        "step": 1
+      },
+      {
+        "name": "resolved",
+        "value": 7,
+        "min": 0,
+        "max": 30,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "equation_rate",
+        "min(editable,total)/total"
+      ],
+      [
+        "reference_rate",
+        "min(resolved,references)/references"
+      ]
+    ],
+    "explanation": {
+      "en": "Audit a controlled manuscript with total equations, editable equations, references and resolved references. Compute two separate fractions: structural equation preservation and valid cross-reference resolution. PDF rendering is an additional visual check, not part of either ratio.",
+      "ar": "دقق مقالًا مضبوطًا بعدد total معادلات، editable قابلة للتحرير، وreferences إحالات، وresolved صحيحة. احسب نسبتين منفصلتين لحفظ البنية وصحة الإحالات؛ العرض البصري في PDF فحص إضافي.",
+      "fa": "مقال کنترل‌شده با total معادله، editable قابل‌ویرایش، references ارجاع و resolved درست. دو نسبت جدا برای ساختار و ارجاع؛ نمایش PDF آزمون دیگری است.",
+      "ru": "Проверяйте рукопись: total формул, editable редактируемых, references ссылок, resolved корректных. Две отдельные доли; визуальный PDF — дополнительная проверка."
+    },
+    "limits": {
+      "en": "Counts are capped at totals in this lab; inspect actual equation objects and references, and publisher requirements.",
+      "ar": "تُقيد الأعداد بالإجمالي؛ افحص كائنات المعادلات والإحالات ومتطلبات الناشر.",
+      "fa": "شمارش محدود به کل است؛ اشیای واقعی و الزامات ناشر را بررسی کنید.",
+      "ru": "Числа ограничены итогами; проверяйте объекты, ссылки и правила издателя."
+    }
+  },
+  {
+    "slug": "kme",
+    "inputs": [
+      {
+        "name": "success",
+        "value": 730,
+        "min": 0,
+        "max": 1000,
+        "step": 10
+      },
+      {
+        "name": "n",
+        "value": 1000,
+        "min": 1000,
+        "max": 5000,
+        "step": 100
+      }
+    ],
+    "steps": [
+      [
+        "reliability",
+        "success/n"
+      ],
+      [
+        "mcse",
+        "sqrt(reliability*(1-reliability)/n)"
+      ],
+      [
+        "halfwidth",
+        "1.96*mcse"
+      ]
+    ],
+    "explanation": {
+      "en": "For n independent simulated stress–strength pairs, success counts X>Y. Each indicator is Bernoulli; its average estimates reliability, and its variance gives the Monte Carlo standard error. The approximate half-width is for Monte Carlo precision.",
+      "ar": "في n زوج إجهاد ومتانة مستقل، success عدد حالات X>Y. المؤشر Bernoulli ومتوسطه يقدر الموثوقية؛ من تباينه نستنتج الخطأ المعياري لمونت كارلو ونصف العرض التقريبي.",
+      "fa": "از n زوج مستقل، success شمار X>Y است. شاخص برنولی و میانگین آن برآورد قابلیت اطمینان و واریانس آن خطای مونت‌کارلو را می‌دهد.",
+      "ru": "Из n независимых пар success удовлетворяют X>Y. Индикатор Бернулли; среднее оценивает надёжность, дисперсия даёт MCSE."
+    },
+    "limits": {
+      "en": "Normal approximation can be poor near zero or one; this does not include fitted-parameter uncertainty.",
+      "ar": "التقريب الطبيعي ضعيف قرب صفر أو واحد ولا يتضمن عدم يقين المعلمات.",
+      "fa": "تقریب نرمال نزدیک صفر یا یک ضعیف است و عدم قطعیت پارامتر را ندارد.",
+      "ru": "Нормальная аппроксимация слаба у границ и не учитывает оценивание параметров."
+    }
+  },
+  {
+    "slug": "kwlccharts",
+    "inputs": [
+      {
+        "name": "alpha",
+        "value": 0.02,
+        "min": 0.005,
+        "max": 0.1,
+        "step": 0.005
+      },
+      {
+        "name": "b",
+        "value": 10000,
+        "min": 1000,
+        "max": 20000,
+        "step": 1000
+      }
+    ],
+    "steps": [
+      [
+        "lower_prob",
+        "alpha/2"
+      ],
+      [
+        "upper_prob",
+        "1-alpha/2"
+      ],
+      [
+        "tail_draws",
+        "b*lower_prob"
+      ],
+      [
+        "ideal_arl",
+        "1/alpha"
+      ]
+    ],
+    "explanation": {
+      "en": "Equal-tail allocation divides a nominal total alarm level alpha between both tails. With b bootstrap draws, b×alpha/2 is the expected tail count; small counts indicate noisy extreme quantile estimation. ARL is ideal only when achieved probability equals alpha.",
+      "ar": "يقسم التخصيص المتساوي alpha بين الذيلين. مع b تكرار bootstrap يكون العدد المتوقع في الذيل b×alpha/2؛ العدد الصغير يشير إلى عدم استقرار تقدير الكمية. ARL مثالي عندما يساوي الاحتمال الفعلي alpha.",
+      "fa": "تخصیص دو دُم برابر، alpha را نصف می‌کند. در b تکرار بوت‌استرپ تعداد مورد انتظار دُم b×alpha/2 است؛ کم بودن آن یعنی نوسان چندک حدی.",
+      "ru": "Распределите alpha поровну между хвостами. В b повторениях ожидается b×alpha/2 значений в хвосте; малое число означает шумную оценку."
+    },
+    "limits": {
+      "en": "Nominal quantile levels do not ensure the achieved false-alarm rate; use separate Phase II simulation.",
+      "ar": "مستويات الكميات الاسمية لا تضمن معدل الإنذار الفعلي؛ حاكِ المرحلة الثانية منفصلة.",
+      "fa": "سطوح اسمی نرخ واقعی را تضمین نمی‌کنند؛ فاز دوم مستقل.",
+      "ru": "Номинальные квантили не гарантируют фактическую частоту сигналов."
+    }
+  },
+  {
+    "slug": "latex2word",
+    "inputs": [
+      {
+        "name": "equations",
+        "value": 20,
+        "min": 1,
+        "max": 50,
+        "step": 1
+      },
+      {
+        "name": "editable",
+        "value": 17,
+        "min": 0,
+        "max": 50,
+        "step": 1
+      },
+      {
+        "name": "tables",
+        "value": 10,
+        "min": 1,
+        "max": 30,
+        "step": 1
+      },
+      {
+        "name": "native_tables",
+        "value": 8,
+        "min": 0,
+        "max": 30,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "equation_preservation",
+        "min(editable,equations)/equations"
+      ],
+      [
+        "table_preservation",
+        "min(native_tables,tables)/tables"
+      ],
+      [
+        "combined",
+        "(min(editable,equations)+min(native_tables,tables))/(equations+tables)"
+      ]
+    ],
+    "explanation": {
+      "en": "Count native editable equations and native Word tables against reference counts. Separate preservation rates prevent good table conversion from hiding failed equations; a combined count is only a simple structural summary.",
+      "ar": "عد المعادلات الأصلية القابلة للتحرير والجداول الأصلية في Word مقارنة بالمرجع. النسب المنفصلة تمنع نجاح الجداول من إخفاء فشل المعادلات؛ النسبة المجمعة ملخص بنيوي بسيط.",
+      "fa": "معادلات بومی قابل‌ویرایش و جدول‌های بومی Word را نسبت به مرجع بشمارید؛ نرخ جدا مانع پنهان شدن خطای معادله با موفقیت جدول می‌شود.",
+      "ru": "Считайте редактируемые формулы и нативные таблицы относительно эталона; отдельные доли не скрывают ошибки формул успехом таблиц."
+    },
+    "limits": {
+      "en": "This does not measure exact visual fidelity, text correctness or successful reference updates.",
+      "ar": "لا يقيس التطابق البصري أو صحة النص أو تحديث الإحالات.",
+      "fa": "همسانی بصری و صحت متن و ارجاع را نمی‌سنجد.",
+      "ru": "Не измеряет точность вёрстки, текста или обновления ссылок."
+    }
+  },
+  {
+    "slug": "lgbootstrapcontrolchart",
+    "inputs": [
+      {
+        "name": "r1",
+        "value": 8,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "r2",
+        "value": 10,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "r3",
+        "value": 14,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "r4",
+        "value": 20,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "mean",
+        "(r1+r2+r3+r4)/4"
+      ],
+      [
+        "sd",
+        "sqrt(((r1-mean)**2+(r2-mean)**2+(r3-mean)**2+(r4-mean)**2)/3)"
+      ],
+      [
+        "mcse",
+        "sd/2"
+      ]
+    ],
+    "explanation": {
+      "en": "Four independent fully observed run lengths give the sample mean, sample standard deviation with divisor three, and Monte Carlo standard error SD/√4. The variation between runs is not the same as uncertainty in their mean.",
+      "ar": "أربعة أطوال تشغيل مستقلة مرصودة بالكامل؛ احسب المتوسط والانحراف العيني بقاسم ثلاثة ثم الخطأ المعياري SD/√4. تشتت المسارات يختلف عن عدم يقين المتوسط.",
+      "fa": "چهار طول اجرای مستقل و کامل: میانگین، انحراف معیار نمونه با مخرج سه و خطای مونت‌کارلو SD/√4 را محاسبه کنید.",
+      "ru": "Четыре независимые полные длины: среднее, выборочное SD с делителем три и MCSE=SD/√4."
+    },
+    "limits": {
+      "en": "Four runs are only pedagogical; censoring requires explicit treatment, not deletion.",
+      "ar": "أربعة مسارات للتعليم فقط؛ الرقابة تحتاج معالجة لا حذفًا.",
+      "fa": "چهار اجرا آموزشی است؛ سانسور را حذف نکنید.",
+      "ru": "Четыре серии учебные; цензуру учитывайте явно."
+    }
+  },
+  {
+    "slug": "lr-fuzzy-quantile",
+    "inputs": [
+      {
+        "name": "alpha",
+        "value": 0.8,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "c",
+        "value": 8,
+        "min": 0,
+        "max": 20,
+        "step": 1
+      },
+      {
+        "name": "l",
+        "value": 2,
+        "min": 0,
+        "max": 8,
+        "step": 0.5
+      },
+      {
+        "name": "r",
+        "value": 5,
+        "min": 0,
+        "max": 8,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "left_endpoint",
+        "c-l*(1-alpha)"
+      ],
+      [
+        "right_endpoint",
+        "c+r*(1-alpha)"
+      ],
+      [
+        "midpoint",
+        "(left_endpoint+right_endpoint)/2"
+      ],
+      [
+        "asymmetry",
+        "midpoint-c"
+      ]
+    ],
+    "explanation": {
+      "en": "In the triangular special case of an LR number, invert the linear reference functions at membership alpha. The cut midpoint need not equal c when spreads differ; asymmetry measures that displacement.",
+      "ar": "في الحالة المثلثية الخاصة لعدد LR نعكس دالتي الشكل الخطيتين عند alpha. لا يلزم أن يساوي منتصف المقطع المركز c إذا اختلف الانتشاران؛ asymmetry يقيس الإزاحة.",
+      "fa": "در حالت مثلثی LR، توابع مرجع خطی در alpha وارون می‌شوند. نقطه میانی برش با گستردگی نامتقارن لزوماً c نیست.",
+      "ru": "В треугольном частном случае LR обратите линейные функции при alpha; середина среза не обязана быть c при разных разбросах."
+    },
+    "limits": {
+      "en": "Other LR shapes require their own inverse reference functions; membership is not probability.",
+      "ar": "تتطلب أشكال LR الأخرى معكوساتها الخاصة؛ الانتماء ليس احتمالًا.",
+      "fa": "اشکال دیگر LR وارون خاص خود را می‌خواهند؛ عضویت احتمال نیست.",
+      "ru": "Другие формы LR требуют своих обратных функций; принадлежность не вероятность."
+    }
+  },
+  {
+    "slug": "medsent",
+    "inputs": [
+      {
+        "name": "tp",
+        "value": 18,
+        "min": 1,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "fp",
+        "value": 6,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      },
+      {
+        "name": "fn",
+        "value": 12,
+        "min": 0,
+        "max": 100,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "precision",
+        "tp/(tp+fp)"
+      ],
+      [
+        "recall",
+        "tp/(tp+fn)"
+      ],
+      [
+        "f1",
+        "2*tp/(2*tp+fp+fn)"
+      ]
+    ],
+    "explanation": {
+      "en": "For one sentiment class, count true positives, false positives and false negatives. Derive F1 by substituting precision and recall into their harmonic mean; accuracy and macro F1 require additional class information.",
+      "ar": "لفئة شعورية واحدة، عد الإيجابيات الصحيحة والخاطئة والمفقودة. اشتق F1 بالتعويض عن precision وrecall في المتوسط التوافقي؛ يلزم معلومات بقية الفئات لحساب الدقة الكلية وmacro F1.",
+      "fa": "برای یک کلاس احساس، tp، fp و fn را بشمارید؛ F1 از میانگین هارمونیک precision و recall به‌دست می‌آید؛ معیار کل به کلاس‌های دیگر نیاز دارد.",
+      "ru": "Для одного класса тональности считайте tp, fp, fn. F1 — гармоническое среднее precision и recall; общая accuracy и macro F1 требуют других классов."
+    },
+    "limits": {
+      "en": "Review sentiment is not evidence of medical efficacy.",
+      "ar": "مشاعر المراجعات ليست دليلًا على فعالية الدواء.",
+      "fa": "احساس نظرها مدرک اثربخشی دارو نیست.",
+      "ru": "Тональность отзывов не доказывает эффективность лечения."
+    }
+  },
+  {
+    "slug": "model-pruning",
+    "inputs": [
+      {
+        "name": "inputs",
+        "value": 100,
+        "min": 10,
+        "max": 300,
+        "step": 10
+      },
+      {
+        "name": "hidden",
+        "value": 120,
+        "min": 10,
+        "max": 200,
+        "step": 10
+      },
+      {
+        "name": "remaining",
+        "value": 90,
+        "min": 5,
+        "max": 200,
+        "step": 5
+      },
+      {
+        "name": "outputs",
+        "value": 10,
+        "min": 1,
+        "max": 30,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "kept",
+        "min(hidden,remaining)"
+      ],
+      [
+        "original_params",
+        "(inputs+1)*hidden+(hidden+1)*outputs"
+      ],
+      [
+        "reduced_params",
+        "(inputs+1)*kept+(kept+1)*outputs"
+      ],
+      [
+        "retained",
+        "reduced_params/original_params"
+      ]
+    ],
+    "explanation": {
+      "en": "For a dense input-hidden-output network with biases, count parameters in both layers. Removing hidden units removes incoming and outgoing connections plus hidden biases. Compare the remaining parameter fraction to the fraction of hidden units.",
+      "ar": "لشبكة كثيفة من دخل وطبقة مخفية وخرج مع انحيازات، عد معلمات الطبقتين. حذف الوحدات المخفية يحذف الوصلات الداخلة والخارجة وانحيازاتها؛ قارن نسبة المعلمات بنسبة الوحدات.",
+      "fa": "شبکه ورودی-پنهان-خروجی متراکم با بایاس: پارامتر دو لایه را بشمارید؛ حذف واحد اتصالات ورودی و خروجی و بایاس آن را حذف می‌کند.",
+      "ru": "Полносвязная сеть с входом, скрытым и выходным слоями и смещениями: посчитайте параметры двух слоёв; удаление нейронов убирает входящие/исходящие связи и смещения."
+    },
+    "limits": {
+      "en": "Actual latency, predictive quality and sparse storage require measurement. remaining is capped at hidden.",
+      "ar": "يلزم قياس الزمن والجودة والتخزين؛ remaining مقيد بعدد hidden.",
+      "fa": "زمان و کیفیت و ذخیره نیاز به اندازه‌گیری دارند؛ remaining محدود به hidden است.",
+      "ru": "Задержка, качество и хранение измеряются отдельно; remaining ограничено hidden."
+    }
+  },
+  {
+    "slug": "neural-distribution-transformation",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 1,
+        "min": -3,
+        "max": 3,
+        "step": 0.25
+      },
+      {
+        "name": "mu",
+        "value": 0,
+        "min": -2,
+        "max": 2,
+        "step": 0.25
+      },
+      {
+        "name": "sigma",
+        "value": 1,
+        "min": 0.25,
+        "max": 2,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "linear_quantile",
+        "mu+sigma*x"
+      ],
+      [
+        "target",
+        "exp(linear_quantile)"
+      ],
+      [
+        "derivative",
+        "sigma*target"
+      ]
+    ],
+    "explanation": {
+      "en": "If X is standard normal and Y is lognormal(mu,sigma), their quantile transport is exp(mu+sigma X). The derivative is sigma times the target, strictly positive for sigma>0; this provides an exact analytic benchmark for a monotone approximation.",
+      "ar": "إذا X طبيعي معياري وY لوغاريتمي طبيعي (mu,sigma)، فمطابقة الكميات exp(mu+sigma X). مشتقتها sigma مضروبة بالناتج وموجبة؛ هذا مرجع تحليلي لتقريب رتيب.",
+      "fa": "اگر X نرمال استاندارد و Y لگ‌نرمال باشد، انتقال چندک exp(mu+sigma X) است؛ مشتق sigma×هدف مثبت است و مرجع تحلیلی تقریب یکنواخت.",
+      "ru": "Для стандартной нормали X и логнормали Y перенос квантилей exp(mu+sigma X); производная sigma×результат положительна."
+    },
+    "limits": {
+      "en": "This is an exact reference for this pair, not a fitted neural network or arbitrary tail guarantee.",
+      "ar": "هذا مرجع دقيق لهذين القانونين لا شبكة ملائمة أو ضمان ذيل عام.",
+      "fa": "مرجع دقیق این زوج است نه شبکه برازش‌شده یا تضمین دُم.",
+      "ru": "Точный эталон для пары, не обученная сеть и не гарантия хвостов."
+    }
+  },
+  {
+    "slug": "nuclear-mass-peel-cqr",
+    "inputs": [
+      {
+        "name": "correction",
+        "value": 1.2,
+        "min": 0,
+        "max": 5,
+        "step": 0.1
+      },
+      {
+        "name": "lower",
+        "value": 25,
+        "min": 10,
+        "max": 30,
+        "step": 1
+      },
+      {
+        "name": "width",
+        "value": 5,
+        "min": 1,
+        "max": 10,
+        "step": 1
+      },
+      {
+        "name": "observed",
+        "value": 31,
+        "min": 10,
+        "max": 50,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "lo",
+        "lower-correction"
+      ],
+      [
+        "hi",
+        "lower+width+correction"
+      ],
+      [
+        "new_width",
+        "hi-lo"
+      ],
+      [
+        "covered",
+        "1 if lo<=observed and observed<=hi else 0"
+      ]
+    ],
+    "explanation": {
+      "en": "Represent raw interval as lower and width. A nonnegative calibration correction expands each endpoint by the same amount, increasing width by twice the correction. Compare an illustrative observed value to both adjusted bounds.",
+      "ar": "مثل الفترة الأولية بحد أدنى lower وعرض width. التصحيح غير السالب يوسع الطرفين بالتساوي فيزيد العرض بضعف التصحيح. قارن القيمة observed بالحدين المعدلين.",
+      "fa": "بازه اولیه با lower و width است. تصحیح نامنفی هر دو کران را گسترش می‌دهد؛ پهنا دو برابر تصحیح افزایش می‌یابد. مشاهده را مقایسه کنید.",
+      "ru": "Исходный интервал задан lower и width. Неотрицательная поправка расширяет обе границы, увеличивая ширину на удвоенную поправку. Сравните наблюдение."
+    },
+    "limits": {
+      "en": "Numbers are hypothetical, not nuclear mass measurements. Conformal coverage under time shift is not guaranteed.",
+      "ar": "الأعداد افتراضية لا قياسات نووية؛ التغطية تحت تغير زمني غير مضمونة.",
+      "fa": "اعداد فرضی‌اند نه جرم هسته؛ پوشش با تغییر زمانی تضمین نیست.",
+      "ru": "Числа условные, не массы ядер; покрытие при временном сдвиге не гарантировано."
+    }
+  },
+  {
+    "slug": "rremotesensing",
+    "inputs": [
+      {
+        "name": "valid",
+        "value": 2000,
+        "min": 1000,
+        "max": 5000,
+        "step": 100
+      },
+      {
+        "name": "before",
+        "value": 500,
+        "min": 0,
+        "max": 1000,
+        "step": 50
+      },
+      {
+        "name": "after",
+        "value": 620,
+        "min": 0,
+        "max": 1000,
+        "step": 20
+      },
+      {
+        "name": "pixel_m",
+        "value": 10,
+        "min": 10,
+        "max": 30,
+        "step": 10
+      }
+    ],
+    "steps": [
+      [
+        "area_before",
+        "before*pixel_m**2/10000"
+      ],
+      [
+        "area_after",
+        "after*pixel_m**2/10000"
+      ],
+      [
+        "share_change",
+        "100*(after-before)/valid"
+      ],
+      [
+        "hectare_change",
+        "area_after-area_before"
+      ]
+    ],
+    "explanation": {
+      "en": "Assume square equal-area pixels in a projected coordinate system. Multiply class counts by squared pixel size; divide square metres by 10,000 to get hectares. Divide net changed count by the common valid footprint for percentage-point change.",
+      "ar": "نفترض بكسلات مربعة متساوية المساحة في إسقاط مناسب. اضرب أعداد الصنف في مربع حجم البكسل واقسم المتر المربع على 10000 للهكتار؛ اقسم صافي التغير على البصمة المشتركة للنقاط المئوية.",
+      "fa": "پیکسل مربعی هم‌مساحت در تصویر مناسب؛ شمار کلاس × مربع اندازه، تقسیم بر 10000 هکتار؛ اختلاف بر سطح معتبر مشترک واحد درصد.",
+      "ru": "Квадратные равноплощадные пиксели в проекции: число×размер²/10000 гектаров; изменение доли относительно общей маски."
+    },
+    "limits": {
+      "en": "Different masks, projections, clouds or classification errors invalidate a naive area comparison.",
+      "ar": "اختلاف الأقنعة والإسقاط والسحب وأخطاء التصنيف يفسد المقارنة الساذجة.",
+      "fa": "ماسک، تصویر، ابر و خطای طبقه‌بندی مقایسه ساده را مخدوش می‌کند.",
+      "ru": "Разные маски, проекции, облака и ошибки нарушают сравнение."
+    }
+  },
+  {
+    "slug": "sbmmod",
+    "inputs": [
+      {
+        "name": "work",
+        "value": 72,
+        "min": 24,
+        "max": 120,
+        "step": 4
+      },
+      {
+        "name": "span",
+        "value": 24,
+        "min": 4,
+        "max": 24,
+        "step": 4
+      },
+      {
+        "name": "workers",
+        "value": 4,
+        "min": 1,
+        "max": 16,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "ideal_time",
+        "max(span,work/workers)"
+      ],
+      [
+        "speedup_bound",
+        "work/ideal_time"
+      ],
+      [
+        "parallelism",
+        "work/span"
+      ]
+    ],
+    "explanation": {
+      "en": "A dependency DAG has total work and span (critical path). With workers processors, latency is at least both work/workers and span. Their maximum gives a lower time bound, and work divided by it gives an upper speedup bound.",
+      "ar": "لرسم DAG عمل كلي work ومسار حرج span. مع workers معالجات، الزمن لا يقل عن العمل/المعالجات ولا عن المسار الحرج. أكبرهما حد أدنى للزمن ومنه حد أعلى للتسريع.",
+      "fa": "DAG با کار work و مسیر span؛ زمان با workers پردازنده حداقل work/workers و span است؛ بیشینه کران زمان و نسبت کار کران شتاب.",
+      "ru": "DAG с работой work и span. При workers процессорах время не меньше work/workers и span; максимум даёт нижнюю границу."
+    },
+    "limits": {
+      "en": "Graph partition quality and measured compilation/runtime must still be validated.",
+      "ar": "يجب التحقق من جودة التقسيم وزمن البناء والتنفيذ الفعلي.",
+      "fa": "کیفیت افراز و زمان واقعی ساخت و اجرا باید بررسی شود.",
+      "ru": "Качество разбиения и фактическое время требуют проверки."
+    }
+  },
+  {
+    "slug": "seqgrow",
+    "inputs": [
+      {
+        "name": "alpha",
+        "value": 0.015,
+        "min": 0.005,
+        "max": 0.05,
+        "step": 0.005
+      },
+      {
+        "name": "p1",
+        "value": 0.012,
+        "min": 0,
+        "max": 0.05,
+        "step": 0.001
+      },
+      {
+        "name": "p2",
+        "value": 0.025,
+        "min": 0,
+        "max": 0.05,
+        "step": 0.001
+      },
+      {
+        "name": "p3",
+        "value": 0.004,
+        "min": 0,
+        "max": 0.05,
+        "step": 0.001
+      }
+    ],
+    "steps": [
+      [
+        "r1",
+        "1 if p1<=alpha else 0"
+      ],
+      [
+        "r2",
+        "1 if p2<=alpha/3 else 0"
+      ],
+      [
+        "r3",
+        "1 if p3<=alpha*2/3 else 0"
+      ],
+      [
+        "selected",
+        "r1+r2+r3"
+      ]
+    ],
+    "explanation": {
+      "en": "This illustrative three-step schedule allocates thresholds α, α/3 and 2α/3; compare each p-value with its own threshold. It explains threshold-dependent decisions but is not a LORD update or a claimed FDR procedure.",
+      "ar": "جدول تعليمي من ثلاث عتبات α وα/3 و2α/3؛ قارن كل p بعتبتها. يوضح القرار المعتمد على العتبة، لكنه ليس تحديث LORD أو إجراءً يضمن FDR.",
+      "fa": "برنامه آموزشی آستانه‌های α، α/3 و 2α/3؛ هر p را با آستانه خود بسنجید؛ این LORD یا تضمین FDR نیست.",
+      "ru": "Учебный график порогов α, α/3, 2α/3; сравните каждое p со своим порогом. Это не обновление LORD и не гарантия FDR."
+    },
+    "limits": {
+      "en": "Use the actual documented online updating rule and valid p-values for research inference.",
+      "ar": "للاستدلال البحثي استخدم قاعدة التحديث الفعلية وقيم p الصالحة.",
+      "fa": "برای استنباط از قاعده واقعی و p معتبر استفاده کنید.",
+      "ru": "Для вывода используйте документированное обновление и валидные p."
+    }
+  },
+  {
+    "slug": "shapenovelty",
+    "inputs": [
+      {
+        "name": "rho",
+        "value": 0.875,
+        "min": 0,
+        "max": 1,
+        "step": 0.025
+      }
+    ],
+    "steps": [
+      [
+        "squared_distance",
+        "2*(1-rho)"
+      ],
+      [
+        "distance",
+        "sqrt(squared_distance)"
+      ]
+    ],
+    "explanation": {
+      "en": "For standardized quantile functions with unit squared norm, expand the squared distance: two unit norms minus twice their inner product rho. Taking the square root gives the shape distance. Correlation one gives distance zero under these assumptions.",
+      "ar": "لدالتي كميات موحدتين معيار كل منهما التربيعي واحد، وسّع مربع المسافة: مجموع المعيارين ناقص ضعف الجداء الداخلي rho. الجذر يعطي مسافة الشكل؛ عند ارتباط واحد المسافة صفر.",
+      "fa": "برای توابع چندک استاندارد با نرم مربعی واحد، مربع فاصله 2 منهای دو برابر ضرب داخلی rho است؛ جذر فاصله شکل را می‌دهد.",
+      "ru": "Для стандартизованных квантильных функций единичной нормы квадрат расстояния равен 2 минус удвоенное скалярное произведение rho; корень даёт расстояние."
+    },
+    "limits": {
+      "en": "The grid, finite moments and catalogue limits matter. Pairwise distance does not establish family novelty.",
+      "ar": "تؤثر الشبكة والعزوم المنتهية والفهرس؛ لا تثبت المسافة الزوجية جدة العائلة.",
+      "fa": "شبکه، گشتاور متناهی و فهرست مهم‌اند؛ فاصله زوجی نوآوری خانواده نیست.",
+      "ru": "Важны сетка, конечные моменты и каталог; попарная мера не доказывает новизну."
+    }
+  },
+  {
+    "slug": "sismic-v1",
+    "inputs": [
+      {
+        "name": "m1",
+        "value": 2.8,
+        "min": 1,
+        "max": 6,
+        "step": 0.1
+      },
+      {
+        "name": "m2",
+        "value": 3.1,
+        "min": 1,
+        "max": 6,
+        "step": 0.1
+      },
+      {
+        "name": "m3",
+        "value": 3.1,
+        "min": 1,
+        "max": 6,
+        "step": 0.1
+      },
+      {
+        "name": "m4",
+        "value": 3.6,
+        "min": 1,
+        "max": 6,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "record1",
+        "1"
+      ],
+      [
+        "record2",
+        "1 if m2>m1 else 0"
+      ],
+      [
+        "record3",
+        "1 if m3>max(m1,m2) else 0"
+      ],
+      [
+        "record4",
+        "1 if m4>max(m1,m2,m3) else 0"
+      ],
+      [
+        "total",
+        "record1+record2+record3+record4"
+      ]
+    ],
+    "explanation": {
+      "en": "Scan magnitudes in chronological order, retaining the largest past value. Each record indicator equals one only for strict exceedance; ties are not records. Summing indicators counts the records.",
+      "ar": "امسح المقادير بالترتيب الزمني مع حفظ أكبر قيمة سابقة. مؤشر السجل واحد فقط عند تجاوز صارم؛ التعادل لا يحسب. مجموع المؤشرات عدد السجلات.",
+      "fa": "بزرگی‌ها را زمانی پیمایش و بیشینه قبلی را حفظ کنید؛ فقط تجاوز سخت رکورد است. مجموع شاخص‌ها تعداد رکورد.",
+      "ru": "Просматривайте магнитуды по времени, храните прошлый максимум. Только строгое превышение — рекорд; сумма индикаторов даёт число."
+    },
+    "limits": {
+      "en": "A historical catalogue needs completeness checks; this is not an earthquake forecast.",
+      "ar": "يحتاج الفهرس التاريخي إلى تحقق الاكتمال؛ ليس توقعًا لزلزال.",
+      "fa": "کاتالوگ تاریخی نیاز به بررسی کامل‌بودن دارد؛ پیش‌بینی نیست.",
+      "ru": "Каталог требует проверки полноты; это не прогноз землетрясения."
+    }
+  },
+  {
+    "slug": "srf-s2",
+    "inputs": [
+      {
+        "name": "rho1",
+        "value": 0.1,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "rho2",
+        "value": 0.3,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "rho3",
+        "value": 0.6,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "w2",
+        "value": 2,
+        "min": 0,
+        "max": 5,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "weighted_sum",
+        "rho1+w2*rho2+rho3"
+      ],
+      [
+        "weight_total",
+        "2+w2"
+      ],
+      [
+        "band",
+        "weighted_sum/weight_total"
+      ]
+    ],
+    "explanation": {
+      "en": "Use three equal-width wavelength bins and response weights 1,w2,1. The band reflectance is the response-weighted mean, not the ordinary mean unless weights are equal. The discrete formula approximates the ratio of spectral integrals.",
+      "ar": "استخدم ثلاث خلايا طيفية متساوية العرض وأوزان 1,w2,1. انعكاس النطاق متوسط موزون لا حسابي إلا إذا تساوت الأوزان؛ الصيغة المتقطعة تقرب نسبة التكاملات الطيفية.",
+      "fa": "سه بازه طول موج هم‌عرض و وزن‌های 1,w2,1. بازتاب باند میانگین وزنی است؛ تقریب گسسته نسبت انتگرال‌های طیفی.",
+      "ru": "Три равных спектральных интервала и веса 1,w2,1. Отражение — взвешенное среднее, дискретная аппроксимация отношения интегралов."
+    },
+    "limits": {
+      "en": "For unequal wavelength spacing, include quadrature weights and verify spectral overlap.",
+      "ar": "عند تباعد غير متساوٍ أدخل أوزان التكامل وتحقق من التداخل الطيفي.",
+      "fa": "برای گام نامساوی وزن انتگرال و همپوشانی را بررسی کنید.",
+      "ru": "При неравном шаге учтите квадратурные веса и перекрытие."
+    }
+  },
+  {
+    "slug": "statistical-repository",
+    "inputs": [
+      {
+        "name": "n",
+        "value": 100,
+        "min": 20,
+        "max": 500,
+        "step": 10
+      },
+      {
+        "name": "success",
+        "value": 75,
+        "min": 0,
+        "max": 100,
+        "step": 5
+      },
+      {
+        "name": "lower",
+        "value": 0.1,
+        "min": 0,
+        "max": 0.5,
+        "step": 0.05
+      },
+      {
+        "name": "upper",
+        "value": 0.9,
+        "min": 0.5,
+        "max": 1,
+        "step": 0.05
+      }
+    ],
+    "steps": [
+      [
+        "proportion",
+        "success/n"
+      ],
+      [
+        "se",
+        "sqrt(proportion*(1-proportion)/n)"
+      ],
+      [
+        "range_width",
+        "upper-lower"
+      ]
+    ],
+    "explanation": {
+      "en": "A statistical workflow starts by identifying the target. For binary success data, estimate the proportion and its sampling SE. Separately, a continuous bounded observation interval has a width; its likelihood is not a binomial success count. The target determines which project is relevant.",
+      "ar": "ابدأ بتحديد الكمية: لبيانات النجاح الثنائية قدر النسبة وخطأها المعياري. منفصلًا، فترة مشاهدة مستمرة محصورة لها عرض، وإمكانها ليس عد نجاحات ثنائيًا. الهدف يحدد الحزمة المناسبة.",
+      "fa": "ابتدا کمیت هدف: برای موفقیت دودویی نسبت و SE؛ جداگانه بازه مشاهده پیوسته پهنا دارد و درستنمایی دوجمله‌ای نیست. هدف شاخه را تعیین می‌کند.",
+      "ru": "Сначала определите величину: для бинарных исходов доля и SE; отдельно ширина интервала непрерывного наблюдения, не биномиальное правдоподобие."
+    },
+    "limits": {
+      "en": "Use success≤n; choose appropriate support, sampling assumptions and package before fitting.",
+      "ar": "اشترط success≤n وحدد الحامل والمعاينة والحزمة قبل الملاءمة.",
+      "fa": "success≤n؛ دامنه، فرض نمونه‌گیری و بسته را پیش از برازش تعیین کنید.",
+      "ru": "success≤n; сначала выберите область, предпосылки и пакет."
+    }
+  },
+  {
+    "slug": "stresssystems",
+    "inputs": [
+      {
+        "name": "r1",
+        "value": 0.8,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "r2",
+        "value": 0.9,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "r3",
+        "value": 0.85,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      }
+    ],
+    "steps": [
+      [
+        "series",
+        "r1*r2*r3"
+      ],
+      [
+        "parallel",
+        "1-(1-r1)*(1-r2)*(1-r3)"
+      ],
+      [
+        "two_of_three",
+        "r1*r2*(1-r3)+r1*(1-r2)*r3+(1-r1)*r2*r3+series"
+      ]
+    ],
+    "explanation": {
+      "en": "For independent components, a series system needs all three, a parallel system needs at least one, and a two-of-three system succeeds when exactly two or all three succeed. Enumerate mutually exclusive success configurations and sum their products.",
+      "ar": "لثلاثة عناصر مستقلة، يحتاج النظام التسلسلي الجميع، والمتوازي واحدًا على الأقل، ونظام اثنين من ثلاثة نجاح اثنين أو الجميع. عد الحالات المتنافية واجمع جداءات احتمالاتها.",
+      "fa": "برای سه جزء مستقل، سری همه، موازی حداقل یکی و دو از سه دقیقاً دو یا سه موفقیت را می‌خواهد؛ حالت‌های ناسازگار را جمع کنید.",
+      "ru": "Для независимых элементов серия требует всех, параллель — хотя бы одного, 2 из 3 — ровно два или три. Суммируйте несовместимые конфигурации."
+    },
+    "limits": {
+      "en": "Shared loads and dependence invalidate the product calculation unless conditional independence is justified.",
+      "ar": "الحمل المشترك والتبعية يفسدان الجداء ما لم يبرر الاستقلال المناسب.",
+      "fa": "بار مشترک و وابستگی حاصل‌ضرب را نامعتبر می‌کند.",
+      "ru": "Общая нагрузка и зависимость нарушают произведения."
+    }
+  },
+  {
+    "slug": "sup-score-growth",
+    "inputs": [
+      {
+        "name": "b",
+        "value": 999,
+        "min": 99,
+        "max": 1999,
+        "step": 100
+      },
+      {
+        "name": "exceed",
+        "value": 24,
+        "min": 0,
+        "max": 99,
+        "step": 1
+      },
+      {
+        "name": "alpha",
+        "value": 0.05,
+        "min": 0.01,
+        "max": 0.1,
+        "step": 0.01
+      }
+    ],
+    "steps": [
+      [
+        "p",
+        "(1+exceed)/(b+1)"
+      ],
+      [
+        "resolution",
+        "1/(b+1)"
+      ],
+      [
+        "reject",
+        "1 if p<=alpha else 0"
+      ]
+    ],
+    "explanation": {
+      "en": "In an exchangeable Monte Carlo calibration with b null maxima, exceed counts maxima at least as large as the observed one. Add one to numerator and denominator to avoid zero p-values; compare to alpha and note the grid resolution.",
+      "ar": "في معايرة مونت كارلو قابلة للتبادل مع b قيم عظمى تحت العدم، exceed عدد ما لا يقل عن المشاهد. أضف واحدًا للبسط والمقام لتجنب p صفر، ثم قارن بـalpha ولاحظ دقة الشبكة.",
+      "fa": "در کالیبراسیون مونت‌کارلو تبادل‌پذیر با b بیشینه صفر، exceed شمار حداقل برابر مشاهده؛ یک به صورت و مخرج اضافه و با alpha مقایسه کنید.",
+      "ru": "При обменной Monte Carlo калибровке b нулевых максимумов exceed не меньше наблюдаемого. Добавьте один к числителю и знаменателю; сравните с alpha."
+    },
+    "limits": {
+      "en": "A multiplier bootstrap is approximate; the correction alone does not guarantee exact calibration. Repeat the full search in each draw.",
+      "ar": "البوتستراب المضاعف تقريبي؛ التصحيح وحده لا يضمن المعايرة الدقيقة. أعد البحث كاملًا في كل تكرار.",
+      "fa": "بوت‌استرپ مضاعف تقریبی است؛ تصحیح به تنهایی دقت را تضمین نمی‌کند.",
+      "ru": "Множительный бутстрэп приближённый; поправка не гарантирует точность. Повторяйте весь поиск."
+    }
+  },
+  {
+    "slug": "tpl-grl-ss-model",
+    "inputs": [
+      {
+        "name": "prob",
+        "value": 0.8,
+        "min": 0,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "k",
+        "value": 3,
+        "min": 1,
+        "max": 12,
+        "step": 1
+      }
+    ],
+    "steps": [
+      [
+        "conditional",
+        "prob**k"
+      ],
+      [
+        "single",
+        "prob"
+      ],
+      [
+        "difference",
+        "single-conditional"
+      ]
+    ],
+    "explanation": {
+      "en": "At a fixed strength x, let prob=F_Y(x). For k conditionally independent loads, the event that all fall below x is an intersection with probability prob^k. Compare single-load and multiple-load risks before integrating over random strength.",
+      "ar": "عند متانة ثابتة x، prob=F_Y(x). لأحمال k مستقلة شرطيًا، حدث انخفاض الجميع عن x تقاطع احتماله prob^k. قارن الحمل الواحد والمتعدد قبل التكامل على المتانة العشوائية.",
+      "fa": "در استحکام ثابت x، prob=F_Y(x)؛ k بار مستقل شرطی احتمال تقاطع prob^k دارد. سپس باید روی استحکام تصادفی میانگین گرفت.",
+      "ru": "При фиксированной прочности x prob=F_Y(x); пересечение k условно независимых нагрузок имеет вероятность prob^k."
+    },
+    "limits": {
+      "en": "Unconditional reliability is E[F_Y(X)^k], generally not E[F_Y(X)]^k.",
+      "ar": "الموثوقية غير الشرطية E[F_Y(X)^k] لا تساوي عمومًا قوة المتوسط.",
+      "fa": "قابلیت اطمینان نامشروط امید توان است نه توان امید.",
+      "ru": "Безусловная надёжность — ожидание степени, не степень ожидания."
+    }
+  },
+  {
+    "slug": "uniti-python",
+    "inputs": [
+      {
+        "name": "lo_cdf",
+        "value": 0.2,
+        "min": 0,
+        "max": 0.5,
+        "step": 0.05
+      },
+      {
+        "name": "hi_cdf",
+        "value": 0.6,
+        "min": 0.55,
+        "max": 1,
+        "step": 0.05
+      },
+      {
+        "name": "point_density",
+        "value": 1.8,
+        "min": 0.1,
+        "max": 5,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "interval_prob",
+        "hi_cdf-lo_cdf"
+      ],
+      [
+        "log_interval",
+        "log(interval_prob)"
+      ],
+      [
+        "log_exact",
+        "log(point_density)"
+      ]
+    ],
+    "explanation": {
+      "en": "For a continuous bounded variable, interval censoring contributes F(b)−F(a) to likelihood, whereas an exact observation contributes f(y). Take logarithms separately; the two terms correspond to different observation mechanisms.",
+      "ar": "لمتغير مستمر محصور، الرقابة الفترية تساهم بـF(b)−F(a) في الإمكان، بينما المشاهدة الدقيقة تساهم بـf(y). خذ اللوغاريتم منفصلًا؛ كل حد يمثل آلية رصد مختلفة.",
+      "fa": "برای متغیر پیوسته محدود، سانسور بازه‌ای F(b)−F(a) و مشاهده دقیق f(y) به درستنمایی می‌دهد. لگاریتم را جدا حساب کنید.",
+      "ru": "Для непрерывной ограниченной величины интервал даёт F(b)−F(a), точное наблюдение f(y). Логарифмы соответствуют разным механизмам наблюдения."
+    },
+    "limits": {
+      "en": "Do not compare these two values as competing model likelihoods on identical data; they describe different observations.",
+      "ar": "لا تقارن القيمتين كإمكانين لنموذجين على البيانات نفسها؛ آليتا المشاهدة مختلفتان.",
+      "fa": "این دو مقدار درستنمایی رقیب روی داده یکسان نیستند.",
+      "ru": "Не сравнивайте их как правдоподобия конкурентов на одних данных."
+    }
+  },
+  {
+    "slug": "unittrans",
+    "inputs": [
+      {
+        "name": "x",
+        "value": 3,
+        "min": 0.1,
+        "max": 20,
+        "step": 0.1
+      }
+    ],
+    "steps": [
+      [
+        "y",
+        "1/(1+x)"
+      ],
+      [
+        "inverse",
+        "1/y-1"
+      ],
+      [
+        "abs_derivative",
+        "1/(1+x)**2"
+      ]
+    ],
+    "explanation": {
+      "en": "For a positive x, the decreasing rational map sends x to y in (0,1). Algebraically solve y(1+x)=1 for x; differentiate the forward map to obtain the absolute slope. The inverse must recover the original input.",
+      "ar": "لمتغير موجب x، التحويل الكسري المتناقص يعطي y داخل (0،1). حل y(1+x)=1 لإيجاد x، واشتق التحويل لحساب الميل المطلق. المعكوس يعيد المدخل.",
+      "fa": "برای x مثبت، تبدیل کسری نزولی y در (0,1) می‌دهد. معادله را برای x حل و قدرمطلق مشتق را بیابید؛ وارون باید ورودی را بازگرداند.",
+      "ru": "Для x>0 убывающее дробное отображение даёт y в (0,1). Решите y(1+x)=1 и продифференцируйте; обратное восстанавливает вход."
+    },
+    "limits": {
+      "en": "Exact zero/one observations require an explicit boundary model or justified handling.",
+      "ar": "قيم الصفر والواحد الدقيقة تتطلب معالجة حدود مبررة.",
+      "fa": "صفر و یک دقیق مدل مرزی یا توجیه می‌خواهند.",
+      "ru": "Точные 0 и 1 требуют модели границ."
+    }
+  },
+  {
+    "slug": "unittransformdist",
+    "inputs": [
+      {
+        "name": "y",
+        "value": 0.5,
+        "min": 0.05,
+        "max": 0.95,
+        "step": 0.05
+      },
+      {
+        "name": "rate",
+        "value": 1,
+        "min": 0.25,
+        "max": 3,
+        "step": 0.25
+      }
+    ],
+    "steps": [
+      [
+        "inverse",
+        "1/y-1"
+      ],
+      [
+        "survival",
+        "exp(-rate*inverse)"
+      ],
+      [
+        "baseline_pdf",
+        "rate*survival"
+      ],
+      [
+        "transformed_pdf",
+        "baseline_pdf/y**2"
+      ]
+    ],
+    "explanation": {
+      "en": "Choose an exponential baseline with rate λ=rate. Since the transform decreases, G(y)=P(X≥1/y−1)=exp(−λ(1/y−1)). Differentiate G or apply the absolute inverse Jacobian 1/y² to obtain the new density.",
+      "ar": "اختر أساسًا أسيًا بمعلمة rate=λ. بسبب تناقص التحويل، G(y)=P(X≥1/y−1)=exp(−λ(1/y−1)). اشتق G أو اضرب كثافة الأساس في جاكوبي المعكوس 1/y².",
+      "fa": "پایه نمایی با نرخ λ: چون تبدیل نزولی است G(y)=exp(−λ(1/y−1)). مشتق G یا ژاکوبین وارون 1/y² چگالی را می‌دهد.",
+      "ru": "Экспоненциальная база с λ: из убывания G(y)=exp(−λ(1/y−1)); производная или якобиан 1/y² даёт плотность."
+    },
+    "limits": {
+      "en": "This is a specific illustrative baseline; verify normalization and endpoint limits for any other law.",
+      "ar": "هذا أساس تعليمي محدد؛ تحقق من التطبيع والنهايات لأي قانون آخر.",
+      "fa": "پایه آموزشی خاص است؛ نرمال‌سازی و حدود دیگر قوانین را بررسی کنید.",
+      "ru": "Это учебная база; проверяйте нормировку и границы других законов."
+    }
+  },
+  {
+    "slug": "xgamma",
+    "inputs": [
+      {
+        "name": "k1",
+        "value": 2,
+        "min": 1,
+        "max": 10,
+        "step": 1
+      },
+      {
+        "name": "ll1",
+        "value": -40,
+        "min": -100,
+        "max": -10,
+        "step": 1
+      },
+      {
+        "name": "k2",
+        "value": 4,
+        "min": 1,
+        "max": 10,
+        "step": 1
+      },
+      {
+        "name": "ll2",
+        "value": -38,
+        "min": -100,
+        "max": -10,
+        "step": 1
+      },
+      {
+        "name": "n",
+        "value": 100,
+        "min": 20,
+        "max": 500,
+        "step": 10
+      }
+    ],
+    "steps": [
+      [
+        "aic1",
+        "2*k1-2*ll1"
+      ],
+      [
+        "aic2",
+        "2*k2-2*ll2"
+      ],
+      [
+        "bic1",
+        "k1*log(n)-2*ll1"
+      ],
+      [
+        "bic2",
+        "k2*log(n)-2*ll2"
+      ]
+    ],
+    "explanation": {
+      "en": "For two candidate distributions fitted to exactly the same data, AIC penalizes twice the parameter count while BIC penalizes count times log n. Lower values are preferred by each criterion. Compare how penalties affect the likelihood improvement.",
+      "ar": "لتوزيعين ملائمين للبيانات نفسها، يعاقب AIC بضعف عدد المعلمات، وBIC بعددها مضروبًا في log n. القيمة الأقل مفضلة وفق المعيار؛ قارن أثر العقوبة مقابل تحسن الإمكان.",
+      "fa": "برای دو توزیع روی داده یکسان، جریمه AIC دو برابر پارامتر و BIC تعداد × log n است. مقدار کمتر مطلوب‌تر است.",
+      "ru": "Для двух законов на одних данных штраф AIC равен 2k, BIC — k log n; меньший критерий предпочтителен."
+    },
+    "limits": {
+      "en": "AIC/BIC do not establish a true distribution; support, censoring and likelihood conventions must agree.",
+      "ar": "لا يثبت AIC/BIC القانون الحقيقي؛ يجب توحيد الحامل والرقابة وتعريف الإمكان.",
+      "fa": "AIC/BIC قانون حقیقی را ثابت نمی‌کند؛ دامنه و سانسور یکسان.",
+      "ru": "AIC/BIC не доказывают истинный закон; область и правдоподобие должны совпадать."
+    }
+  },
+  {
+    "slug": "xgd",
+    "inputs": [
+      {
+        "name": "theta",
+        "value": 4,
+        "min": 1,
+        "max": 10,
+        "step": 0.5
+      },
+      {
+        "name": "e1",
+        "value": 3,
+        "min": 0,
+        "max": 12,
+        "step": 0.5
+      },
+      {
+        "name": "e2",
+        "value": 4,
+        "min": 0,
+        "max": 12,
+        "step": 0.5
+      },
+      {
+        "name": "e3",
+        "value": 5,
+        "min": 0,
+        "max": 12,
+        "step": 0.5
+      }
+    ],
+    "steps": [
+      [
+        "mean",
+        "(e1+e2+e3)/3"
+      ],
+      [
+        "bias",
+        "mean-theta"
+      ],
+      [
+        "mse",
+        "((e1-theta)**2+(e2-theta)**2+(e3-theta)**2)/3"
+      ],
+      [
+        "rmse",
+        "sqrt(mse)"
+      ],
+      [
+        "variance",
+        "((e1-mean)**2+(e2-mean)**2+(e3-mean)**2)/3"
+      ]
+    ],
+    "explanation": {
+      "en": "For three simulated estimates of known theta, compute bias, mean squared error and RMSE. With variance defined using divisor three, MSE equals variance plus squared bias. Zero bias can coexist with large dispersion.",
+      "ar": "لثلاثة تقديرات محاكاة لمعلمة معلومة theta، احسب التحيز وMSE وRMSE. إذا عرّفنا التباين بقاسم ثلاثة، فإن MSE يساوي التباين زائد مربع التحيز. قد يجتمع انعدام التحيز مع تشتت كبير.",
+      "fa": "برای سه برآورد شبیه‌سازی theta معلوم، اریبی، MSE و RMSE. با واریانس مخرج سه، MSE=variance+bias²؛ اریبی صفر می‌تواند پراکندگی زیاد داشته باشد.",
+      "ru": "Для трёх оценок известного theta найдите смещение, MSE, RMSE. При дисперсии с делителем три MSE=дисперсия+смещение²."
+    },
+    "limits": {
+      "en": "Three estimates illustrate the identity; a real Monte Carlo study needs many independent replicates and failure reporting.",
+      "ar": "ثلاثة تقديرات توضح الهوية فقط؛ الدراسة الحقيقية تحتاج تكرارات مستقلة كثيرة وتقرير الفشل.",
+      "fa": "سه برآورد آموزشی؛ مطالعه واقعی تکرار زیاد و گزارش شکست می‌خواهد.",
+      "ru": "Три оценки учебные; реальное исследование требует многих повторов и учёта сбоев."
+    }
+  }
+]
