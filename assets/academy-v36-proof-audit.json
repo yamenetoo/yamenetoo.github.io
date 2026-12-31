@@ -398,5 +398,90 @@
       "lesson": "/ar/projects/xgd/method/",
       "source_claim_scope": "Selected Academy mathematical claim; full project-specific research validation pending."
     }
-  ]
+  ],
+  "source_files": [
+    {
+      "slug": "deepstatguard",
+      "url": "https://github.com/yamenetoo/deepstatguard/blob/main/src/deepstatguard/evidence.py",
+      "blob": "0dace344f5c3cc6a862e6d515a364aea29c20acd",
+      "note": "حدود Beta والتحقق من المدخلات وتخصيص δ مطابق للمراجعة."
+    },
+    {
+      "slug": "deepstatguard",
+      "url": "https://github.com/yamenetoo/deepstatguard/blob/main/docs/validation-v5.md",
+      "blob": "eb2b4e74346e75b2279d1c0f44351d929566336d",
+      "note": "وزن البداية w_s=1/[s(s+1)]؛ الكتلة غير المستخدمة 1/(n+1)."
+    },
+    {
+      "slug": "bootqcc",
+      "url": "https://github.com/yamenetoo/Statistical-Repository/blob/main/bootqcc/README.md",
+      "blob": "b19ef6ad9adc986b3766882f1ed4c9a3855f5f28",
+      "note": "حدود مقدرة من البوتستراب؛ المحاكاة تذكر حد قطع أطوال التشغيل."
+    },
+    {
+      "slug": "fst-architecture-selection",
+      "url": "https://github.com/yamenetoo/fst-architecture-selection/blob/main/README.md",
+      "blob": "read",
+      "note": "الورقة نفسها غير مرفقة بحسب README؛ مستوى الاختبار الفردي باستخدام Satterthwaite يحتاج إثباتًا."
+    },
+    {
+      "slug": "seqgrow",
+      "url": "https://github.com/yamenetoo/seqgrow/blob/main/README.md",
+      "blob": "9282dfa9e7b1e52857f3eb46ea3b73156bef4f6d",
+      "note": "المستودع يذكر شروط null-cleanliness؛ لا تكفي قراءة README لإثبات دقة الاختبار."
+    },
+    {
+      "slug": "sup-score-growth",
+      "url": "https://github.com/yamenetoo/sup-score-growth/blob/main/README.md",
+      "blob": "71ceefaf5b47ce1e73d0bb0f21b264c8c5ca51ed",
+      "note": "الاختبار مبني على شبكة مرشحين ومعايرة multiplier bootstrap؛ ليس اختبار تبديل دقيقًا."
+    },
+    {
+      "slug": "nuclear-mass-peel-cqr",
+      "url": "https://github.com/yamenetoo/nuclear-mass-peel-cqr/blob/main/README.md",
+      "blob": "a5f2269b8f4629086d6e45dd4df3c2b71049ae9e",
+      "note": "الخطوات تتضمن إعادة الملاءمة على كامل البيانات واستقراء معامل التصحيح؛ كلاهما يحتاج تبريرًا منفصلًا."
+    },
+    {
+      "slug": "xgamma",
+      "url": "https://doi.org/10.22237/jmasm/1462077420",
+      "blob": "article landing page",
+      "note": "المصدر الأصلي للتوزيع القياسي؛ اشتقاق العزوم أعيد بصورة مستقلة."
+    }
+  ],
+  "references": [
+    [
+      "Clopper & Pearson (1934)",
+      "https://doi.org/10.1093/biomet/26.4.404"
+    ],
+    [
+      "Romano, Patterson & Candès (2019)",
+      "https://proceedings.neurips.cc/paper_files/paper/2019/hash/5103c3584b063c431bd1268e9b5e76fb-Abstract.html"
+    ],
+    [
+      "Javanmard & Montanari (2018)",
+      "https://arxiv.org/abs/1603.09000"
+    ],
+    [
+      "Phipson & Smyth (2010)",
+      "https://doi.org/10.2202/1544-6115.1585"
+    ],
+    [
+      "Gandy & Kvaløy (2013)",
+      "https://doi.org/10.1002/sjos.12006"
+    ],
+    [
+      "Qiu, Guo & Lynch (2015)",
+      "https://doi.org/10.1002/sim.6603"
+    ],
+    [
+      "Shin, Ramdas & Rinaldo (2024)",
+      "https://nejsds.nestat.org/journal/NEJSDS/article/59/info"
+    ],
+    [
+      "Sen, Maiti & Chandra (2016)",
+      "https://doi.org/10.22237/jmasm/1462077420"
+    ]
+  ],
+  "scope_note": "44 selected core relationships, one additional e-process derivation, original documentation excerpts for selected projects. 182 full individual lesson proof verifications not established."
 }
