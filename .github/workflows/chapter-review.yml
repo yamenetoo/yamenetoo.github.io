@@ -1,0 +1,40 @@
+name: Complete technical chapter review
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/review_chapters.py'
+      - '.github/workflows/chapter-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  editorial:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install beautifulsoup4==4.13.4
+      - run: python scripts/review_chapters.py
+      - run: python scripts/quality-content.py
+      - name: Publish validated review branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c editorial/chapters-$GITHUB_RUN_ID
+          git add projects ar/projects fa/projects ru/projects translations/editorial/report.json translations/editorial/chapter-review-report.json
+          git commit -m "Publish localized model-specific and technical chapter lessons"
+          git push origin HEAD
+          echo "Review branch editorial/chapters-$GITHUB_RUN_ID" >> "$GITHUB_STEP_SUMMARY"
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: editorial-report
+          path: |
+            quality-reports/static/editorial-report.json
+            translations/editorial/report.json
+            translations/editorial/chapter-review-report.json
