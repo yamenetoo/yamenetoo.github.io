@@ -1,0 +1,343 @@
+[
+  [
+    "seqgrow",
+    "Admit candidate if p_t≤α_t",
+    [
+      "Online false-discovery control for neural growth",
+      "Adding a hidden unit is a sequential statistical decision: does it improve signal or merely fit noise? SeqGrow investigates a LORD online testing rule with thresholds updated from the testing history.",
+      "Define initial network and candidate order;Compute each candidate's valid p-value and current LORD threshold;Log admission and budget updates, then evaluate selected architecture independently",
+      "With threshold 0.015, p=0.012 passes. At a later threshold 0.005, the same p-value does not pass.",
+      "FDR control is not a guarantee that every admitted neuron is useful. It depends on p-value validity, dependence assumptions and how data are reused. Evaluate predictive performance separately.",
+      "Does p=0.012 pass at threshold 0.01?",
+      "No."
+    ],
+    [
+      "کنترل آنلاین کشف کاذب در رشد شبکه",
+      "افزودن واحد پنهان یک تصمیم آماری ترتیبی است: آیا سیگنال را بهتر می‌کند یا نویز را برازش می‌دهد؟ SeqGrow قاعده LORD با آستانه وابسته به سابقه آزمون را بررسی می‌کند.",
+      "شبکه اولیه و ترتیب نامزد را تعیین کنید؛مقدار p معتبر و آستانه فعلی LORD را محاسبه کنید؛پذیرش و بودجه را ثبت و معماری منتخب را مستقل ارزیابی کنید",
+      "در آستانه 0.015، p=0.012 پذیرفته می‌شود. در آستانه بعدی 0.005 همان مقدار پذیرفته نمی‌شود.",
+      "کنترل FDR سودمندی همه نورون‌ها را تضمین نمی‌کند؛ به اعتبار p، وابستگی و استفاده مجدد داده بستگی دارد. پیش‌بینی را جدا ارزیابی کنید.",
+      "در آستانه 0.01 آیا p=0.012 می‌گذرد؟",
+      "خیر."
+    ],
+    [
+      "Онлайн-контроль ложных открытий при росте сети",
+      "Добавление скрытой единицы — последовательное решение: добавляет ли она сигнал или подгоняет шум? SeqGrow изучает правило LORD с порогами, зависящими от истории тестов.",
+      "Задайте начальную сеть и порядок кандидатов;Вычислите валидное p и текущий порог LORD;Запишите допуск и обновление бюджета, затем оцените архитектуру независимо",
+      "При пороге 0.015 значение p=0.012 проходит. При последующем пороге 0.005 оно не проходит.",
+      "Контроль FDR не гарантирует полезность каждой единицы. Он зависит от валидности p, зависимости и повторного использования данных. Оцените прогноз отдельно.",
+      "Проходит ли p=0.012 при пороге 0.01?",
+      "Нет."
+    ]
+  ],
+  [
+    "attention-based-multi-asset-forecasting-with-news-driven-criteria",
+    "Information set at t: I_t={inputs available by t}",
+    [
+      "Multi-asset forecasting using news and attention",
+      "Financial news may contain time-dependent information. The research prototype includes a loader, FinBERT text representation and temporal fusion/attention components. Full backtest data and configuration are not supplied.",
+      "Define forecast timestamp and horizon, align news to actual availability;Compare a chronological non-text baseline with the text-augmented model on matched splits;Evaluate out-of-sample error and audit leakage before interpreting attention",
+      "A headline released at 16:05 cannot be used for a forecast issued at 16:00. Place it in the next eligible information window.",
+      "Attention weights do not establish causality or profitable trading. A trading evaluation would need point-in-time data and realistic execution costs.",
+      "Can a headline from 15:50 enter the 16:00 forecast?",
+      "Only if it was actually available before the decision and meets the declared inclusion rules."
+    ],
+    [
+      "پیش‌بینی چند دارایی با خبر و توجه",
+      "اخبار مالی اطلاعات زمان‌مند دارند. نمونه پژوهشی شامل بارگذار، نمایش متن FinBERT و مؤلفه‌های ادغام زمانی و توجه است؛ داده و تنظیمات کامل آزمون تاریخی موجود نیست.",
+      "زمان و افق پیش‌بینی و زمان واقعی دسترسی خبر را تعیین کنید؛مدل پایه بدون متن و مدل خبری را با تقسیم زمانی یکسان مقایسه کنید؛خطای خارج نمونه و نشت را پیش از تفسیر توجه بررسی کنید",
+      "خبر منتشرشده در 16:05 نمی‌تواند در پیش‌بینی 16:00 وارد شود؛ به پنجره بعدی منتقل می‌شود.",
+      "وزن توجه علیت یا سودآوری را ثابت نمی‌کند. ارزیابی معاملاتی به داده زمان‌مند و هزینه اجرای واقعی نیاز دارد.",
+      "خبر 15:50 برای پیش‌بینی 16:00 مجاز است؟",
+      "اگر واقعاً پیش از تصمیم در دسترس بوده و قاعده ورود را رعایت کند."
+    ],
+    [
+      "Прогнозирование нескольких активов с новостями и вниманием",
+      "Новости могут содержать временную информацию. Прототип включает загрузчик, представление FinBERT и временное объединение с вниманием; полные данные и настройки бэктеста отсутствуют.",
+      "Задайте момент и горизонт прогноза, согласуйте новости с реальной доступностью;Сравните хронологическую модель без текста с моделью с текстом на тех же разбиениях;Оцените ошибки вне выборки и утечки до интерпретации внимания",
+      "Новость в 16:05 не может входить в прогноз в 16:00; перенесите её в следующий допустимый момент.",
+      "Веса внимания не доказывают причинность или прибыль. Торговая оценка требует данных на момент решения и реалистичных затрат.",
+      "Можно ли использовать новость 15:50 для прогноза 16:00?",
+      "Только если она была доступна до решения и соответствует заданным правилам."
+    ]
+  ],
+  [
+    "medsent",
+    "P=TP/(TP+FP); R=TP/(TP+FN); F1=2TP/(2TP+FP+FN)",
+    [
+      "Sentiment classification of medication reviews",
+      "The project compares conventional text classifiers, recurrent networks and transformers on expressed review sentiment. Sentiment is a text label, not a clinical outcome; additional datasets and configuration are required for full replication.",
+      "Define labels, class counts and duplicate-free train/test splits;Fit candidates with matching preprocessing and evaluation conditions;Report per-class precision, recall, macro F1 and ambiguous error examples",
+      "With TP=8,FP=2,FN=4, precision=0.8, recall=0.667 and F1=16/22≈0.727.",
+      "Positive reviews cannot establish treatment efficacy. Report class imbalance, missing replication inputs and error patterns.",
+      "For TP=10,FP=0,FN=10?",
+      "Precision=1, recall=0.5, F1≈0.667."
+    ],
+    [
+      "طبقه‌بندی احساس مرور دارو",
+      "پروژه طبقه‌بندهای متنی کلاسیک، بازگشتی و ترنسفورمر را روی احساس بیان‌شده مقایسه می‌کند. احساس برچسب متن است نه پیامد بالینی؛ بازتولید کامل داده و تنظیمات اضافی می‌خواهد.",
+      "برچسب، تعداد طبقات و تقسیم بدون تکراری را تعیین کنید؛مدل‌ها را با پیش‌پردازش و ارزیابی یکسان برازش دهید؛دقت مثبت، یادآوری، macro F1 و خطاهای مبهم را گزارش کنید",
+      "با TP=8,FP=2,FN=4، precision=0.8، recall=0.667 و F1≈0.727.",
+      "مرور مثبت اثربخشی درمان را ثابت نمی‌کند. عدم توازن و ورودی ناقص بازتولید را گزارش کنید.",
+      "برای TP=10,FP=0,FN=10؟",
+      "Precision=1، recall=0.5، F1≈0.667."
+    ],
+    [
+      "Классификация тональности отзывов о лекарствах",
+      "Проект сравнивает классические, рекуррентные модели и трансформеры по выраженной тональности. Тональность — метка текста, не клинический исход; для полной репликации нужны дополнительные данные и настройки.",
+      "Задайте метки, баланс и разбиения без дубликатов;Обучите модели при одинаковой предобработке и оценке;Сообщите precision, recall, macro F1 и неоднозначные ошибки",
+      "При TP=8,FP=2,FN=4 precision=0.8, recall=0.667 и F1≈0.727.",
+      "Положительные отзывы не доказывают эффективность лечения. Указывайте дисбаланс, недостающие данные и типы ошибок.",
+      "При TP=10,FP=0,FN=10?",
+      "Precision=1, recall=0.5, F1≈0.667."
+    ]
+  ],
+  [
+    "codeanalyzer",
+    "class A; ≠ class A { ... };",
+    [
+      "Locating C++ class definitions and measuring runtime",
+      "A forward declaration tells a compiler that a class exists, whereas a definition contains its body. The scanner locates definitions; the timing experiment is a separate task that must not be confused with static parsing.",
+      "Test on a small known directory and review header prioritization;Compare returned definitions against namespaces and macros;Measure execution separately with fixed compiler flags, hardware and repetitions",
+      "A header containing class A; has a declaration only. A later class A { int x; }; is the definition and should be located as such.",
+      "Macro expansion and parser settings affect discovery. A measured maximum is not a proven worst-case execution-time bound.",
+      "Is class B; a complete definition?",
+      "No, it is a forward declaration."
+    ],
+    [
+      "یافتن تعریف کلاس C++ و اندازه‌گیری زمان",
+      "اعلان پیشین وجود کلاس را به کامپایلر می‌گوید، در حالی که تعریف بدنه دارد. پویشگر تعریف‌ها را می‌یابد و آزمایش زمان وظیفه جداگانه است.",
+      "روی پوشه معلوم آزمایش و اولویت سرآیند را بررسی کنید؛تعریف‌های یافته‌شده را با فضای نام و ماکرو تطبیق دهید؛زمان را جدا با پرچم کامپایلر و سخت‌افزار ثابت بسنجید",
+      "class A; فقط اعلان است؛ class A { int x; }; تعریف کامل است.",
+      "ماکرو و تنظیم پارسر بر کشف اثر دارند. بیشینه زمان مشاهده‌شده کران اثبات‌شده بدترین زمان نیست.",
+      "آیا class B; تعریف کامل است؟",
+      "خیر؛ اعلان پیشین است."
+    ],
+    [
+      "Поиск определений классов C++ и измерение времени",
+      "Предварительное объявление сообщает о классе, определение содержит тело. Сканер ищет определения; эксперимент времени — отдельная задача.",
+      "Проверьте на небольшом известном каталоге и приоритет заголовков;Сверьте результаты с пространствами имён и макросами;Отдельно измеряйте время с фиксированными флагами, оборудованием и повторами",
+      "class A; — объявление, а class A { int x; }; — определение.",
+      "Макросы и настройки парсера влияют на поиск. Измеренный максимум не доказанная граница худшего времени.",
+      "Является ли class B; полным определением?",
+      "Нет, это предварительное объявление."
+    ]
+  ],
+  [
+    "latex2word",
+    "Structural fidelity + visual fidelity",
+    [
+      "Reconstructing editable scientific documents",
+      "A Word document can resemble a reference PDF visually while losing editable equations, tables and reading order. The project addresses structural reconstruction from scientific LaTeX and reference output.",
+      "Compile or inspect the original reference with fonts and language settings;Recover paragraphs, table cells, mathematical objects and numbering;Edit a sample equation, update references and export again to inspect the structure",
+      "Use a page with a Persian paragraph, English equation and numbered figure. Insert text before the equation, edit its symbols in Word and verify updated references after export.",
+      "A picture of an equation is not an editable mathematical object. Exact pagination or font equivalence is not guaranteed; assess both structure and appearance.",
+      "Does an equation that can only be resized as an image count as editable mathematics?",
+      "No; inspect the actual equation object."
+    ],
+    [
+      "بازسازی سند علمی قابل ویرایش",
+      "سند Word ممکن است از نظر ظاهر شبیه PDF باشد اما فرمول قابل ویرایش، سلول جدول و ترتیب خواندن را از دست بدهد. پروژه بازسازی ساختار از LaTeX و مرجع خروجی را هدف دارد.",
+      "مرجع را با قلم و زبان اصلی آماده کنید؛پاراگراف، جدول، شیء ریاضی و شماره‌گذاری را بازیابی کنید؛فرمول نمونه را ویرایش، ارجاع را به‌روز و خروجی را دوباره بررسی کنید",
+      "صفحه‌ای با پاراگراف فارسی، فرمول انگلیسی و شکل شماره‌دار بگیرید؛ متن درج و نماد فرمول را در Word تغییر دهید و ارجاعات را بررسی کنید.",
+      "تصویر فرمول شیء ریاضی قابل ویرایش نیست. صفحه‌بندی و برابری قلم تضمین نمی‌شود؛ ساختار و ظاهر را جدا بسنجید.",
+      "اگر فقط بتوان تصویر فرمول را بزرگ کرد، فرمول قابل ویرایش است؟",
+      "خیر؛ شیء واقعی فرمول را بررسی کنید."
+    ],
+    [
+      "Восстановление редактируемых научных документов",
+      "Word может выглядеть как PDF, потеряв редактируемые формулы, ячейки и порядок чтения. Проект нацелен на восстановление структуры из LaTeX и эталонного вывода.",
+      "Подготовьте эталон с исходными шрифтами и языком;Восстановите абзацы, ячейки, математические объекты и нумерацию;Измените пример формулы, обновите ссылки и проверьте повторный экспорт",
+      "Возьмите страницу с персидским абзацем, английской формулой и рисунком; вставьте текст и измените символы формулы в Word, затем проверьте ссылки.",
+      "Изображение формулы не редактируемая математика. Совпадение страниц и шрифтов не гарантировано; оценивайте структуру и внешний вид отдельно.",
+      "Если формулу можно лишь масштабировать как картинку, редактируема ли она?",
+      "Нет; проверьте математический объект."
+    ]
+  ],
+  [
+    "currency-calculator",
+    "local=foreign×rate; foreign=local/rate",
+    [
+      "Currency conversion and unit direction",
+      "Currency arithmetic depends on the units in which a rate is quoted. The Arabic calculator concerns Syrian pound amounts; an exchange-rate example is not a live market quote.",
+      "Identify both currencies and the rate's direction and timestamp;Multiply or divide consistently with those units;Check rounding and reverse conversion on a known value",
+      "At a hypothetical rate of 100 local units per foreign unit, 3 foreign units become 300 local units. Dividing 300 by 100 recovers 3.",
+      "These are invented teaching numbers, not a current exchange rate. Verify the real rate source, fees and decimal rounding independently.",
+      "At that hypothetical rate, what does 500 local units buy?",
+      "5 foreign units."
+    ],
+    [
+      "تبدیل ارز و جهت واحد",
+      "حساب ارز به واحد نرخ وابسته است. ماشین‌حساب عربی برای مبلغ لیره سوریه است؛ مثال نرخ، قیمت زنده بازار نیست.",
+      "دو ارز، جهت نرخ و زمان را مشخص کنید؛مطابق واحد ضرب یا تقسیم کنید؛گرد کردن و تبدیل معکوس را با مقدار معلوم بررسی کنید",
+      "با نرخ فرضی ۱۰۰ واحد محلی به ازای یک خارجی، ۳ خارجی برابر ۳۰۰ محلی است. تقسیم ۳۰۰ بر ۱۰۰ دوباره ۳ می‌دهد.",
+      "اعداد آموزشی‌اند نه نرخ فعلی. منبع نرخ واقعی، کارمزد و گرد کردن اعشار را جدا بررسی کنید.",
+      "۵۰۰ واحد محلی در نرخ فرضی؟",
+      "۵ واحد خارجی."
+    ],
+    [
+      "Конвертация валют и направление курса",
+      "Арифметика зависит от единиц котировки. Арабский калькулятор относится к сирийскому фунту; учебный курс не является текущим рыночным.",
+      "Определите валюты, направление курса и время;Умножайте или делите в соответствии с единицами;Проверьте округление и обратное преобразование",
+      "При условном курсе 100 местных за иностранную единицу, 3 иностранные дают 300 местных. Деление 300 на 100 возвращает 3.",
+      "Числа учебные, не актуальные курсы. Независимо проверяйте источник курса, комиссии и округление.",
+      "500 местных по этому условному курсу?",
+      "5 иностранных единиц."
+    ]
+  ],
+  [
+    "fast-face-tracking",
+    "Precision=TP/(TP+FP); Recall=TP/(TP+FN)",
+    [
+      "Detection, tracking and classification in video",
+      "Detection locates objects in frames, tracking connects detections across time, and classification assigns labels. The archive includes a face-processing pipeline and a separate SWIFT-MO moving-object approach; their results must be interpreted independently.",
+      "Choose annotated evaluation scenes and a matching criterion;Separate detection errors, track fragmentation and classification errors;Compare precision, recall and F1 on identical reference annotations",
+      "With 12 matches, 3 false positives and 4 missed objects, precision=12/15=0.80, recall=12/16=0.75 and F1=24/31≈0.774.",
+      "These are teaching counts, not archive results. Synthetic scenes do not cover all real lighting and motion conditions. Respect privacy and authorized data use.",
+      "If FP increases to 8 with TP and FN unchanged?",
+      "Precision=0.60; recall stays 0.75."
+    ],
+    [
+      "آشکارسازی، رهگیری و طبقه‌بندی ویدئو",
+      "آشکارسازی جسم را در فریم می‌یابد، رهگیری در زمان پیوند می‌دهد و طبقه‌بندی برچسب می‌زند. آرشیو مسیر پردازش چهره و روش جداگانه SWIFT-MO را دارد؛ نتایج مستقل تفسیر شوند.",
+      "صحنه برچسب‌دار و معیار تطبیق را تعیین کنید؛خطای آشکارسازی، گسست رهگیری و طبقه‌بندی را جدا کنید؛precision، recall و F1 را روی مرجع یکسان مقایسه کنید",
+      "با ۱۲ تطبیق، ۳ مثبت کاذب و ۴ مورد گم‌شده، precision=0.80، recall=0.75 و F1≈0.774.",
+      "اعداد آموزشی‌اند نه نتیجه آرشیو. صحنه مصنوعی همه نور و حرکت واقعی را پوشش نمی‌دهد. حریم خصوصی و مجوز داده را رعایت کنید.",
+      "اگر FP به ۸ برسد و بقیه ثابت باشند؟",
+      "Precision=0.60 و recall=0.75."
+    ],
+    [
+      "Обнаружение, отслеживание и классификация в видео",
+      "Обнаружение находит объекты в кадре, отслеживание связывает их во времени, классификация присваивает метки. Архив содержит обработку лиц и отдельный SWIFT-MO для движущихся объектов; результаты интерпретируются отдельно.",
+      "Выберите размеченные сцены и критерий соответствия;Разделите ошибки обнаружения, разрывы треков и классификации;Сравните precision, recall и F1 на одинаковой разметке",
+      "При 12 совпадениях, 3 ложных положительных и 4 пропусках precision=0.80, recall=0.75 и F1≈0.774.",
+      "Это учебные числа, не архивные результаты. Синтетика не охватывает все реальные условия света и движения. Соблюдайте конфиденциальность и разрешённое использование данных.",
+      "Если FP вырастет до 8 при прочих фиксированных?",
+      "Precision=0.60, recall остаётся 0.75."
+    ]
+  ],
+  [
+    "aemt-oscp",
+    "ideal speedup=(Σt_i)/max(t_i) (independent tasks)",
+    [
+      "Understanding proposed parallel execution and timing",
+      "Sequential tasks run one after another. A proposed pipeline combines syntax analysis, dependency modelling, timing and evolutionary partition search. Available materials focus on a timing demonstration; the complete optimizer is not established.",
+      "Identify tasks and dependencies;Measure repeated execution costs on the same workload;Compare ideal parallel scheduling with measured overhead and available components",
+      "Two independent tasks taking 4 and 7 ms require 11 ms sequentially and ideally 7 ms in parallel; speedup≈1.57.",
+      "Thread startup, communication and contention reduce practical gains. Do not infer a complete implementation from a timing example.",
+      "If parallel overhead adds 2 ms?",
+      "9 ms total; speedup≈1.22."
+    ],
+    [
+      "اجرای موازی پیشنهادی و اندازه‌گیری زمان",
+      "کارهای ترتیبی یکی پس از دیگری اجرا می‌شوند. طرح پژوهشی تحلیل نحو، وابستگی، زمان و جست‌وجوی تکاملی را ترکیب می‌کند. مواد موجود بیشتر مثال زمان‌سنجی‌اند؛ بهینه‌ساز کامل اثبات نشده است.",
+      "کارها و وابستگی‌ها را مشخص کنید؛هزینه را با تکرار روی بار یکسان بسنجید؛زمان موازی ایده‌آل و سربار واقعی و اجزای موجود را مقایسه کنید",
+      "دو کار مستقل ۴ و۷ میلی‌ثانیه ترتیبی ۱۱ و موازی ایده‌آل ۷ می‌خواهند؛ شتاب حدود 1.57.",
+      "راه‌اندازی نخ، ارتباط و رقابت سود عملی را کم می‌کنند. از مثال زمان‌سنجی پیاده‌سازی کامل نتیجه نگیرید.",
+      "اگر سربار موازی ۲ میلی‌ثانیه باشد؟",
+      "۹ میلی‌ثانیه؛ شتاب حدود 1.22."
+    ],
+    [
+      "Предлагаемое параллельное выполнение и измерение времени",
+      "Последовательные задачи идут одна за другой. Предлагаемая схема объединяет синтаксический анализ, зависимости, время и эволюционный поиск разбиения. Доступные материалы — прежде всего демонстрация времени; полный оптимизатор не подтверждён.",
+      "Определите задачи и зависимости;Измерьте повторные затраты на одинаковой нагрузке;Сравните идеальное расписание с реальными накладными расходами",
+      "Две независимые задачи по 4 и 7 мс требуют 11 мс последовательно и в идеале 7 мс параллельно; ускорение≈1.57.",
+      "Запуск потоков, коммуникации и конкуренция уменьшают выигрыш. Пример времени не доказывает полную реализацию.",
+      "Если параллельные расходы добавят 2 мс?",
+      "9 мс, ускорение≈1.22."
+    ]
+  ],
+  [
+    "deepdistg",
+    "N_sim = generators × sample sizes × repetitions",
+    [
+      "Distinguishing composed probability-map depths",
+      "Composed transformations of baseline CDFs can produce closely related shapes. The research asks whether data distinguish deeper generating maps from shallower alternatives. The archived design uses a finite library of 79 candidates and four known generators.",
+      "Specify the candidate library and known generating maps;Simulate repeated samples for each map and size and fit candidate models;Report correct recovery, numerical separation and interval coverage separately",
+      "Four generating maps, three sample sizes and 500 repetitions per combination give 4×3×500=6,000 synthetic samples.",
+      "A finite-library separation result does not establish global uniqueness. The documented sufficient sample size applies to its assumptions, not every family; keep failed fits and recovery counts.",
+      "If repetitions increase to 1,000 with the other factors fixed?",
+      "12,000 synthetic samples."
+    ],
+    [
+      "تمایز عمق ترکیب تبدیل‌های احتمالی",
+      "ترکیب تبدیل‌های CDF پایه می‌تواند شکل‌های بسیار نزدیک بسازد. پژوهش می‌پرسد آیا داده عمق مولد را از گزینه کم‌عمق‌تر جدا می‌کند. طرح آرشیوی ۷۹ نامزد محدود و چهار مولد معلوم دارد.",
+      "کتابخانه نامزد و مولد معلوم را تعیین کنید؛برای هر مولد و حجم نمونه تکرار شبیه‌سازی و نامزدها را برازش دهید؛بازیابی صحیح، جدایی عددی و پوشش را جدا گزارش کنید",
+      "چهار مولد، سه حجم نمونه و ۵۰۰ تکرار برای هر ترکیب، ۶۰۰۰ نمونه مصنوعی می‌دهد.",
+      "جدایی در کتابخانه محدود یکتایی کلی را ثابت نمی‌کند. حجم نمونه کافی مستند به فرض‌ها وابسته است؛ شکست برازش و تعداد بازیابی را نگه دارید.",
+      "اگر تعداد تکرار ۱۰۰۰ شود؟",
+      "۱۲٬۰۰۰ نمونه مصنوعی."
+    ],
+    [
+      "Различение глубины композиций вероятностных отображений",
+      "Композиции преобразований базовой CDF могут давать близкие формы. Исследование спрашивает, различают ли данные глубокий генератор и более простые альтернативы. Архивный дизайн содержит 79 кандидатов и четыре известных генератора.",
+      "Задайте библиотеку и известные генераторы;Симулируйте выборки каждого размера и генератора и оцените кандидатов;Отдельно сообщите восстановление, численное разделение и покрытие",
+      "Четыре генератора, три размера и 500 повторов дают 6000 синтетических выборок.",
+      "Разделение в конечной библиотеке не доказывает глобальную единственность. Документированный достаточный объём зависит от предположений; учитывайте неудачи.",
+      "При 1000 повторах?",
+      "12 000 синтетических выборок."
+    ]
+  ],
+  [
+    "fuzzymfd",
+    "μ(x)=max(0,min((x−a)/(b−a),(c−x)/(c−b)))",
+    [
+      "Membership functions and defuzzification",
+      "A fuzzy set expresses compatibility with a concept by a degree between zero and one, not necessarily a probability. Triangular, trapezoidal and other shapes represent different meanings of imprecision.",
+      "Declare the universe and membership shapes;Evaluate all relevant membership functions at the same input;Aggregate and defuzzify only when a crisp output is needed",
+      "For a triangular membership function with vertices 0,5,10, μ(3)=3/5=0.6 and μ(7)=(10−7)/5=0.6.",
+      "Membership grades need not sum to one. Check overlap and gaps; a defuzzified centre can hide multiple high-membership regions.",
+      "What is μ(5) for the same triangle?",
+      "1, the peak."
+    ],
+    [
+      "توابع عضویت و فازی‌زدایی",
+      "مجموعه فازی سازگاری با مفهوم را با درجه بین صفر و یک نشان می‌دهد، نه لزوماً احتمال. شکل مثلثی، ذوزنقه‌ای و غیره معانی مختلف نادقتی دارند.",
+      "دامنه و شکل عضویت را تعیین کنید؛همه توابع مربوط را روی ورودی یکسان حساب کنید؛فقط هنگام نیاز به خروجی عددی تجمیع و فازی‌زدایی کنید",
+      "در مثلث ۰،۵،۱۰، مقدار μ(3)=0.6 و μ(7)=0.6 است.",
+      "درجه‌ها لزوماً مجموع یک ندارند. شکاف و همپوشانی را بررسی کنید؛ مرکز فازی‌زدایی می‌تواند نواحی متعدد عضویت بالا را پنهان کند.",
+      "μ(5) در همان مثلث؟",
+      "۱، رأس."
+    ],
+    [
+      "Функции принадлежности и дефаззификация",
+      "Нечёткое множество выражает совместимость с понятием степенью от нуля до единицы, не обязательно вероятностью. Треугольные и другие формы описывают разные виды неточности.",
+      "Задайте универсум и функции принадлежности;Вычислите все нужные степени на одном входе;Агрегируйте и дефаззифицируйте лишь при необходимости чёткого выхода",
+      "Для треугольника 0,5,10 μ(3)=0.6 и μ(7)=0.6.",
+      "Степени не обязаны суммироваться в единицу. Проверяйте перекрытия и пробелы; чёткий центр может скрывать несколько областей высокой принадлежности.",
+      "Чему равно μ(5)?",
+      "1, вершина."
+    ]
+  ],
+  [
+    "shapenovelty",
+    "Q*=(Q−μ)/σ; d=√(2(1−ρ))",
+    [
+      "Measuring distribution-shape novelty",
+      "A new formula may differ only by location or scale. ShapeNovelty compares standardized quantile functions, removing positive affine changes when the required moments exist. Pairwise shape distance and family-level novelty are different targets.",
+      "Standardize each quantile function using finite mean and nonzero finite standard deviation;Compute distances on the same probability grid and search for nearest catalogue matches;Repeat with refined grids and declared parameter bounds, reporting search sensitivity",
+      "For standardized quantile functions with correlation 0.98, d=√(2×0.02)=0.2. A positive shift or rescaling alone leaves the standardized shape unchanged.",
+      "A finite catalogue and search do not certify absolute novelty. Distinguish direction of novelty from coverage of an older family and distinguish numerical from theoretical identifiability.",
+      "If the standardized quantile correlation equals 1?",
+      "Distance zero under this metric."
+    ],
+    [
+      "سنجش تازگی شکل توزیع",
+      "فرمول جدید ممکن است فقط در مکان یا مقیاس تفاوت داشته باشد. ShapeNovelty توابع چندک استاندارد را مقایسه و اثر تبدیل افاین مثبت را در صورت وجود گشتاور حذف می‌کند. فاصله زوجی با تازگی خانواده متفاوت است.",
+      "چندک را با میانگین متناهی و انحراف معیار مثبت متناهی استاندارد کنید؛فاصله را روی شبکه مشترک و نزدیک‌ترین فهرست حساب کنید؛با شبکه ریزتر و حدود پارامتر مشخص، حساسیت جست‌وجو را گزارش کنید",
+      "برای همبستگی 0.98، فاصله √(2×0.02)=0.2 است. تغییر مکان یا مقیاس مثبت شکل استاندارد را عوض نمی‌کند.",
+      "فهرست و جست‌وجوی محدود تازگی مطلق را ثابت نمی‌کنند. جهت تازگی و پوشش خانواده قدیمی و شناسایی‌پذیری نظری را جدا کنید.",
+      "اگر همبستگی چندک استاندارد ۱ باشد؟",
+      "فاصله صفر."
+    ],
+    [
+      "Оценка новизны формы распределения",
+      "Новая формула может отличаться лишь сдвигом и масштабом. ShapeNovelty сравнивает стандартизированные квантильные функции, устраняя положительные аффинные преобразования при существовании моментов. Попарное расстояние и новизна семейства различаются.",
+      "Стандартизуйте квантили конечным средним и положительным конечным стандартным отклонением;Вычислите расстояния на общей сетке и найдите ближайшие законы;Повторите на более тонкой сетке и заявленных диапазонах параметров",
+      "При корреляции 0.98 расстояние √(2×0.02)=0.2. Положительный сдвиг или масштаб сами по себе не меняют стандартизированную форму.",
+      "Конечный каталог и поиск не доказывают абсолютной новизны. Различайте направление новизны, покрытие старого семейства и теоретическую идентифицируемость.",
+      "Если корреляция равна 1?",
+      "Расстояние ноль по этой метрике."
+    ]
+  ]
+]
